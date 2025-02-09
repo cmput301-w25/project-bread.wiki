@@ -1,7 +1,7 @@
-## Example CRC
+## US 03
 <table>
     <tr>
-        <th colspan="2">Class Name</th>
+        <th colspan="2">Profile</th>
     </tr>
     <tr>
         <th>Responsibilities</th>
@@ -9,14 +9,192 @@
     </tr>
     <tr>
         <td>
-            - Responsibility 1 <br>
-            - Responsibility 2 <br>
-            - Responsibility 3
+            - Store and manage user profile details (including username)<br>
+            - Ensure the username is unique during creation and updates<br>
+            - Validate the username against formatting and business rules
         </td>
         <td>
-            - Collaborator 1 <br>
-            - Collaborator 2 <br>
-            - Collaborator 3
+            - User Repository / Database<br>
+            - Validation Service (optional)
+        </td>
+    </tr>
+</table>
+
+## US 04
+<table>
+    <tr>
+        <th colspan="2">MoodEvent</th>
+    </tr>
+    <tr>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+    </tr>
+    <tr>
+        <td>
+            - Hold the date/time of the event<br>
+            - Store the emotional state (e.g., happy, sad, etc.)<br>
+            - Store the "reason why" text description
+        </td>
+        <td>
+            - Participant (from US 05, the owner of the event)
+        </td>
+    </tr>
+</table>
+<table>
+    <tr>
+        <th colspan="2">MoodEventRepository</th>
+    </tr>
+    <tr>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+    </tr>
+    <tr>
+        <td>
+            - Persist (create, update, delete) MoodEvent objects<br>
+            - Retrieve mood events based on queries (e.g., all events for a user)
+        </td>
+        <td>
+            - Database or storage mechanism<br>
+            - MoodEvent (to read/write data)
+        </td>
+    </tr>
+</table>
+<table>
+    <tr>
+        <th colspan="2">MoodHistory</th>
+    </tr>
+    <tr>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+    </tr>
+    <tr>
+        <td>
+            - Retrieve mood events from the repository<br>
+            - Sort mood events in reverse chronological order<br>
+            - Apply filtering on the retrieved list (e.g., time-based, emotional state, text-based)<br>
+            - Provide a final list of mood events to the participant
+        </td>
+        <td>
+            - MoodEventRepository (to fetch stored events)<br>
+            - RecentWeekFilter, EmotionalStateFilter, ReasonTextFilter (for specialized filtering)
+        </td>
+    </tr>
+</table>
+<table>
+    <tr>
+        <th colspan="2">RecentWeekFilter</th>
+    </tr>
+    <tr>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+    </tr>
+    <tr>
+        <td>
+            - Identify mood events that occurred within the last 7 days<br>
+            - Filter out all other events
+        </td>
+        <td>
+            - MoodEvent (to check event dates)<br>
+            - Date/time utilities (for calculating "one week ago")
+        </td>
+    </tr>
+</table>
+<table>
+    <tr>
+        <th colspan="2">EmotionalStateFilter</th>
+    </tr>
+    <tr>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+    </tr>
+    <tr>
+        <td>
+            - Filter mood events by matching the event’s emotional state to a target state
+        </td>
+        <td>
+            - MoodEvent
+        </td>
+    </tr>
+</table>
+<table>
+    <tr>
+        <th colspan="2">ReasonTextFilter</th>
+    </tr>
+    <tr>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+    </tr>
+    <tr>
+        <td>
+            - Filter mood events by searching for a given keyword in the "reason why" text
+        </td>
+        <td>
+            - MoodEvent
+        </td>
+    </tr>
+</table>
+
+## US 05
+<table>
+    <tr>
+        <th colspan="2">Participant</th>
+    </tr>
+    <tr>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+    </tr>
+    <tr>
+        <td>
+            - Represent a user in the system<br>
+            - Manage personal info and associated mood events (from US 04)<br>
+            - Provide an identifier for follow relationships
+        </td>
+        <td>
+            - FollowManager (to handle follow requests and permissions)<br>
+            - MoodEvent (already defined in US 04)
+        </td>
+    </tr>
+</table>
+<table>
+    <tr>
+        <th colspan="2">FollowManager</th>
+    </tr>
+    <tr>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+    </tr>
+    <tr>
+        <td>
+            - Handle requests from one participant to follow another participant’s recent mood event (US 05.01.01)<br>
+            - Grant or deny follow permissions (US 05.02.01)<br>
+            - Store and manage the follow relationships between participants
+        </td>
+        <td>
+            - Participant (both the requester and the requested)<br>
+            - MoodEvent (from US 04, if needed to fetch most recent)<br>
+            - Database / Storage (to persist follow relationships)
+        </td>
+    </tr>
+</table>
+<table>
+    <tr>
+        <th colspan="2">MoodFollowingList</th>
+    </tr>
+    <tr>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+    </tr>
+    <tr>
+        <td>
+            - Retrieve the most recent mood events from participants that the user is permitted to follow (US 05.03.01)<br>
+            - Sort the retrieved mood events in reverse chronological order<br>
+            - Reuse existing filters (RecentWeekFilter, EmotionalStateFilter, ReasonTextFilter) from US 04 to narrow displayed events (US 05.04.01, 05.05.01, 05.06.01)<br>
+            - Provide the final list of mood events to the viewing participant
+        </td>
+        <td>
+            - FollowManager (to determine which participants can be followed)<br>
+            - MoodEvent (from US 04)<br>
+            - RecentWeekFilter, EmotionalStateFilter, ReasonTextFilter (reused from US 04)
         </td>
     </tr>
 </table>
