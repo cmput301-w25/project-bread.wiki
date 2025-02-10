@@ -198,3 +198,94 @@
         </td>
     </tr>
 </table>
+
+## US 06
+
+<table>
+    <tr>
+        <th colspan="2">LocationAttacher</th>
+    </tr>
+    <tr>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+    </tr>
+    <tr>
+        <td>
+            - Retrieve the participant’s current location using GPS<br>
+            - Allow participants to attach or skip attaching the location to a mood event<br>
+            - Store location data (latitude and longitude) within the mood event
+        </td>
+        <td>
+            - MoodEvent (to store location data, from US 04)<br>
+            - LocationService (to retrieve current GPS coordinates)<br>
+            - Participant (to associate mood events with the user, from US 05)
+        </td>
+    </tr>
+</table>
+
+<table>
+    <tr>
+        <th colspan="2">MoodHistoryMapViewer</th>
+    </tr>
+    <tr>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+    </tr>
+    <tr>
+        <td>
+            - Display a map of mood events from the filtered mood history list that have locations<br>
+            - Represent mood events with markers/icons that depict emotional states<br>
+            - Update the map dynamically based on filters applied to mood history
+        </td>
+        <td>
+            - MoodHistory (to supply filtered mood events, from US 04)<br>
+            - MoodEvent (to provide emotional state and location data, from US 04)<br>
+            - MapService (to render the map and place markers)
+        </td>
+    </tr>
+</table>
+
+<table>
+    <tr>
+        <th colspan="2">MoodFollowingMapViewer</th>
+    </tr>
+    <tr>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+    </tr>
+    <tr>
+        <td>
+            - Display a map of mood events from the filtered mood following list that have locations<br>
+            - Show emotional states and usernames of participants on the map<br>
+            - Update the map view dynamically when filters are applied to the following list
+        </td>
+        <td>
+            - MoodFollowingList (to supply mood events from followed participants, from US 05)<br>
+            - MoodEvent (to provide emotional state, location, and username data, from US 04)<br>
+            - MapService (to display the map and associated mood events)
+        </td>
+    </tr>
+</table>
+
+<table>
+    <tr>
+        <th colspan="2">NearbyMoodMapViewer</th>
+    </tr>
+    <tr>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+    </tr>
+    <tr>
+        <td>
+            - Display a map of the most recent mood event from each participant if the event has a location within 5 km of the current location<br>
+            - Filter mood events based on proximity to the participant’s current location<br>
+            - Represent emotional states on the map for visualization
+        </td>
+        <td>
+            - Participant (to provide access to the most recent mood events, from US 05)<br>
+            - MoodEvent (to supply emotional state and location data, from US 04)<br>
+            - LocationService (to retrieve the participant’s current location)<br>
+            - MapService (to render the map with proximity-filtered mood events)
+        </td>
+    </tr>
+</table>
