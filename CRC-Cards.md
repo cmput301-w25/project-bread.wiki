@@ -217,7 +217,7 @@
         </td>
         <td>
             - MoodEvent (to store location data, from US 04)<br>
-            - LocationService (to retrieve current GPS coordinates)<br>
+            - - Utility to retrieve current location<br>
             - Participant (to associate mood events with the user, from US 05)
         </td>
     </tr>
@@ -284,7 +284,7 @@
         <td>
             - Participant (to provide access to the most recent mood events, from US 05)<br>
             - MoodEvent (to supply emotional state and location data, from US 04)<br>
-            - LocationService (to retrieve the participant’s current location)<br>
+            - Utility to retrieve the participant’s current location<br>
             - MapService (to render the map with proximity-filtered mood events)
         </td>
     </tr>
