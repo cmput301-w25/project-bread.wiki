@@ -1,3 +1,95 @@
+## US 02
+<table>
+    <tr>
+        <th colspan="2">MoodEventReason</th>
+    </tr>
+    <tr>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+    </tr>
+    <tr>
+        <td>
+            - Store and validate a brief textual reason for a mood event (max 20 characters, 3 words)<br>
+            - Ensure text input meets formatting rules<br>
+            - Provide feedback if the input is invalid<br>
+            - Store and retrieve the reason text from the database
+        </td>
+        <td>
+            - MoodEvent (to attach the reason text)<br>
+            - MoodEventRepository (to persist and retrieve reason text)<br>
+            - Database (to store and fetch data)
+        </td>
+    </tr>
+</table>
+<table>
+    <tr>
+        <th colspan="2">MoodEventPhoto</th>
+    </tr>
+    <tr>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+    </tr>
+    <tr>
+        <td>
+            - Capture or select an image<br>
+            - Display attached image in mood event<br>
+            - Ensure proper storage and retrieval of images<br>
+            - Store image metadata in the database
+        </td>
+        <td>
+            - MoodEvent (to link images to moods)<br>
+            - MoodEventRepository (to persist photo metadata)<br>
+            - Database (to store and retrieve image paths)
+        </td>
+    </tr>
+</table>
+<table>
+    <tr>
+        <th colspan="2">MoodEventPhotoCompressor</th>
+    </tr>
+    <tr>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+    </tr>
+    <tr>
+        <td>
+            - Compress images before storing them<br>
+            - Validate that the image is under 64KB<br>
+            - Provide error handling if an image exceeds the size limit<br>
+            - Ensure the image remains viewable after compression<br>
+            - Store compressed image metadata in the database
+        </td>
+        <td>
+            - MoodEventPhoto (to manage images)<br>
+            - MoodEventRepository (to store compressed images)<br>
+            - Database (to save compressed image data)
+        </td>
+    </tr>
+</table>
+<table>
+    <tr>
+        <th colspan="2">MoodEventSocialContext</th>
+    </tr>
+    <tr>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+    </tr>
+    <tr>
+        <td>
+            - Provide a dropdown list of predefined social situations<br>
+            - Store and validate the selected social situation<br>
+            - Ensure the correct social situation is displayed when viewing a mood event<br>
+            - Persist social situation data in the database
+        </td>
+        <td>
+            - MoodEvent (to store the social situation)<br>
+            - MoodEventRepository (to persist and retrieve the selection)<br>
+            - Database (to store and fetch social context data)
+        </td>
+    </tr>
+</table>
+
+
 ## US 03
 <table>
     <tr>
