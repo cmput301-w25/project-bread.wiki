@@ -55,20 +55,33 @@
     * Trigger (optional)
     * Social situation (alone, with one person, with two to several people, with a crowd, optional)
     * Reason (required)
-    * Photograph (
-    * Current location
+    * Photograph (maximum 65536 bytes, required)
+    * Current location (optional)
 
 **Personal Mood History Screen**
 * Accessed from: User selecting storage icon from taskbar
+* Details:
+    * Shows all mood histories of the user sorted in reverse chronological order (most recent coming first)
+    * User can filter by:
+      * Most recent week, emotional state, and/or reason why with a certain word
+    * User can click on a mood and:
+      * See all mood event details (as listed above in Add Mood Screen)
+      * Edit mood (with edit icon or swiping)
+      * Delete a mood (shows message "Are you sure you want to delete")
+    * 
 
 **Profile Screen**
 * Accessed from: User selecting profile icon from taskbar
+* Details:
 
 **Search Page Screen**
 * Accessed from: User selecting search icon on home page
+* Details:
 
 **Settings Screen**
 * Accessed from: User selecting settings icon from profile
+* Details:
 
 **Offline Screen**
 * Accessed from: User joining with no internet connection
+* Details:
