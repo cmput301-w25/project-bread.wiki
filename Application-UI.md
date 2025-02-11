@@ -14,10 +14,10 @@
 * Accessed from: User selecting map icon on taskbar
 
 **Add Mood Screen**
-Accessed from: User selecting plus icon from taskbar
-Details:
+* Accessed from: User selecting plus icon from taskbar
+* Details:
 * Emotional state details:
-* * Anger (red, 😡)
+  * Anger (red, 😡)
 * * Confusion (orange, 🤨)
 * * Fear (purple, 😨)
 * * Disgust (green, 🤮)
