@@ -52,11 +52,11 @@
   *User is able to add a mood with the following details:
     * Current date and time (required)
     * Emotional state (one of the listed above, required)
-    * Trigger
-    * Social situation (alone, with one person, with two to several people, with a crowd)
-    *
-    *
-    *
+    * Trigger (optional)
+    * Social situation (alone, with one person, with two to several people, with a crowd, optional)
+    * Reason (required)
+    * Photograph (
+    * Current location
 
 **Personal Mood History Screen**
 * Accessed from: User selecting storage icon from taskbar
