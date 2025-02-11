@@ -1,11 +1,19 @@
 **Loading Screen**
 * Accessed from: User opening the app
+* Details:
+  * What shows on screen as user loads into the app upon opening
 
 **Authentication Screen**
 * Accessed from: User signing into the app (for the first time?)
+* Details:
+  * Authentication provided by firebase
+  * Provides added security so people can sign in with their University of Alberta accounts
 
 **Sign Up Screen**
 * Accessed from: User joining the app for the first time
+* Details:
+  * Screen for user to add necessary app details when they are a new user
+  * User enters name (first and last), username (unique, will require it to be unique and not proceed until user enters a unique one, will show error message), and role in the app (either a student or staff since description mentions both)
 
 **Most Recent Moods of Following Screen / Home Screen**
 * Accessed from: User joining app (first screen they see)
