@@ -7,7 +7,7 @@
 **Sign Up Screen**
 * Accessed from: User joining the app for the first time
 
-**Most Recent Moods of Following Screen / Home Screen **
+**Most Recent Moods of Following Screen / Home Screen**
 * Accessed from: User joining app (first screen they see)
 
 **Map Screen**
