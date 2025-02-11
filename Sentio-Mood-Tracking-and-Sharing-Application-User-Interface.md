@@ -1,4 +1,4 @@
-##### Table of Contents  
+## Table of Contents  
 [Overview](#overview)  
 [Loading Screen](#loading-screen)  
 [Authentication Screen](#authentication-screen)  
