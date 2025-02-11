@@ -7,28 +7,28 @@
 * Details:
   * What shows on screen as user loads into the app upon opening
 
-* Authentication Screen
+## Authentication Screen
 * ![image](https://github.com/user-attachments/assets/141e217d-ee3f-45b5-95ac-f48be5bcb6b9)
 * Accessed from: User signing into the app (for the first time?)
 * Details:
   * Authentication provided by firebase
   * Provides added security so people can sign in with their University of Alberta accounts
 
-* Sign Up Screen
+## Sign Up Screen
 * ![image](https://github.com/user-attachments/assets/ff622b8a-cb90-44ed-bfd3-c4c934aad485)
 * Accessed from: User joining the app for the first time
 * Details:
   * Screen for user to add necessary app details when they are a new user
   * User enters name (first and last), username (unique, will require it to be unique and not proceed until user enters a unique one, will show error message), and role in the app (either a student or staff since description mentions both)
 
-* Most Recent Moods of Following Screen / Home Screen
+## Most Recent Moods of Following Screen / Home Screen
 * Accessed from: User joining app (first screen they see)
 * Details:
   * Shows a list of mood events in reverse chronological order
   * Has filter button in top corner to allow user to filter by:
     * Most recent week, emotional state, and/or reason why (user filters by a specific word)
 
-**Map Screen**
+## Map Screen
 * Accessed from: User selecting map icon on taskbar
 * Details:
   * Automatically shows all events within the last ???
@@ -36,7 +36,7 @@
     * Mood type, location, and/or date and time
   * Moods appear on the map as a colored dot (colors listed below in Add Mood Screen section)
 
-**Add Mood Screen**
+## Add Mood Screen
 * Accessed from: User selecting plus icon from taskbar
 * Details:
   * Emotional state details:
@@ -57,7 +57,7 @@
     * Photograph (maximum 65536 bytes, required)
     * Current location (optional)
 
-**Personal Mood History Screen**
+## Personal Mood History Screen
 * Accessed from: User selecting storage icon from taskbar
 * Details:
     * Shows all mood histories of the user sorted in reverse chronological order (most recent coming first)
@@ -69,18 +69,18 @@
       * Delete a mood (shows message "Are you sure you want to delete")
     * 
 
-**Profile Screen**
+## Profile Screen
 * Accessed from: User selecting profile icon from taskbar
 * Details:
 
-**Search Page Screen**
+## Search Page Screen
 * Accessed from: User selecting search icon on home page
 * Details:
 
-**Settings Screen**
+## Settings Screen
 * Accessed from: User selecting settings icon from profile
 * Details:
 
-**Offline Screen**
+## Offline Screen
 * Accessed from: User joining with no internet connection
 * Details:
