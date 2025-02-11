@@ -1,5 +1,16 @@
 ##### Table of Contents  
-[Overview](#Overview)  
+[Overview](#Overview) 
+[Loading Screen](#Loading Screen) 
+[Authentication Screen](#Authentication Screen) 
+[Sign Up Screen](#Sign Up Screen) 
+[Home Screen](#Home Screen) 
+[Map Screen](#Map Screen) 
+[Add Mood Screen](#Add Mood Screen) 
+[Personal Mood History Screen](#Personal Mood History Screen) 
+[Profile Screen](#Profile Screen) 
+[Search User Screen](#Search User Screen) 
+[Settings Screen](#Settings Screen) 
+[Offline Screen](#Offline Screen) 
 
 ## Overview
 ![image](https://github.com/user-attachments/assets/4c6bff8f-525b-4210-95fe-adee40442fbf)
@@ -24,7 +35,7 @@
   * Screen for user to add necessary app details when they are a new user
   * User enters name (first and last), username (unique, will require it to be unique and not proceed until user enters a unique one, will show error message), and role in the app (either a student or staff since description mentions both)
 
-## Most Recent Moods of Following Screen / Home Screen
+## Home Screen
 * Accessed from: User joining app (first screen they see)
 * Details:
   * Shows a list of mood events in reverse chronological order
@@ -76,7 +87,7 @@
 * Accessed from: User selecting profile icon from taskbar
 * Details:
 
-## Search Page Screen
+## Search User Screen
 * Accessed from: User selecting search icon on home page
 * Details:
 
