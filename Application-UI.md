@@ -9,12 +9,14 @@
   * What shows on screen as user loads into the app upon opening
 
 **Authentication Screen**
+* ![image](https://github.com/user-attachments/assets/141e217d-ee3f-45b5-95ac-f48be5bcb6b9)
 * Accessed from: User signing into the app (for the first time?)
 * Details:
   * Authentication provided by firebase
   * Provides added security so people can sign in with their University of Alberta accounts
 
 **Sign Up Screen**
+* ![image](https://github.com/user-attachments/assets/ff622b8a-cb90-44ed-bfd3-c4c934aad485)
 * Accessed from: User joining the app for the first time
 * Details:
   * Screen for user to add necessary app details when they are a new user
