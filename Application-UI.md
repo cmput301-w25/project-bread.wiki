@@ -2,7 +2,7 @@
 ## Overview:
 ![image](https://github.com/user-attachments/assets/4c6bff8f-525b-4210-95fe-adee40442fbf)
 
-**Loading Screen**
+## Loading Screen
 * ![image](https://github.com/user-attachments/assets/50df31aa-8ec0-4714-9e51-c7e75868068c)
 * Accessed from: User opening the app
 * Details:
