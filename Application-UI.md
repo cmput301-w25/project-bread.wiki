@@ -1,3 +1,5 @@
+# Sentio Mood Tracking and Sharing Application User Interface
+
 **Loading Screen**
 * Accessed from: User opening the app
 * Details:
