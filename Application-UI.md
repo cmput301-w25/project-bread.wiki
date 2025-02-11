@@ -1,4 +1,6 @@
 # Sentio Mood Tracking and Sharing Application User Interface
+## Overview:
+![image](https://github.com/user-attachments/assets/4c6bff8f-525b-4210-95fe-adee40442fbf)
 
 **Loading Screen**
 * Accessed from: User opening the app
@@ -19,6 +21,10 @@
 
 **Most Recent Moods of Following Screen / Home Screen**
 * Accessed from: User joining app (first screen they see)
+* Details:
+  * Shows a list of mood events in reverse chronological order
+  * Has filter button in top corner to allow user to filter by:
+    * Most recent week, emotional state, and/or reason why (user filters by a specific word)
 
 **Map Screen**
 * Accessed from: User selecting map icon on taskbar
