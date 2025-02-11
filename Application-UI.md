@@ -18,13 +18,13 @@
 * Details:
 * Emotional state details:
   * Anger (red, 😡)
-* * Confusion (orange, 🤨)
-* * Fear (purple, 😨)
-* * Disgust (green, 🤮)
-* * Happiness (yellow, 😀)
-* * Sadness (blue, 😢)
-* * Shame (grey, 😔)
-* * Surprise (pink, 😲)
+  * Confusion (orange, 🤨)
+  * Fear (purple, 😨)
+  * Disgust (green, 🤮)
+  * Happiness (yellow, 😀)
+  * Sadness (blue, 😢)
+  * Shame (grey, 😔)
+  * Surprise (pink, 😲)
 
 **Personal Mood History Screen**
 * Accessed from: User selecting storage icon from taskbar
