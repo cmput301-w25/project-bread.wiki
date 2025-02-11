@@ -31,19 +31,32 @@
 
 **Map Screen**
 * Accessed from: User selecting map icon on taskbar
+* Details:
+  * Automatically shows all events within the last ???
+  * Filter button in top corner that allows user to filter based on:
+    * Mood type, location, and/or date and time
+  * Moods appear on the map as a colored dot (colors listed below in Add Mood Screen section)
 
 **Add Mood Screen**
 * Accessed from: User selecting plus icon from taskbar
 * Details:
-* Emotional state details:
-  * Anger (red, 😡)
-  * Confusion (orange, 🤨)
-  * Fear (purple, 😨)
-  * Disgust (green, 🤮)
-  * Happiness (yellow, 😀)
-  * Sadness (blue, 😢)
-  * Shame (grey, 😔)
-  * Surprise (pink, 😲)
+  * Emotional state details:
+    * Anger (red, 😡)
+    * Confusion (orange, 🤨)
+    * Fear (purple, 😨)
+    * Disgust (green, 🤮)
+    * Happiness (yellow, 😀)
+    * Sadness (blue, 😢)
+    * Shame (grey, 😔)
+    * Surprise (pink, 😲)
+  *User is able to add a mood with the following details:
+    * Current date and time (required)
+    * Emotional state (one of the listed above, required)
+    * Trigger
+    * Social situation (alone, with one person, with two to several people, with a crowd)
+    *
+    *
+    *
 
 **Personal Mood History Screen**
 * Accessed from: User selecting storage icon from taskbar
