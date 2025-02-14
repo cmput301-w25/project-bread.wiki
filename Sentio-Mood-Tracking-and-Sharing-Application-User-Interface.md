@@ -36,6 +36,7 @@
   * User enters name (first and last), username (unique, will require it to be unique and not proceed until user enters a unique one, will show error message), and role in the app (either a student or staff since description mentions both)
 
 ## Home Screen
+![image](https://github.com/user-attachments/assets/9ed94c8a-8e4d-48f3-bcb3-65354b077dc5)
 * Accessed from: User joining app (first screen they see)
 * Details:
   * Shows a list of mood events in reverse chronological order
