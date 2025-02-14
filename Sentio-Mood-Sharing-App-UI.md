@@ -139,6 +139,7 @@
 
 
 ## Settings Screen
+![Screenshot 2025-02-13 at 11 10 02 PM](https://github.com/user-attachments/assets/b326313b-61b7-4e0e-a062-0674d06832f2)
 * Accessed from: User selecting settings icon from profile
 * Details:
     * Allows user to edit profile picture, edit name, edit status, and delete account
