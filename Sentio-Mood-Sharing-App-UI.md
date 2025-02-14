@@ -128,6 +128,7 @@
 ![image](https://github.com/user-attachments/assets/dabf7bf1-80ec-4931-9091-1b06959ddc1d)
 * Accessed from: User selecting search icon on home page
 * Details:
+  * Allows user to search up other users through their unique username
 * User Stories:
   * US 05.01.01 : As a participant, I want to ask another participant to follow their most recent mood event. 
   * US 05.02.01 : As a participant, I want to grant another participant permission to follow my most recent mood event. 
@@ -142,5 +143,7 @@
 ![image](https://github.com/user-attachments/assets/522dbbde-14ae-478e-a93a-d0aa309bbac5)
 * Accessed from: User joining with no internet connection
 * Details:
+  * Appears when user joins the app without internet connection or loses connection while using the app
+  * User is still able to add, edit, or delete a mood and changes are synced when connected to internet again
 * User Stories:
   * US 07.01.01 : As a participant, I want to add, edit, or delete a mood event while offline, and have any of these changes synchronized once I get connectivity.
