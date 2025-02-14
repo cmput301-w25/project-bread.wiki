@@ -27,6 +27,7 @@
 * Details:
   * Authentication provided by firebase
   * Provides added security so people can sign in with their University of Alberta accounts
+* User Stories:
 
 ## Sign Up Screen
 * ![image](https://github.com/user-attachments/assets/ff622b8a-cb90-44ed-bfd3-c4c934aad485)
@@ -34,6 +35,7 @@
 * Details:
   * Screen for user to add necessary app details when they are a new user
   * User enters name (first and last), username (unique, will require it to be unique and not proceed until user enters a unique one, will show error message), and role in the app (either a student or staff since description mentions both)
+* User Stories:
 
 ## Home Screen
 ![image](https://github.com/user-attachments/assets/9ed94c8a-8e4d-48f3-bcb3-65354b077dc5)
@@ -42,6 +44,7 @@
   * Shows a list of mood events in reverse chronological order
   * Has filter button in top corner to allow user to filter by:
     * Most recent week, emotional state, and/or reason why (user filters by a specific word)
+* User Stories:
 
 ## Map Screen
 ![image](https://github.com/user-attachments/assets/89da713f-f8fa-4984-91c5-2e87acfcffe5)
@@ -51,6 +54,7 @@
   * Filter button in top corner that allows user to filter based on:
     * Mood type, location, and/or date and time
   * Moods appear on the map as a colored dot (colors listed below in Add Mood Screen section)
+* User Stories:
 
 ## Add Mood Screen
 ![image](https://github.com/user-attachments/assets/967e0dea-8f33-4825-9e3d-eb214f07afe8)
@@ -73,6 +77,7 @@
     * Reason (required)
     * Photograph (maximum 65536 bytes, required)
     * Current location (optional)
+* User Stories:
 
 ## Personal Mood History Screen
 ![image](https://github.com/user-attachments/assets/bc18c187-b9a9-4603-97e5-9d7b4e9bf495)
@@ -85,7 +90,7 @@
       * See all mood event details (as listed above in Add Mood Screen)
       * Edit mood (with edit icon or swiping)
       * Delete a mood (shows message "Are you sure you want to delete")
-    * 
+* User Stories:
 
 ## Profile Screen
 ![image](https://github.com/user-attachments/assets/68b1e6f9-fafe-4949-8347-1c9e6bad1fab)
@@ -96,15 +101,15 @@
 ![image](https://github.com/user-attachments/assets/dabf7bf1-80ec-4931-9091-1b06959ddc1d)
 * Accessed from: User selecting search icon on home page
 * Details:
-* User Stories
+* User Stories:
 
 ## Settings Screen
 * Accessed from: User selecting settings icon from profile
 * Details:
-* User Stories
+* User Stories:
 
 ## Offline Screen
 ![image](https://github.com/user-attachments/assets/522dbbde-14ae-478e-a93a-d0aa309bbac5)
 * Accessed from: User joining with no internet connection
 * Details:
-* User Stories
+* User Stories:
