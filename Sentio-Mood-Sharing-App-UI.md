@@ -36,6 +36,8 @@
   * Screen for user to add necessary app details when they are a new user
   * User enters name (first and last), username (unique, will require it to be unique and not proceed until user enters a unique one, will show error message), and role in the app (either a student or staff since description mentions both)
 * User Stories:
+  * US 03.01.01 : As a user, I want a profile with a unique username.
+
 
 ## Home Screen
 ![image](https://github.com/user-attachments/assets/9ed94c8a-8e4d-48f3-bcb3-65354b077dc5)
@@ -45,6 +47,11 @@
   * Has filter button in top corner to allow user to filter by:
     * Most recent week, emotional state, and/or reason why (user filters by a specific word)
 * User Stories:
+  * US 05.03.01 : As a participant, I want to view as a list the most recent mood events of the participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first). 
+  * US 05.04.01 : As a participant, I want to filter my mood following list to show only mood events that occurred in the most recent week. 
+  * US 05.05.01 : As a participant, I want to filter my mood following the list to show only mood events with a particular emotional state.
+  * US 05.06.01 : As a participant, I want to filter my mood following list to show only mood events whose reason why text contains a given word.
+
 
 ## Map Screen
 ![image](https://github.com/user-attachments/assets/89da713f-f8fa-4984-91c5-2e87acfcffe5)
