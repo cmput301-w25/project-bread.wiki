@@ -123,6 +123,9 @@
 ![image](https://github.com/user-attachments/assets/68b1e6f9-fafe-4949-8347-1c9e6bad1fab)
 * Accessed from: User selecting profile icon from taskbar
 * Details:
+  * User can view how their profile would look to others when they are searched and selected by another user
+  * This user perspective view allows them to select settings and access personal account settings
+  * User can view their followers, following, follow requests, and moods for today
 
 ## Search User Screen
 ![image](https://github.com/user-attachments/assets/dabf7bf1-80ec-4931-9091-1b06959ddc1d)
