@@ -13,7 +13,7 @@
 [Offline Screen](#offline-screen)  
 
 ## Overview
-![image](https://github.com/user-attachments/assets/4c6bff8f-525b-4210-95fe-adee40442fbf)
+![image](https://github.com/user-attachments/assets/96c5f748-e175-450b-aa6e-ca4844ba5351)
 
 ## Loading Screen
 * ![image](https://github.com/user-attachments/assets/50df31aa-8ec0-4714-9e51-c7e75868068c)
