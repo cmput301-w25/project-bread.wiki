@@ -136,6 +136,7 @@
 ## Settings Screen
 * Accessed from: User selecting settings icon from profile
 * Details:
+    * Allows user to edit profile picture, edit name, edit status, and delete account
 
 ## Offline Screen
 ![image](https://github.com/user-attachments/assets/522dbbde-14ae-478e-a93a-d0aa309bbac5)
