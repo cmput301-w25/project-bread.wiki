@@ -44,6 +44,7 @@
     * Most recent week, emotional state, and/or reason why (user filters by a specific word)
 
 ## Map Screen
+![image](https://github.com/user-attachments/assets/89da713f-f8fa-4984-91c5-2e87acfcffe5)
 * Accessed from: User selecting map icon on taskbar
 * Details:
   * Automatically shows all events within the last ???
