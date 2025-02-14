@@ -99,7 +99,7 @@
 
 
 ## Personal Mood History Screen
-![image](https://github.com/user-attachments/assets/bc18c187-b9a9-4603-97e5-9d7b4e9bf495)
+![Screenshot 2025-02-13 at 11 13 30 PM](https://github.com/user-attachments/assets/0968bf77-d948-4ec4-9227-57e264019feb)
 * Accessed from: User selecting storage icon from taskbar
 * Details:
     * Shows all mood histories of the user sorted in reverse chronological order (most recent coming first)
@@ -129,7 +129,7 @@
   * Also represents general profile format for all users
 
 ## Search User Screen
-![image](https://github.com/user-attachments/assets/dabf7bf1-80ec-4931-9091-1b06959ddc1d)
+![Screenshot 2025-02-13 at 11 13 49 PM](https://github.com/user-attachments/assets/f269483c-9e1c-44fe-b614-3e621a70b6e8)
 * Accessed from: User selecting search icon on home page
 * Details:
   * Allows user to search up other users through their unique username
@@ -145,7 +145,7 @@
     * Allows user to edit profile picture, edit name, edit status, and delete account
 
 ## Offline Screen
-![image](https://github.com/user-attachments/assets/522dbbde-14ae-478e-a93a-d0aa309bbac5)
+![Screenshot 2025-02-13 at 11 14 05 PM](https://github.com/user-attachments/assets/c0797648-7d76-4356-94a2-44d8a0ed1ad1)
 * Accessed from: User joining with no internet connection
 * Details:
   * Appears when user joins the app without internet connection or loses connection while using the app
