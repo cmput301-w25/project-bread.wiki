@@ -126,6 +126,7 @@
   * User can view how their profile would look to others when they are searched and selected by another user
   * This user perspective view allows them to select settings and access personal account settings
   * User can view their followers, following, follow requests, and moods for today
+  * Also represents general profile format for all users
 
 ## Search User Screen
 ![image](https://github.com/user-attachments/assets/dabf7bf1-80ec-4931-9091-1b06959ddc1d)
