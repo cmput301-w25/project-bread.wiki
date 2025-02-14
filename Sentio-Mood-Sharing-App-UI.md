@@ -14,6 +14,7 @@
 
 ## Overview
 ![OverviewUI](https://github.com/user-attachments/assets/ee3d81ba-6c2b-4f4e-99b6-56e501f49859)
+* Note: Red circles on taskbar will not be included in UI and are added to the diagram to provide clarity as to where user has selected to access this page
 
 ## Loading Screen
 * ![image](https://github.com/user-attachments/assets/50df31aa-8ec0-4714-9e51-c7e75868068c)
