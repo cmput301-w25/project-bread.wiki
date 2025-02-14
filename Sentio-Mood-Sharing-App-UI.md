@@ -47,7 +47,7 @@
   * Has filter button in top corner to allow user to filter by:
     * Most recent week, emotional state, and/or reason why (user filters by a specific word)
 * User Stories:
-  * US 05.03.01 : As a participant, I want to view as a list the most recent mood events of the participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first). 
+  * US 05.03.01 : As a participant, I want to view as a list the most recent mood events of the participants I am granted to follow, sorted by   date and time, in reverse chronological order (most recent coming first). 
   * US 05.04.01 : As a participant, I want to filter my mood following list to show only mood events that occurred in the most recent week. 
   * US 05.05.01 : As a participant, I want to filter my mood following the list to show only mood events with a particular emotional state.
   * US 05.06.01 : As a participant, I want to filter my mood following list to show only mood events whose reason why text contains a given word.
@@ -59,9 +59,13 @@
 * Details:
   * Automatically shows all events within the last ???
   * Filter button in top corner that allows user to filter based on:
-    * Mood type, location, and/or date and time
+  * Mood type, location, and/or date and time
   * Moods appear on the map as a colored dot (colors listed below in Add Mood Screen section)
 * User Stories:
+  * US 06.02.01 : As a participant, I want to see a map of the mood events (showing their emotional states) from my filtered mood history list    (that have locations).
+  * US 06.03.01 : As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my filtered mood following list (that have locations). 
+  * US 06.04.01 : As a participant, I want to see a map of the most recent mood event of every participant (showing their emotional states) if the event has a location and is within 5 km of my current location.
+
 
 ## Add Mood Screen
 ![image](https://github.com/user-attachments/assets/967e0dea-8f33-4825-9e3d-eb214f07afe8)
@@ -85,6 +89,15 @@
     * Photograph (maximum 65536 bytes, required)
     * Current location (optional)
 * User Stories:
+  * US 01.01.01 : As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional trigger, and optional social situation. 
+  * US 01.02.01 : As a participant, I want the emotional states to include at least: anger, confusion, disgust, fear, happiness, sadness, shame, and surprise. 
+  * US 01.03.01 : As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view. 
+  * US 02.01.01 : As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words). 
+  * US 02.02.01 : As a participant, I want to express the reason why for a mood event using a photograph. 
+  * US 02.03.01 : As a system administrator, I want the storage for each photographic image to be under 65536 bytes. 
+  * US 02.04.01 : As a participant, I want to specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd.
+  * US 06.01.01 : As a participant, I want to optionally attach my current location to a mood event.
+
 
 ## Personal Mood History Screen
 ![image](https://github.com/user-attachments/assets/bc18c187-b9a9-4603-97e5-9d7b4e9bf495)
@@ -98,6 +111,14 @@
       * Edit mood (with edit icon or swiping)
       * Delete a mood (shows message "Are you sure you want to delete")
 * User Stories:
+* US 04.01.01 : As a participant, I want to view as a list my mood history, sorted by date and time, in reverse chronological order (most recent coming first). 
+  * US 04.02.01 : As a participant, I want to filter my mood history list to show only mood events that occurred in the most recent week. 
+  * US 04.03.01 : As a participant, I want to filter my mood history list to show only mood events with a particular emotional state. 
+  * US 04.04.01 : As a participant, I want to filter my mood history list to show only mood events whose reason why text contains a given word.
+  * US 01.04.01 : As a participant, I want to view a given mood event and all its available details. 
+  * US 01.05.01 : As a participant, I want to edit the details of a given mood event of mine. 
+  * US 01.06.01 : As a participant, I want to delete a given mood event of mine.
+
 
 ## Profile Screen
 ![image](https://github.com/user-attachments/assets/68b1e6f9-fafe-4949-8347-1c9e6bad1fab)
@@ -109,14 +130,17 @@
 * Accessed from: User selecting search icon on home page
 * Details:
 * User Stories:
+  * US 05.01.01 : As a participant, I want to ask another participant to follow their most recent mood event. 
+  * US 05.02.01 : As a participant, I want to grant another participant permission to follow my most recent mood event. 
+
 
 ## Settings Screen
 * Accessed from: User selecting settings icon from profile
 * Details:
-* User Stories:
 
 ## Offline Screen
 ![image](https://github.com/user-attachments/assets/522dbbde-14ae-478e-a93a-d0aa309bbac5)
 * Accessed from: User joining with no internet connection
 * Details:
 * User Stories:
+  * US 07.01.01 : As a participant, I want to add, edit, or delete a mood event while offline, and have any of these changes synchronized once I get connectivity.
