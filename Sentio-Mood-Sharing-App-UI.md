@@ -19,7 +19,7 @@
 * ![image](https://github.com/user-attachments/assets/50df31aa-8ec0-4714-9e51-c7e75868068c)
 * Accessed from: User opening the app
 * Details:
-  * What shows on screen as user loads into the app upon opening
+  * Displays app logo and name on screen as user loads into the app upon opening
 
 ## Authentication Screen
 * ![image](https://github.com/user-attachments/assets/141e217d-ee3f-45b5-95ac-f48be5bcb6b9)
