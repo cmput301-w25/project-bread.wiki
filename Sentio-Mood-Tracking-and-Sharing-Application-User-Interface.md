@@ -53,6 +53,7 @@
   * Moods appear on the map as a colored dot (colors listed below in Add Mood Screen section)
 
 ## Add Mood Screen
+![image](https://github.com/user-attachments/assets/967e0dea-8f33-4825-9e3d-eb214f07afe8)
 * Accessed from: User selecting plus icon from taskbar
 * Details:
   * Emotional state details:
@@ -74,6 +75,7 @@
     * Current location (optional)
 
 ## Personal Mood History Screen
+![image](https://github.com/user-attachments/assets/bc18c187-b9a9-4603-97e5-9d7b4e9bf495)
 * Accessed from: User selecting storage icon from taskbar
 * Details:
     * Shows all mood histories of the user sorted in reverse chronological order (most recent coming first)
@@ -86,10 +88,12 @@
     * 
 
 ## Profile Screen
+![image](https://github.com/user-attachments/assets/68b1e6f9-fafe-4949-8347-1c9e6bad1fab)
 * Accessed from: User selecting profile icon from taskbar
 * Details:
 
 ## Search User Screen
+![image](https://github.com/user-attachments/assets/dabf7bf1-80ec-4931-9091-1b06959ddc1d)
 * Accessed from: User selecting search icon on home page
 * Details:
 
