@@ -80,7 +80,7 @@
     * Sadness (blue, 😢)
     * Shame (grey, 😔)
     * Surprise (pink, 😲)
-  *User is able to add a mood with the following details:
+  * User is able to add a mood with the following details:
     * Current date and time (required)
     * Emotional state (one of the listed above, required)
     * Trigger (optional)
