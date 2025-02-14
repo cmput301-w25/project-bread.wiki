@@ -96,11 +96,15 @@
 ![image](https://github.com/user-attachments/assets/dabf7bf1-80ec-4931-9091-1b06959ddc1d)
 * Accessed from: User selecting search icon on home page
 * Details:
+* User Stories
 
 ## Settings Screen
 * Accessed from: User selecting settings icon from profile
 * Details:
+* User Stories
 
 ## Offline Screen
+![image](https://github.com/user-attachments/assets/522dbbde-14ae-478e-a93a-d0aa309bbac5)
 * Accessed from: User joining with no internet connection
 * Details:
+* User Stories
