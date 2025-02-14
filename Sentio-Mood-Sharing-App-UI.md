@@ -27,7 +27,6 @@
 * Details:
   * Authentication provided by firebase
   * Provides added security so people can sign in with their University of Alberta accounts
-* User Stories:
 
 ## Sign Up Screen
 * ![image](https://github.com/user-attachments/assets/ff622b8a-cb90-44ed-bfd3-c4c934aad485)
