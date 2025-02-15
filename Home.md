@@ -6,3 +6,5 @@
 - All work related to Geo US 06 will be completed in Project Part 4.
 - This approach ensures a reasonable feature set that will allow us to complete the app in Project Part 4.
 - The workload distribution is approximately 50% in Part 3, which comfortably exceeds the 40% required mark.
+
+Complete breakdown: https://github.com/orgs/cmput301-w25/projects/10/views/2?sliceBy%5Bvalue%5D=Part+3
