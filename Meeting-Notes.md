@@ -1,3 +1,9 @@
+## Meeting 2025-02-11
+### Summary
+- Set milestones for project part 3 and project part 4
+- Brainstormed as a team on App UI
+- Clarified a lot of functional and non-functional requirements for the project with TA
+
 ## Meeting 2025-02-04
 ### Summary
 - Reviewing Project Part 2 description as a team to ensure understanding
