@@ -298,7 +298,7 @@
 
 <table>
     <tr>
-        <th colspan="2">LocationAttacher</th>
+        <th colspan="2">LocationHandler</th>
     </tr>
     <tr>
         <th>Responsibilities</th>
