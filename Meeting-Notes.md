@@ -3,6 +3,10 @@
 - Clarified with TA what the requirements are for project part 3
 - Proposed potential WOW factors to TA (AI chat bot, user statistics, etc.)
 - Discussed briefly about how to divide issues, branching strategy, planning future meetings (at least once a week outside of lab)
+### Action Items
+- Begin coding for project part 3 asap
+- Set up a time to regularly meet outside of the lab session
+- Begin UML diagram for the app
 
 ## Meeting 2025-02-11
 ### Summary
