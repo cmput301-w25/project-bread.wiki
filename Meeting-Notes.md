@@ -1,3 +1,9 @@
+## Meeting 2025-02-25
+### Summary
+- Clarified with TA what the requirements are for project part 3
+- Proposed potential WOW factors to TA (AI chat bot, user statistics, etc.)
+- Discussed briefly about how to divide issues, branching strategy, planning future meetings (at least once a week outside of lab)
+
 ## Meeting 2025-02-11
 ### Summary
 - Set milestones for project part 3 and project part 4
