@@ -1,13 +1,13 @@
-##Meeting 2025-02-28
-###Agenda
+## Meeting 2025-02-28
+### Agenda
 - Ensure all necessary tasks for P3 are assigned
 - Identify challenging and important tasks and divide fairly
 - Identify testing requirements and tasks
 - Plan deadlines
 - Plan regular meeting time
 
-##Meeting 2025-02-25
-###Summary
+## Meeting 2025-02-25
+### Summary
 - Clarified with TA what the requirements are for project part 3
 - Proposed potential WOW factors to TA (AI chat bot, user statistics, etc.)
 - Discussed briefly about how to divide issues, branching strategy, planning future meetings (at least once a week outside of lab)
