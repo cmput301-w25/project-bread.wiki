@@ -5,10 +5,6 @@
 - Identify testing requirements and tasks
 - Plan deadlines
 - Plan regular meeting time
-###Summary
-- 
-###Action Items
-- 
 
 ##Meeting 2025-02-25
 ###Summary
