@@ -5,6 +5,16 @@
 - Identify testing requirements and tasks
 - Plan deadlines
 - Plan regular meeting time
+### Summary
+- Aimed to finish basic functionality by the end of the weekend
+- Reminder to develop unit testing for aspects that involve UI
+- Discuss WOW factor ideas (hesitant on chatbot, expanded on user statistics, user photo taking)
+- Checked to make sure all P3 tasks are assigned
+- Identified challenging task (following and sharing) and planned to complete
+- Ensuring user testing throughout development
+- Try to have majority completed by Tuesday
+### Action Items
+- Keep grinding 💪
 
 ## Meeting 2025-02-25
 ### Summary
@@ -26,7 +36,6 @@
 ### Summary
 - Reviewing Project Part 2 description as a team to ensure understanding
 - Dividing tasks to work on for the project
-
 ### Action Items
 - Start designing UI with Figma: Animesh & Landys
 - Converting user stories into product requirements & CRC cards: Armaan, Maulik, Kartik, Farhan
@@ -36,7 +45,6 @@
 - Reviewed the project description as a team.
 - Divided tasks to create user stories.
 - Completed the functional requirements for Project 1.
-
 ### Action Items
 - Set up the repository to be ready for development.
 - Finalize and add user stories to the project board.
