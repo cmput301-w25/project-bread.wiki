@@ -13,6 +13,7 @@
 - Identified challenging task (following and sharing) and planned to complete
 - Ensuring user testing throughout development
 - Try to have majority completed by Tuesday
+- Using Lettucemeet to plan regular meetings
 ### Action Items
 - Keep grinding 💪
 
