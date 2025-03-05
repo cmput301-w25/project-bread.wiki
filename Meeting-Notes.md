@@ -1,6 +1,8 @@
 ## Meeting 2025-03-04
 ### Summary
-- 
+- Gave TA a walkthrough what we have currently
+- Asked about screen changing on different emulators and devices (said we should implement on one consistent emulator and to be sure that there are no major errors so that when he runs, it is still usable)
+- TA asked about current merging strategies and ensuring we are branching
 ### Action Items
 - 
 
