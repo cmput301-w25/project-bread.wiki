@@ -8,6 +8,7 @@
 ### Action Items
 - Add portions of your code to the UML diagram
 - Don't forget references
+- Lock in 💪
 
 ## Meeting 2025-03-04
 ### Summary
