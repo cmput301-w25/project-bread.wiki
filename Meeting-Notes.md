@@ -1,5 +1,16 @@
 ## Meeting 2025-03-04
 ### Summary
+- Met for our weekly check in 
+- Planned for completing whatever is left for P3 requirements
+- Clarified some confusion between AddMood functionality (no back button caused confusion, will turn into fragment in P4 so we have a navigation bar)
+- Clarified some misunderstanding on history and following filtering (tasks rearranged)
+- Walked through some P4 tasks and did some assigning to make sure we stay on track for completion
+### Action Items
+- Add portions of your code to the UML diagram
+- Don't forget references
+
+## Meeting 2025-03-04
+### Summary
 - Gave TA a walkthrough what we have currently
 - Asked about screen changing on different emulators and devices (said we should implement on one consistent emulator and to be sure that there are no major errors so that when he runs, it is still usable)
 - TA asked about current merging strategies and ensuring we are branching
