@@ -1,7 +1,25 @@
 ```mermaid
 classDiagram
+
+    EmotionalState --> MoodEvent
+    SocialSituation --> MoodEvent
+
     class MoodEvent {
-        
+        -String id
+        -String title
+        -Date timestamp
+        -String reason
+        -Map~String, Object~ geoInfo
+        -DocumentReference participantRef
+        -EmotionalState emotionalState
+        -SocialSituation socialSituation
+        -String trigger
+
+        +MoodEvent()
+        +MoodEvent(String title, String reason, EmotionalState emotionalState, DocumentReference participantRef)
+        +toString()
+        +generateGeoInfo()
+        +compareTo()
     }
 
     class EmotionalState {
