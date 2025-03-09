@@ -23,8 +23,8 @@ classDiagram
 
         +MoodEvent()
         +MoodEvent(String title, String reason, EmotionalState emotionalState, DocumentReference participantRef)
-        +toString()
-        +generateGeoInfo()
+        +toString() String
+        +generateGeoInfo() Map~String, Object~
         +compareTo()
     }
 
@@ -52,8 +52,8 @@ classDiagram
         WITH_COWORKERS
         WITH_STRANGERS
 
-        +toString()
-        -capitalizeFully()
+        +toString() String
+        -capitalizeFully()$ String
     }
 
     class Participant {
@@ -74,7 +74,7 @@ classDiagram
         -FirebaseService firebaseService
         -String TAG$
         +MoodEventRepository()
-        -CollectionReference getMoodEventCollRef()
+        -getMoodEventCollRef() CollectionReference
         +fetchEventsWithParticipantRef(participantRef, onSuccessListener, onFailureListener)
         +listenForEventsWithParticipantRef(participantRef, onSuccessListener, onFailureListener)
         +listenForEventsFromFollowing(username, onSuccessListener, onFailureListener)
@@ -86,7 +86,7 @@ classDiagram
     class ParticipantRepository {
         -FirebaseService firebaseService
         +ParticipantRepository()
-        -CollectionReference getParticipantCollRef()
+        -getParticipantCollRef() CollectionReference
         +fetchBaseParticipant(username, onSuccessListener, onFailureListener)
         +fetchParticipant(username, onSuccessListener, onFailureListener)
         +fetchParticipantByRef(participantRef, onSuccessListener, onFailureListener)
@@ -106,7 +106,7 @@ classDiagram
         -Boolean ISINITIALIZED$
         -FirebaseFirestore db
         +FirebaseService()
-        +FirebaseFirestore getDb()
+        +getDb() FirebaseFirestore
     }
 
     class MoodEventArrayAdapter {
