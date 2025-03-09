@@ -54,6 +54,7 @@ classDiagram
     }
 
     class SocialSituation {
+        <<enumeration>>
         NONE
         ALONE
         WITH_ONE_OTHER_PERSON
