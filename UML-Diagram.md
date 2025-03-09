@@ -10,6 +10,17 @@ classDiagram
     ParticipantRepository --> Participant
     ParticipantRepository --> FirebaseService
 
+    MoodEventArrayAdapter --> "0..n" MoodEvent
+    HomeMoodEventArrayAdapter --|> MoodEventArrayAdapter
+    HomeMoodEventArrayAdapter --> ParticipantRepository
+    HomeMoodEventArrayAdapter --> EmotionUtils
+    HomeMoodEventArrayAdapter --> ImageHandler
+
+    HistoryMoodEventArrayAdapter --|> MoodEventArrayAdapter
+    HistoryMoodEventArrayAdapter --> EmotionUtils
+
+    EmotionUtils --> EmotionalState
+
     class MoodEvent {
         -String id
         -String title
@@ -109,28 +120,62 @@ classDiagram
         +getDb() FirebaseFirestore
     }
 
+    class OnMoodEventClickListener {
+        <<interface>>
+        +onMoodClickEvent(MoodEvent moodEvent)
+    }
+
     class MoodEventArrayAdapter {
         <<Abstract>>
+        #Context context
+        #ArrayList<MoodEvent> events
+        #FirebaseAuth mAuth
+        #OnMoodEventClickListener clickListener
+        +MoodEventArrayAdapter(context, events)
+        +setOnMoodEventClickListener(listener)
     }
 
     class HomeMoodEventArrayAdapter {
-
+        +HomeMoodEventArrayAdapter(context, events)
+        +getView(position, convertView, parent)
     }
 
     class HistoryMoodEventArrayAdapter {
-
+        -Set~MoodEvent~ selectedEvents
+        -String participantUsername
+        + HistoryMoodEventArrayAdapter(context, events)
+        +getView(position, convertView, parent)
+        +getSelectedEvents()
     }
 
     class EmotionUtils {
-
+        -HashMap~EmotionalState, String~$ emotionEmoticonMap
+        +getEmoticon(emotion)$ String
+        +getColorResource(emotion)$ int
     }
 
     class ImageHandler {
-
+        +int MAXIMAGESIZE$
+        +float SCALEFACTOR$
+        +compressImageToBase64(context, uri)$ String
+        +compressBitmapToBase64(bitmap)$ String
+        -scaleBitmap(bitmap)$ Bitmap
+        +base64ToBitmap(base64)$ Bitmap
     }
 
     class LocationHandler {
-
+        -String TAG$
+        -LocationHandler instance$
+        -Context context
+        -FusedLocationProviderClient fusedLocationProviderClient
+        -Location lastLocation
+        -LocationCallback locationCallback
+        +getInstance(context)$ LocationHandler
+        +requestLocationPermission(permissionLauncher)
+        +fetchUserLocation()
+        -requestLocationUpdates()
+        +getLastLocation() Location
+        +stopLocationUpdates()
     }
 
     
