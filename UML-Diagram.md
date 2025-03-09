@@ -1,8 +1,14 @@
 ```mermaid
 classDiagram
 
-    EmotionalState --> MoodEvent
-    SocialSituation --> MoodEvent
+    MoodEvent --> EmotionalState
+    MoodEvent --> SocialSituation
+
+    MoodEventRepository --> MoodEvent
+    MoodEventRepository --> FirebaseService
+
+    ParticipantRepository --> Participant
+    ParticipantRepository --> FirebaseService
 
     class MoodEvent {
         -String id
@@ -51,19 +57,56 @@ classDiagram
     }
 
     class Participant {
+        -String username
+        -String email
+        -String firstName
+        -String lastName
+        -String profilePicture
+        -List~String~ followers
+        -List~String~ following
 
+        +Participant()
+        +Participant(String username, String email, String firstName, String lastName)
+        +toString()
     }
 
     class MoodEventRepository {
-
+        -FirebaseService firebaseService
+        -String TAG$
+        +MoodEventRepository()
+        -CollectionReference getMoodEventCollRef()
+        +fetchEventsWithParticipantRef(participantRef, onSuccessListener, onFailureListener)
+        +listenForEventsWithParticipantRef(participantRef, onSuccessListener, onFailureListener)
+        +listenForEventsFromFollowing(username, onSuccessListener, onFailureListener)
+        +addMoodEvent(moodEvent, onSuccessListener, onFailureListener)
+        +deleteMoodEvent(moodEvent, onSuccessListener, onFailureListener)
+        +updateMoodEvent(moodEvent, onSuccessListener, onFailureListener)
     }
 
     class ParticipantRepository {
-
+        -FirebaseService firebaseService
+        +ParticipantRepository()
+        -CollectionReference getParticipantCollRef()
+        +fetchBaseParticipant(username, onSuccessListener, onFailureListener)
+        +fetchParticipant(username, onSuccessListener, onFailureListener)
+        +fetchParticipantByRef(participantRef, onSuccessListener, onFailureListener)
+        +getParticipantRef(username)
+        +fetchFollowersAndFollowing(participant, onSuccessListener, onFailureListener)
+        +fetchFollowers(username, onSuccessListener, onFailureListener)
+        +fetchFollowing(username, onSuccessListener, onFailureListener)
+        +addParticipant(participant, onSuccessListener, onFailureListener)
+        +addFollower(username, followerUsername, onSuccessListener, onFailureListener)
+        +addFollowing(username, followingUsername, onSuccessListener, onFailureListener)
+        +checkIfUsernameExists(username, onSuccessListener, onFailureListener)
+        +checkIfAlreadyFollowed(username, followerUsername, onSuccessListener, onFailureListener)
+        +checkIfAlreadyFollowing(username, followingUsername, onSuccessListener, onFailureListener)
     }
 
     class FirebaseService {
-
+        -Boolean ISINITIALIZED$
+        -FirebaseFirestore db
+        +FirebaseService()
+        +FirebaseFirestore getDb()
     }
 
     class MoodEventArrayAdapter {
@@ -90,4 +133,5 @@ classDiagram
 
     }
 
+    
     ```
