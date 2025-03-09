@@ -19,3 +19,6 @@ turning date into string MoodEventArrayAdapter
 help with function that updates moods actively MoodEventRepository
 //https://firebase.google.com/docs/firestore/query-data/listen
 listenForEventsWithParticipantRef()
+
+updating user values SettingsFragment
+https://firebase.google.com/docs/firestore/manage-data/add-data 
