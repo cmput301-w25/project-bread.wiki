@@ -26,21 +26,18 @@ classDiagram
     Homepage --> AddMoodEventFragment
     Homepage --> HistoryFragment
     Homepage --> ProfileFragment
-    HomePage --> ActivityHomePageBinding
     HomePage --> FragmentManager
     HomePage --> FragmentTransaction
 
-    LoginPage --> FirebaseAuth
     LoginPage --> LocationHandler
-    LoginPage --> FirebaseUser
 
-    SignupPage --> AppCompatActivity
-    SignupPage --> FirebaseAuth
-    SignupPage --> FirebaseUser
     SignupPage --> ParticipantRepository
     SignupPage --> Participant
-    SignupPage --> UserProfileChangeRequest
 
+    AddMoodEventFragment --> MoodEventRepository : moodEventRepository
+    AddMoodEventFragment --> ParticipantRepository : participantRepository
+
+    %%model
     class MoodEvent {
         -String id
         -String title
@@ -102,6 +99,7 @@ classDiagram
         +toString()
     }
 
+    %%repository
     class MoodEventRepository {
         -FirebaseService firebaseService
         -String TAG$
@@ -134,6 +132,7 @@ classDiagram
         +checkIfAlreadyFollowing(username, followingUsername, onSuccessListener, onFailureListener)
     }
 
+    %%firebase
     class FirebaseService {
         -Boolean ISINITIALIZED$
         -FirebaseFirestore db
@@ -146,6 +145,7 @@ classDiagram
         +onMoodClickEvent(MoodEvent moodEvent)
     }
 
+    %%controller
     class MoodEventArrayAdapter {
         <<Abstract>>
         #Context context
@@ -169,6 +169,7 @@ classDiagram
         +getSelectedEvents()
     }
 
+    %%utils
     class EmotionUtils {
         -HashMap~EmotionalState, String~$ emotionEmoticonMap
         +getEmoticon(emotion)$ String
@@ -199,26 +200,11 @@ classDiagram
         +stopLocationUpdates()
     }
 
+    %%view
     class HomePage {
         -ActivityHomePageBinding binding
-        #onCreate(Bundle savedInstanceState): void
         -replaceFragment(Fragment): void
         +selectHomeNavigation(): void
-    }
-
-    class ActivityHomePageBinding {
-        +bottomNavigationView: View
-        +inflate(LayoutInflater): ActivityHomePageBinding
-        +getRoot(): View
-    }
-
-    class FragmentManager {
-        +beginTransaction(): FragmentTransaction
-    }
-
-    class FragmentTransaction {
-        +replace(int, Fragment): FragmentTransaction
-        +commit(): void
     }
 
     class LoginPage {
@@ -227,25 +213,10 @@ classDiagram
         -EditText emailEditText
         -EditText passwordEditText
         -FirebaseAuth mAuth
-        +onCreate(Bundle): void
-        +onStart(): void
-        +onStop(): void
         -signInUser(String, String, OnSuccessListener, OnFailureListener): void
     }
 
-    class FirebaseAuth {
-        +signInWithEmailAndPassword(String, String)
-    }
-
-    class FirebaseUser {
-        +getDisplayName() : String
-    }
-
-    class MainActivity {
-        #onCreate(Bundle): void
-    }
-
-    class AppCompatActivity
+    class MainActivity {    }
 
     class SignupPage {
         -static final String TAG
@@ -261,7 +232,6 @@ classDiagram
         -Button signupButton
         -FirebaseAuth mAuth
         -ParticipantRepository participantRepository
-        #onCreate(Bundle savedInstanceState): void
         -initializeUI(): void
         -setupListeners(): void
         -attemptSignup(): void
@@ -275,10 +245,25 @@ classDiagram
         -showLoading(boolean): void
     }
 
-    class UserProfileChangeRequest {
-        +Builder()
-        +setDisplayName(String): Builder
-        +build(): UserProfileChangeRequest
+    %%fragment
+    class AddMoodEventFragment {
+        - Spinner emotionalStateSpinner
+        - Spinner socialSituationSpinner
+        - EditText eventTitleEditText
+        - EditText reasonEditText
+        - EditText triggerEditText
+        - CheckBox locationCheckbox
+        - Button saveButton
+        - MoodEventRepository moodEventRepository
+        - ParticipantRepository participantRepository
+        - LocationHandler locationHandler
+        - ActivityResultLauncher~String~ requestPermissionLauncher
+        + onAttach(Context)
+        + onCreateView(LayoutInflater, ViewGroup, Bundle) : View
+        - saveMoodEvent() : void
+        - getCurrentUsername() : String
+        + onDestroyView()
+        + onDetach()
     }
     
     ```
