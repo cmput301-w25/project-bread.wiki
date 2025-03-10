@@ -7,10 +7,10 @@ Animesh:
 - Aim to finish US 02.04.01, 01.06.01. Fix bugs asap if there
 
 Armaan:
-- Aim to finish US 1.1.1, 2.1.1, 3.1.1, 4.1.1
+- Task
 
 Farhan:
-- Task
+- Aim to Finish both US 1.03.01 and 3.01.01, and fix the UI 
 
 Kartik:
 - Aim to finish both US 01.04.01 and part of US 01.02.01 w/ Maulik : add ui testing for US 01.04.01 and display minimal UI
@@ -30,10 +30,10 @@ Animesh:
 - Aim to finish US 01.05.01 w/ Kartik. Fine-tune UI. Start working on US 03.01.01, 05.01.01, and 05.02.01 after completing the assigned tasks.
 
 Armaan:
-- Aim to finish US 2.2.1, 2.3.1, 5.3.1, 6.1.1, and UI pages for Login and Signup
+- Task
 
 Farhan:
-- Task
+- Aim to Finish US 4.02.01 and 4.03.01, and just fix the UI and had to make sure the filtering was operating with Landys.
 
 Kartik:
 - Finish US 01.05.01, try to finish parts of US 05.01.01 (sending notification) with minimal ui, add UI testing for US 01.05.01 with minimal UI
