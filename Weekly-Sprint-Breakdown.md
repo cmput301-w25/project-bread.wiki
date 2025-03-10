@@ -1,7 +1,7 @@
 # Project Part 3
 ## Feb 24 - Mar 3
 ### Stories for the week:
-- 
+- Kartik:US 01.04.0 and US 01.02.01
 
 Animesh:
 - Aim to finish US 02.04.01, 01.06.01. Fix bugs asap if there
@@ -24,7 +24,8 @@ Maulik:
 
 ## Mar 3 - Mar 10
 ### Stories for the week:
-- 
+- Kartik : US 01.05.01 and US 05.01.01
+
 Animesh:
 - Aim to finish US 01.05.01 w/ Kartik. Fine-tune UI. Start working on US 03.01.01, 05.01.01, and 05.02.01 after completing the assigned tasks.
 
