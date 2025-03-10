@@ -302,6 +302,7 @@ classDiagram
 
     %% Adapter relationships
     MoodEventArrayAdapter --> "0..n" MoodEvent
+    MoodEventArrayAdapter --> OnMoodEventClickListener
     HomeMoodEventArrayAdapter --|> MoodEventArrayAdapter
     HomeMoodEventArrayAdapter --> ParticipantRepository
     HomeMoodEventArrayAdapter --> EmotionUtils
@@ -313,6 +314,8 @@ classDiagram
     EmotionUtils --> EmotionalState
 
     %% Activity relationships
+    MainActivity --> HomePage
+    MainActivity --> LoginPage
     HomePage --> HomeFragment
     HomePage --> MapFragment
     HomePage --> AddMoodEventFragment
