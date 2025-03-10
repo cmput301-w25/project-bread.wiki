@@ -218,7 +218,7 @@ classDiagram
 
     class FragmentTransaction {
         +replace(int, Fragment): FragmentTransaction
-        +commit() : void
+        +commit(): void
     }
 
     class LoginPage {
@@ -227,10 +227,10 @@ classDiagram
         -EditText emailEditText
         -EditText passwordEditText
         -FirebaseAuth mAuth
-        +onCreate(Bundle) : void
-        +onStart() : void
-        +onStop() : void
-        -signInUser(String, String, OnSuccessListener, OnFailureListener) : void
+        +onCreate(Bundle): void
+        +onStart(): void
+        +onStop(): void
+        -signInUser(String, String, OnSuccessListener, OnFailureListener): void
     }
 
     class FirebaseAuth {
@@ -261,24 +261,24 @@ classDiagram
         -Button signupButton
         -FirebaseAuth mAuth
         -ParticipantRepository participantRepository
-        #onCreate(Bundle savedInstanceState) : void
-        -initializeUI() : void
-        -setupListeners() : void
-        -attemptSignup() : void
-        -validateInputFields(String, String, String, String, String) : boolean
-        -checkUsernameAvailability(String, String, String, String, String) : void
-        -createUserAccount(String, String, String, String, String) : void
-        -updateUserProfile(FirebaseUser, String, String, String, String) : void
-        -saveUserToFirestore(String, String, String, String) : void
-        -saveToSharedPreferences(String) : void
-        -goToHomePage() : void
-        -showLoading(boolean) : void
+        #onCreate(Bundle savedInstanceState): void
+        -initializeUI(): void
+        -setupListeners(): void
+        -attemptSignup(): void
+        -validateInputFields(String, String, String, String, String): boolean
+        -checkUsernameAvailability(String, String, String, String, String): void
+        -createUserAccount(String, String, String, String, String): void
+        -updateUserProfile(FirebaseUser, String, String, String, String): void
+        -saveUserToFirestore(String, String, String, String): void
+        -saveToSharedPreferences(String): void
+        -goToHomePage(): void
+        -showLoading(boolean): void
     }
 
     class UserProfileChangeRequest {
-        + Builder()
-        + setDisplayName(String) : Builder
-        + build() : UserProfileChangeRequest
+        +Builder()
+        +setDisplayName(String): Builder
+        +build(): UserProfileChangeRequest
     }
     
     ```
