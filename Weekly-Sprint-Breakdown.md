@@ -41,7 +41,7 @@ Landys:
 - Task
 
 Maulik: 
--  Aim to finish parts of US 02.01.01, convert Add Mood functionality to a fragment, fix bug with timestamps that was causing the app to crash, and add tests
+-  Aim to finish parts of US 02.01.01, convert Add Mood functionality to a fragment, fix bug with timestamps that was causing the app to crash, UI improvements, and add tests for "Add Mood Events" functionality.
 
 # Project Part 4
 ## Mar 10 - Mar 17
