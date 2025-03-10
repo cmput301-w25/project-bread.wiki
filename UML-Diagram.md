@@ -321,8 +321,6 @@ classDiagram
     HomePage --> AddMoodEventFragment
     HomePage --> HistoryFragment
     HomePage --> ProfileFragment
-    HomePage --> FragmentManager
-    HomePage --> FragmentTransaction
     LoginPage --> LocationHandler
     SignupPage --> ParticipantRepository
     SignupPage --> Participant
