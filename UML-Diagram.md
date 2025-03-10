@@ -21,6 +21,26 @@ classDiagram
 
     EmotionUtils --> EmotionalState
 
+    Homepage --> HomeFragment
+    Homepage --> MapFragment
+    Homepage --> AddMoodEventFragment
+    Homepage --> HistoryFragment
+    Homepage --> ProfileFragment
+    HomePage --> ActivityHomePageBinding
+    HomePage --> FragmentManager
+    HomePage --> FragmentTransaction
+
+    LoginPage --> FirebaseAuth
+    LoginPage --> LocationHandler
+    LoginPage --> FirebaseUser
+
+    SignupPage --> AppCompatActivity
+    SignupPage --> FirebaseAuth
+    SignupPage --> FirebaseUser
+    SignupPage --> ParticipantRepository
+    SignupPage --> Participant
+    SignupPage --> UserProfileChangeRequest
+
     class MoodEvent {
         -String id
         -String title
@@ -179,5 +199,86 @@ classDiagram
         +stopLocationUpdates()
     }
 
+    class HomePage {
+        -ActivityHomePageBinding binding
+        #onCreate(Bundle savedInstanceState): void
+        -replaceFragment(Fragment): void
+        +selectHomeNavigation(): void
+    }
+
+    class ActivityHomePageBinding {
+        +bottomNavigationView: View
+        +inflate(LayoutInflater): ActivityHomePageBinding
+        +getRoot(): View
+    }
+
+    class FragmentManager {
+        +beginTransaction(): FragmentTransaction
+    }
+
+    class FragmentTransaction {
+        +replace(int, Fragment): FragmentTransaction
+        +commit() : void
+    }
+
+    class LoginPage {
+        -LocationHandler locationHandler
+        -ActivityResultLauncher<String> locationPermissionLauncher
+        -EditText emailEditText
+        -EditText passwordEditText
+        -FirebaseAuth mAuth
+        +onCreate(Bundle) : void
+        +onStart() : void
+        +onStop() : void
+        -signInUser(String, String, OnSuccessListener, OnFailureListener) : void
+    }
+
+    class FirebaseAuth {
+        +signInWithEmailAndPassword(String, String)
+    }
+
+    class FirebaseUser {
+        +getDisplayName() : String
+    }
+
+    class MainActivity {
+        #onCreate(Bundle): void
+    }
+
+    class AppCompatActivity
+
+    class SignupPage {
+        -static final String TAG
+        -static final int MIN_USERNAME_LENGTH
+        -static final int MIN_PASSWORD_LENGTH
+        -static final String USERNAME_PATTERN
+        -EditText usernameEditText
+        -EditText emailEditText
+        -EditText passwordEditText
+        -EditText firstNameEditText
+        -EditText lastNameEditText
+        -ProgressBar progressBar
+        -Button signupButton
+        -FirebaseAuth mAuth
+        -ParticipantRepository participantRepository
+        #onCreate(Bundle savedInstanceState) : void
+        -initializeUI() : void
+        -setupListeners() : void
+        -attemptSignup() : void
+        -validateInputFields(String, String, String, String, String) : boolean
+        -checkUsernameAvailability(String, String, String, String, String) : void
+        -createUserAccount(String, String, String, String, String) : void
+        -updateUserProfile(FirebaseUser, String, String, String, String) : void
+        -saveUserToFirestore(String, String, String, String) : void
+        -saveToSharedPreferences(String) : void
+        -goToHomePage() : void
+        -showLoading(boolean) : void
+    }
+
+    class UserProfileChangeRequest {
+        + Builder()
+        + setDisplayName(String) : Builder
+        + build() : UserProfileChangeRequest
+    }
     
     ```
