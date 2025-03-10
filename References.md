@@ -3,22 +3,28 @@ Navigation Bar Reference
 - Link: https://www.youtube.com/watch?v=jOFLmKMOcK0 
 - Date: 27/02/2025
 - Files used: activity_home_page.xml, HomePage.java
-- Code block: majority of activity_home_page, replaceFragment function in HomePage
+- Code block: majority of activity_home_page, replaceFragment method in HomePage
 
-finding current user HistoryFragment (will fix later) and MoodEventArrayAdapter
-//https://firebase.google.com/docs/auth/android/manage-users 
-FirebaseUser currentUser = FirebaseAuth.getInstance().getCurrentUser();
+Finding Current User
+- Link: //https://firebase.google.com/docs/auth/android/manage-users 
+- Date: 28/02/2025
+- Used in HistoryFragment.java and MoodEventArrayAdapter.java files 
+- Code used: FirebaseUser currentUser = FirebaseAuth.getInstance().getCurrentUser();
 
-turning date into string MoodEventArrayAdapter
-//https://stackoverflow.com/questions/5683728/convert-java-util-date-to-string 
-                Date eventDate = moodEvent.getTimestamp();
-                Format formatter = new SimpleDateFormat("yyyy-MM-dd HH:mm:ss");
-                String s = formatter.format(eventDate);
-                holder.date.setText(s);
+Turning Date Object Into String
+- Link: //https://stackoverflow.com/questions/5683728/convert-java-util-date-to-string 
+- Date: 01/03/2025
+- Files used: HistoryMoodEventArrayAdapter
+- Code: Format formatter = new SimpleDateFormat("yyyy-MM-dd HH:mm:ss");String s = formatter.format(eventDate);holder.date.setText(s);
 
-help with function that updates moods actively MoodEventRepository
-//https://firebase.google.com/docs/firestore/query-data/listen
-listenForEventsWithParticipantRef()
+Foundation for Function That Actively Listens for Mood Events
+- Link: //https://firebase.google.com/docs/firestore/query-data/listen
+- Date: 
+- Files: MoodEventRepository.java
+- Code: Integrated pieces of code from the link into listenForEventsWithParticipantRef() method
 
-updating user values SettingsFragment
-https://firebase.google.com/docs/firestore/manage-data/add-data 
+Updating User Values in SettingsFragment
+- Link: https://firebase.google.com/docs/firestore/manage-data/add-data#update-data
+- Date: 08/03/2025
+- Files: SettingsFragment.java
+- Code: Used similar implementation in link to implement updating values in editName() method
