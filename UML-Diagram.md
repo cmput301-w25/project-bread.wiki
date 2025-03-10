@@ -1,57 +1,9 @@
 ```mermaid
 classDiagram
-
-    MoodEvent --> EmotionalState
-    MoodEvent --> SocialSituation
-
-    MoodEventRepository --> MoodEvent
-    MoodEventRepository --> FirebaseService
-
-    ParticipantRepository --> Participant
-    ParticipantRepository --> FirebaseService
-
-    MoodEventArrayAdapter --> "0..n" MoodEvent
-    HomeMoodEventArrayAdapter --|> MoodEventArrayAdapter
-    HomeMoodEventArrayAdapter --> ParticipantRepository
-    HomeMoodEventArrayAdapter --> EmotionUtils
-    HomeMoodEventArrayAdapter --> ImageHandler
-
-    HistoryMoodEventArrayAdapter --|> MoodEventArrayAdapter
-    HistoryMoodEventArrayAdapter --> EmotionUtils
-
-    EmotionUtils --> EmotionalState
-
-    Homepage --> HomeFragment
-    Homepage --> MapFragment
-    Homepage --> AddMoodEventFragment
-    Homepage --> HistoryFragment
-    Homepage --> ProfileFragment
-    HomePage --> FragmentManager
-    HomePage --> FragmentTransaction
-
-    LoginPage --> LocationHandler
-
-    SignupPage --> ParticipantRepository
-    SignupPage --> Participant
-
-    AddMoodEventFragment --> MoodEventRepository
-    AddMoodEventFragment --> ParticipantRepository
-
-    HistoryFragment --> HistoryMoodEventArrayAdapter
-    HistoryFragment --> MoodEventRepository
-    HistoryFragment --> ParticipantRepository
-    HistoryFragment --> MoodEvent
-
-    HomeFragment --> HomeMoodEventArrayAdapter
-    HomeFragment --> MoodEventRepository
-    HomeFragment --> MoodEvent
-
-    ProfileFragment --> MoodEvent
-    ProfileFragment --> SettingsFragment
-
-    SettingsFragment --> ParticipantRepository
-
-    %%model
+    %% Use direction to organize the diagram
+    direction TB
+    
+    %% Group 1: Model Classes
     class MoodEvent {
         -String id
         -String title
@@ -67,7 +19,7 @@ classDiagram
         +MoodEvent(String title, String reason, EmotionalState emotionalState, DocumentReference participantRef)
         +toString() String
         +generateGeoInfo() Map~String, Object~
-        +compareTo()
+        +compareTo() int
     }
 
     class EmotionalState {
@@ -96,7 +48,7 @@ classDiagram
         WITH_STRANGERS
 
         +toString() String
-        -capitalizeFully()$ String
+        +capitalizeFully() String
     }
 
     class Participant {
@@ -110,127 +62,128 @@ classDiagram
 
         +Participant()
         +Participant(String username, String email, String firstName, String lastName)
-        +toString()
+        +toString() String
     }
 
-    %%repository
+    %% Group 2: Repositories
     class MoodEventRepository {
         -FirebaseService firebaseService
-        -String TAG$
+        -String TAG
         +MoodEventRepository()
         -getMoodEventCollRef() CollectionReference
-        +fetchEventsWithParticipantRef(participantRef, onSuccessListener, onFailureListener)
-        +listenForEventsWithParticipantRef(participantRef, onSuccessListener, onFailureListener)
-        +listenForEventsFromFollowing(username, onSuccessListener, onFailureListener)
-        +addMoodEvent(moodEvent, onSuccessListener, onFailureListener)
-        +deleteMoodEvent(moodEvent, onSuccessListener, onFailureListener)
-        +updateMoodEvent(moodEvent, onSuccessListener, onFailureListener)
+        +fetchEventsWithParticipantRef(DocumentReference participantRef, OnSuccessListener listener, OnFailureListener failureListener) void
+        +listenForEventsWithParticipantRef(DocumentReference participantRef, OnSuccessListener listener, OnFailureListener failureListener) void
+        +listenForEventsFromFollowing(String username, OnSuccessListener listener, OnFailureListener failureListener) void
+        +addMoodEvent(MoodEvent moodEvent, OnSuccessListener listener, OnFailureListener failureListener) void
+        +deleteMoodEvent(MoodEvent moodEvent, OnSuccessListener listener, OnFailureListener failureListener) void
+        +updateMoodEvent(MoodEvent moodEvent, OnSuccessListener listener, OnFailureListener failureListener) void
     }
 
     class ParticipantRepository {
         -FirebaseService firebaseService
         +ParticipantRepository()
         -getParticipantCollRef() CollectionReference
-        +fetchBaseParticipant(username, onSuccessListener, onFailureListener)
-        +fetchParticipant(username, onSuccessListener, onFailureListener)
-        +fetchParticipantByRef(participantRef, onSuccessListener, onFailureListener)
-        +getParticipantRef(username)
-        +fetchFollowersAndFollowing(participant, onSuccessListener, onFailureListener)
-        +fetchFollowers(username, onSuccessListener, onFailureListener)
-        +fetchFollowing(username, onSuccessListener, onFailureListener)
-        +addParticipant(participant, onSuccessListener, onFailureListener)
-        +addFollower(username, followerUsername, onSuccessListener, onFailureListener)
-        +addFollowing(username, followingUsername, onSuccessListener, onFailureListener)
-        +checkIfUsernameExists(username, onSuccessListener, onFailureListener)
-        +checkIfAlreadyFollowed(username, followerUsername, onSuccessListener, onFailureListener)
-        +checkIfAlreadyFollowing(username, followingUsername, onSuccessListener, onFailureListener)
+        +fetchBaseParticipant(String username, OnSuccessListener listener, OnFailureListener failureListener) void
+        +fetchParticipant(String username, OnSuccessListener listener, OnFailureListener failureListener) void
+        +fetchParticipantByRef(DocumentReference participantRef, OnSuccessListener listener, OnFailureListener failureListener) void
+        +getParticipantRef(String username) DocumentReference
+        +fetchFollowersAndFollowing(Participant participant, OnSuccessListener listener, OnFailureListener failureListener) void
+        +fetchFollowers(String username, OnSuccessListener listener, OnFailureListener failureListener) void
+        +fetchFollowing(String username, OnSuccessListener listener, OnFailureListener failureListener) void
+        +addParticipant(Participant participant, OnSuccessListener listener, OnFailureListener failureListener) void
+        +addFollower(String username, String followerUsername, OnSuccessListener listener, OnFailureListener failureListener) void
+        +addFollowing(String username, String followingUsername, OnSuccessListener listener, OnFailureListener failureListener) void
+        +checkIfUsernameExists(String username, OnSuccessListener listener, OnFailureListener failureListener) void
+        +checkIfAlreadyFollowed(String username, String followerUsername, OnSuccessListener listener, OnFailureListener failureListener) void
+        +checkIfAlreadyFollowing(String username, String followingUsername, OnSuccessListener listener, OnFailureListener failureListener) void
     }
 
-    %%firebase
+    %% Group 3: Services
     class FirebaseService {
-        -Boolean ISINITIALIZED$
+        -Boolean ISINITIALIZED
         -FirebaseFirestore db
         +FirebaseService()
         +getDb() FirebaseFirestore
     }
 
-    class OnMoodEventClickListener {
-        <<interface>>
-        +onMoodClickEvent(MoodEvent moodEvent)
-    }
-
-    %%controller
+    %% Group 4: Adapters
     class MoodEventArrayAdapter {
         <<Abstract>>
         #Context context
-        #ArrayList<MoodEvent> events
+        #ArrayList~MoodEvent~ events
         #FirebaseAuth mAuth
         #OnMoodEventClickListener clickListener
-        +MoodEventArrayAdapter(context, events)
-        +setOnMoodEventClickListener(listener)
+        +MoodEventArrayAdapter(Context context, ArrayList~MoodEvent~ events)
+        +setOnMoodEventClickListener(OnMoodEventClickListener listener) void
     }
 
     class HomeMoodEventArrayAdapter {
-        +HomeMoodEventArrayAdapter(context, events)
-        +getView(position, convertView, parent)
+        +HomeMoodEventArrayAdapter(Context context, ArrayList~MoodEvent~ events)
+        +getView(int position, View convertView, ViewGroup parent) View
     }
 
     class HistoryMoodEventArrayAdapter {
         -Set~MoodEvent~ selectedEvents
         -String participantUsername
-        +HistoryMoodEventArrayAdapter(context, events)
-        +getView(position, convertView, parent)
-        +getSelectedEvents()
+        +HistoryMoodEventArrayAdapter(Context context, ArrayList~MoodEvent~ events)
+        +getView(int position, View convertView, ViewGroup parent) View
+        +getSelectedEvents() Set~MoodEvent~
     }
 
-    %%utils
+    %% Group 5: Utils
     class EmotionUtils {
-        -HashMap~EmotionalState, String~$ emotionEmoticonMap
-        +getEmoticon(emotion)$ String
-        +getColorResource(emotion)$ int
+        -HashMap~EmotionalState, String~ emotionEmoticonMap
+        +getEmoticon(EmotionalState emotion) String
+        +getColorResource(EmotionalState emotion) int
     }
 
     class ImageHandler {
-        +int MAXIMAGESIZE$
-        +float SCALEFACTOR$
-        +compressImageToBase64(context, uri)$ String
-        +compressBitmapToBase64(bitmap)$ String
-        -scaleBitmap(bitmap)$ Bitmap
-        +base64ToBitmap(base64)$ Bitmap
+        +int MAXIMAGESIZE
+        +float SCALEFACTOR
+        +compressImageToBase64(Context context, Uri uri) String
+        +compressBitmapToBase64(Bitmap bitmap) String
+        -scaleBitmap(Bitmap bitmap) Bitmap
+        +base64ToBitmap(String base64) Bitmap
     }
 
     class LocationHandler {
-        -String TAG$
-        -LocationHandler instance$
+        -String TAG
+        -LocationHandler instance
         -Context context
         -FusedLocationProviderClient fusedLocationProviderClient
         -Location lastLocation
         -LocationCallback locationCallback
-        +getInstance(context)$ LocationHandler
-        +requestLocationPermission(permissionLauncher)
-        +fetchUserLocation()
-        -requestLocationUpdates()
+        +getInstance(Context context) LocationHandler
+        +requestLocationPermission(ActivityResultLauncher permissionLauncher) void
+        +fetchUserLocation() void
+        -requestLocationUpdates() void
         +getLastLocation() Location
-        +stopLocationUpdates()
+        +stopLocationUpdates() void
     }
 
-    %%view
+    class OnMoodEventClickListener {
+        <<interface>>
+        +onMoodClickEvent(MoodEvent moodEvent) void
+    }
+
+    %% Group 6: Activities
+    class MainActivity {
+    }
+
     class HomePage {
         -ActivityHomePageBinding binding
-        -replaceFragment(Fragment): void
-        +selectHomeNavigation(): void
+        -replaceFragment(Fragment fragment) void
+        +selectHomeNavigation() void
     }
 
     class LoginPage {
         -LocationHandler locationHandler
-        -ActivityResultLauncher<String> locationPermissionLauncher
+        -ActivityResultLauncher~String~ locationPermissionLauncher
         -EditText emailEditText
         -EditText passwordEditText
         -FirebaseAuth mAuth
-        -signInUser(String, String, OnSuccessListener, OnFailureListener): void
+        -signInUser(String email, String password, OnSuccessListener listener, OnFailureListener failureListener) void
     }
-
-    class MainActivity {    }
 
     class SignupPage {
         -static final String TAG
@@ -246,20 +199,80 @@ classDiagram
         -Button signupButton
         -FirebaseAuth mAuth
         -ParticipantRepository participantRepository
-        -initializeUI(): void
-        -setupListeners(): void
-        -attemptSignup(): void
-        -validateInputFields(String, String, String, String, String): boolean
-        -checkUsernameAvailability(String, String, String, String, String): void
-        -createUserAccount(String, String, String, String, String): void
-        -updateUserProfile(FirebaseUser, String, String, String, String): void
-        -saveUserToFirestore(String, String, String, String): void
-        -saveToSharedPreferences(String): void
-        -goToHomePage(): void
-        -showLoading(boolean): void
+        -initializeUI() void
+        -setupListeners() void
+        -attemptSignup() void
+        -validateInputFields(String username, String email, String password, String firstName, String lastName) boolean
+        -checkUsernameAvailability(String username, String email, String password, String firstName, String lastName) void
+        -createUserAccount(String username, String email, String password, String firstName, String lastName) void
+        -updateUserProfile(FirebaseUser user, String username, String firstName, String lastName, String email) void
+        -saveUserToFirestore(String username, String email, String firstName, String lastName) void
+        -saveToSharedPreferences(String username) void
+        -goToHomePage() void
+        -showLoading(boolean isLoading) void
     }
 
-    %%fragment
+    %% Group 7: Fragments
+    class HomeFragment {
+        -ArrayList~MoodEvent~ moodEventArrayList
+        -HomeMoodEventArrayAdapter moodEventArrayAdapter
+        -MoodEventRepository moodEventRepository
+        -FirebaseAuth mAuth
+        -ListView moodEventListView
+        -FloatingActionButton filterButton
+        -ArrayList~MoodEvent~ allMoodEvents
+        -boolean isFilteringByWeek
+        -EmotionalState selectedEmotionalState
+        -String searchKeyword
+        -fetchMoodEvents() void
+        -showMoodDetailsDialog(MoodEvent moodEvent) void
+        -showFilterDialog() void
+        -applyFilters() void
+        -filterByRecentWeek(ArrayList~MoodEvent~ events) ArrayList~MoodEvent~
+        -filterByEmotionalState(ArrayList~MoodEvent~ events, EmotionalState state) ArrayList~MoodEvent~
+        -filterByKeyword(ArrayList~MoodEvent~ events, String keyword) ArrayList~MoodEvent~
+        -resetFilters() void
+    }
+
+    class HistoryFragment {
+        -ListView moodEventListView
+        -ArrayList~MoodEvent~ moodEventArrayList
+        -HistoryMoodEventArrayAdapter moodArrayAdapter
+        -MoodEventRepository moodsRepo
+        -ParticipantRepository userRepo
+        -Set~MoodEvent~ selectedEvents
+        -String username
+        -DocumentReference participantRef
+        -FloatingActionButton filterButton
+        -ArrayList~MoodEvent~ allMoodEvents
+        -boolean isFilteringByWeek
+        -EmotionalState selectedEmotionalState
+        -String searchKeyword
+        -fetchParticipantAndLoadEvents() void
+        -loadMoodEvents() void
+        -showDeleteConfirmationDialog() void
+        -deleteSelectedMoodEvents() void
+        -showMoodDetailsDialog(MoodEvent moodEvent) void
+        -showEditMoodDialog(MoodEvent moodEvent) void
+        -showFilterDialog() void
+        -applyFilters() void
+        -filterByRecentWeek(ArrayList~MoodEvent~ events) ArrayList~MoodEvent~
+        -filterByEmotionalState(ArrayList~MoodEvent~ events, EmotionalState state) ArrayList~MoodEvent~
+        -filterByKeyword(ArrayList~MoodEvent~ events, String keyword) ArrayList~MoodEvent~
+        -resetFilters() void
+    }
+
+    class ProfileFragment {
+        +showMoodDetailsDialog(MoodEvent moodEvent) void
+    }
+
+    class SettingsFragment {
+        +editName() void
+    }
+    
+    class MapFragment {
+    }
+
     class AddMoodEventFragment {
         -Spinner emotionalStateSpinner
         -Spinner socialSituationSpinner
@@ -272,65 +285,57 @@ classDiagram
         -ParticipantRepository participantRepository
         -LocationHandler locationHandler
         -ActivityResultLauncher~String~ requestPermissionLauncher
-        -saveMoodEvent(): void
-        -getCurrentUsername(): String
+        -saveMoodEvent() void
+        -getCurrentUsername() String
     }
 
-    class HistoryFragment {
-        -ListView moodEventListView
-        -ArrayList<MoodEvent> moodEventArrayList
-        -HistoryMoodEventArrayAdapter moodArrayAdapter
-        -MoodEventRepository moodsRepo
-        -ParticipantRepository userRepo
-        -Set<MoodEvent> selectedEvents
-        -String username
-        -DocumentReference participantRef
-        -FloatingActionButton filterButton
-        -ArrayList<MoodEvent> allMoodEvents
-        -boolean isFilteringByWeek
-        -MoodEvent.EmotionalState selectedEmotionalState
-        -String searchKeyword
-        -fetchParticipantAndLoadEvents(): void
-        -loadMoodEvents(): void
-        -showDeleteConfirmationDialog(): void
-        -deleteSelectedMoodEvents(): void
-        -showMoodDetailsDialog(MoodEvent): void
-        -showEditMoodDialog(MoodEvent): void
-        -showFilterDialog(): void
-        -applyFilters(): void
-        -filterByRecentWeek(ArrayList<MoodEvent>): ArrayList<MoodEvent>
-        -filterByEmotionalState(ArrayList<MoodEvent>, MoodEvent.EmotionalState): ArrayList<MoodEvent>
-        -filterByKeyword(ArrayList<MoodEvent>, String): ArrayList<MoodEvent>
-        -resetFilters(): void
-    }
+    %% Relationships - Organized by layers to reduce crossing lines
+    %% Model relationships
+    MoodEvent --> EmotionalState
+    MoodEvent --> SocialSituation
 
-    class HomeFragment {
-        -ArrayList<MoodEvent> moodEventArrayList
-        -HomeMoodEventArrayAdapter moodEventArrayAdapter
-        -MoodEventRepository moodEventRepository
-        -FirebaseAuth mAuth
-        -ListView moodEventListView
-        -FloatingActionButton filterButton
-        -ArrayList<MoodEvent> allMoodEvents
-        -boolean isFilteringByWeek
-        -MoodEvent.EmotionalState selectedEmotionalState
-        -String searchKeyword
-        -fetchMoodEvents(): void
-        -showMoodDetailsDialog(MoodEvent): void
-        -showFilterDialog(): void
-        -applyFilters(): void
-        -filterByRecentWeek(ArrayList<MoodEvent>): ArrayList<MoodEvent>
-        -filterByEmotionalState(ArrayList<MoodEvent>, MoodEvent.EmotionalState): ArrayList<MoodEvent>
-        -filterByKeyword(ArrayList<MoodEvent>, String): ArrayList<MoodEvent>
-        -resetFilters(): void
-    }
+    %% Repository relationships
+    MoodEventRepository --> MoodEvent
+    MoodEventRepository --> FirebaseService
+    ParticipantRepository --> Participant
+    ParticipantRepository --> FirebaseService
 
-    class ProfileFragment {
-        +showMoodDetailsDialog(MoodEvent): void
-    }
+    %% Adapter relationships
+    MoodEventArrayAdapter --> "0..n" MoodEvent
+    HomeMoodEventArrayAdapter --|> MoodEventArrayAdapter
+    HomeMoodEventArrayAdapter --> ParticipantRepository
+    HomeMoodEventArrayAdapter --> EmotionUtils
+    HomeMoodEventArrayAdapter --> ImageHandler
+    HistoryMoodEventArrayAdapter --|> MoodEventArrayAdapter
+    HistoryMoodEventArrayAdapter --> EmotionUtils
 
-    class SettingsFragment {
-        +editName(): void
-    }
+    %% Utilities relationships
+    EmotionUtils --> EmotionalState
+
+    %% Activity relationships
+    HomePage --> HomeFragment
+    HomePage --> MapFragment
+    HomePage --> AddMoodEventFragment
+    HomePage --> HistoryFragment
+    HomePage --> ProfileFragment
+    HomePage --> FragmentManager
+    HomePage --> FragmentTransaction
+    LoginPage --> LocationHandler
+    SignupPage --> ParticipantRepository
+    SignupPage --> Participant
+
+    %% Fragment relationships
+    AddMoodEventFragment --> MoodEventRepository
+    AddMoodEventFragment --> ParticipantRepository
+    HistoryFragment --> HistoryMoodEventArrayAdapter
+    HistoryFragment --> MoodEventRepository
+    HistoryFragment --> ParticipantRepository
+    HistoryFragment --> MoodEvent
+    HomeFragment --> HomeMoodEventArrayAdapter
+    HomeFragment --> MoodEventRepository
+    HomeFragment --> MoodEvent
+    ProfileFragment --> MoodEvent
+    ProfileFragment --> SettingsFragment
+    SettingsFragment --> ParticipantRepository
     
     ```
