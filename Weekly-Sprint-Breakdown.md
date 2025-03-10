@@ -19,7 +19,7 @@ Landys:
 - Task
 
 Maulik: 
-- Aim to Finish US 01.01.01, and parts of 01.02.01 and 06.01.01.
+- Aim to Finish US 01.01.01 (UI and logic), and parts of 01.02.01 and 06.01.01.
 
 
 ## Mar 3 - Mar 10
