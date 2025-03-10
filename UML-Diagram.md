@@ -34,8 +34,22 @@ classDiagram
     SignupPage --> ParticipantRepository
     SignupPage --> Participant
 
-    AddMoodEventFragment --> MoodEventRepository : moodEventRepository
-    AddMoodEventFragment --> ParticipantRepository : participantRepository
+    AddMoodEventFragment --> MoodEventRepository
+    AddMoodEventFragment --> ParticipantRepository
+
+    HistoryFragment --> HistoryMoodEventArrayAdapter
+    HistoryFragment --> MoodEventRepository
+    HistoryFragment --> ParticipantRepository
+    HistoryFragment --> MoodEvent
+
+    HomeFragment --> HomeMoodEventArrayAdapter
+    HomeFragment --> MoodEventRepository
+    HomeFragment --> MoodEvent
+
+    ProfileFragment --> MoodEvent
+    ProfileFragment --> SettingsFragment
+
+    SettingsFragment --> ParticipantRepository
 
     %%model
     class MoodEvent {
@@ -164,7 +178,7 @@ classDiagram
     class HistoryMoodEventArrayAdapter {
         -Set~MoodEvent~ selectedEvents
         -String participantUsername
-        + HistoryMoodEventArrayAdapter(context, events)
+        +HistoryMoodEventArrayAdapter(context, events)
         +getView(position, convertView, parent)
         +getSelectedEvents()
     }
@@ -247,23 +261,76 @@ classDiagram
 
     %%fragment
     class AddMoodEventFragment {
-        - Spinner emotionalStateSpinner
-        - Spinner socialSituationSpinner
-        - EditText eventTitleEditText
-        - EditText reasonEditText
-        - EditText triggerEditText
-        - CheckBox locationCheckbox
-        - Button saveButton
-        - MoodEventRepository moodEventRepository
-        - ParticipantRepository participantRepository
-        - LocationHandler locationHandler
-        - ActivityResultLauncher~String~ requestPermissionLauncher
-        + onAttach(Context)
-        + onCreateView(LayoutInflater, ViewGroup, Bundle) : View
-        - saveMoodEvent() : void
-        - getCurrentUsername() : String
-        + onDestroyView()
-        + onDetach()
+        -Spinner emotionalStateSpinner
+        -Spinner socialSituationSpinner
+        -EditText eventTitleEditText
+        -EditText reasonEditText
+        -EditText triggerEditText
+        -CheckBox locationCheckbox
+        -Button saveButton
+        -MoodEventRepository moodEventRepository
+        -ParticipantRepository participantRepository
+        -LocationHandler locationHandler
+        -ActivityResultLauncher~String~ requestPermissionLauncher
+        -saveMoodEvent(): void
+        -getCurrentUsername(): String
+    }
+
+    class HistoryFragment {
+        -ListView moodEventListView
+        -ArrayList<MoodEvent> moodEventArrayList
+        -HistoryMoodEventArrayAdapter moodArrayAdapter
+        -MoodEventRepository moodsRepo
+        -ParticipantRepository userRepo
+        -Set<MoodEvent> selectedEvents
+        -String username
+        -DocumentReference participantRef
+        -FloatingActionButton filterButton
+        -ArrayList<MoodEvent> allMoodEvents
+        -boolean isFilteringByWeek
+        -MoodEvent.EmotionalState selectedEmotionalState
+        -String searchKeyword
+        -fetchParticipantAndLoadEvents(): void
+        -loadMoodEvents(): void
+        -showDeleteConfirmationDialog(): void
+        -deleteSelectedMoodEvents(): void
+        -showMoodDetailsDialog(MoodEvent): void
+        -showEditMoodDialog(MoodEvent): void
+        -showFilterDialog(): void
+        -applyFilters(): void
+        -filterByRecentWeek(ArrayList<MoodEvent>): ArrayList<MoodEvent>
+        -filterByEmotionalState(ArrayList<MoodEvent>, MoodEvent.EmotionalState): ArrayList<MoodEvent>
+        -filterByKeyword(ArrayList<MoodEvent>, String): ArrayList<MoodEvent>
+        -resetFilters(): void
+    }
+
+    class HomeFragment {
+        -ArrayList<MoodEvent> moodEventArrayList
+        -HomeMoodEventArrayAdapter moodEventArrayAdapter
+        -MoodEventRepository moodEventRepository
+        -FirebaseAuth mAuth
+        -ListView moodEventListView
+        -FloatingActionButton filterButton
+        -ArrayList<MoodEvent> allMoodEvents
+        -boolean isFilteringByWeek
+        -MoodEvent.EmotionalState selectedEmotionalState
+        -String searchKeyword
+        -fetchMoodEvents(): void
+        -showMoodDetailsDialog(MoodEvent): void
+        -showFilterDialog(): void
+        -applyFilters(): void
+        -filterByRecentWeek(ArrayList<MoodEvent>): ArrayList<MoodEvent>
+        -filterByEmotionalState(ArrayList<MoodEvent>, MoodEvent.EmotionalState): ArrayList<MoodEvent>
+        -filterByKeyword(ArrayList<MoodEvent>, String): ArrayList<MoodEvent>
+        -resetFilters(): void
+    }
+
+    class ProfileFragment {
+        +showMoodDetailsDialog(MoodEvent): void
+    }
+
+    class SettingsFragment {
+        +editName(): void
     }
     
     ```
