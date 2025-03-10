@@ -30,7 +30,7 @@ Animesh:
 - Aim to finish US 01.05.01 w/ Kartik. Fine-tune UI. Start working on US 03.01.01, 05.01.01, and 05.02.01 after completing the assigned tasks.
 
 Armaan:
-- Task
+- Aim to finish US 2.2.1, 2.3.1, 5.3.1, 6.1.1, and UI pages for Login and Signup
 
 Farhan:
 - Aim to Finish US 4.02.01 and 4.03.01, and just fix the UI and had to make sure the filtering was operating with Landys.
