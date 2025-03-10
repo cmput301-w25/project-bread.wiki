@@ -7,7 +7,7 @@ Animesh:
 - Aim to finish US 02.04.01, 01.06.01. Fix bugs asap if there
 
 Armaan:
-- Task
+- Aim to finish US 1.1.1, 2.1.1, 3.1.1, 4.1.1
 
 Farhan:
 - Task
@@ -30,7 +30,7 @@ Animesh:
 - Aim to finish US 01.05.01 w/ Kartik. Fine-tune UI. Start working on US 03.01.01, 05.01.01, and 05.02.01 after completing the assigned tasks.
 
 Armaan:
-- Task
+- Aim to finish US 2.2.1, 2.3.1, 5.3.1, 6.1.1, and UI pages for Login and Signup
 
 Farhan:
 - Task
