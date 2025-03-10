@@ -56,7 +56,7 @@ Farhan:
 - Task
   
 Kartik:
-- Task
+- Finish US 01.05.01, try to finish parts of US 05.01.01 (sending notification) with minimal ui
 
 Landys:
 - Task
