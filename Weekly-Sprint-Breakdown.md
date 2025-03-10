@@ -1,6 +1,6 @@
-## Project Part 3
-### Feb 24 - Mar 3
-Stories for the week:
+# Project Part 3
+## Feb 24 - Mar 3
+### Stories for the week:
 - 
 
 Animesh:
@@ -22,7 +22,7 @@ Maulik:
 - Task
 
 
-### Mar 3 - Mar 10
+## Mar 3 - Mar 10
 Animesh:
 - Task
 
@@ -41,9 +41,9 @@ Landys:
 Maulik: 
 - Task
 
-## Project Part 4
-### Mar 10 - Mar 17
-Stories for the week:
+# Project Part 4
+## Mar 10 - Mar 17
+### Stories for the week:
 - 
 
 Animesh:
@@ -86,8 +86,8 @@ Landys:
 Maulik: 
 - Task 
 
-### Mar 24 - Mar 28
-Stories for the week:
+## Mar 24 - Mar 28
+### Stories for the week:
 - 
 
 Animesh:
