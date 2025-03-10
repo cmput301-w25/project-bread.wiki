@@ -13,7 +13,7 @@ Farhan:
 - Task
 
 Kartik:
-- Aim to finish both US 01.04.01 and part of US 01.02.01 w/ Maulik : with minimal ui for testing
+- Aim to finish both US 01.04.01 and part of US 01.02.01 w/ Maulik : add ui testing for US 01.04.01 and display minimal UI
 
 Landys:
 - Task
@@ -33,7 +33,7 @@ Farhan:
 - Task
 
 Kartik:
-- Finish US 01.05.01, try to finish parts of US 05.01.01 (sending notification) with minimal ui
+- Finish US 01.05.01, try to finish parts of US 05.01.01 (sending notification) with minimal ui, add UI testing for US 01.05.01 with minimal UI
 
 Landys:
 - Task
