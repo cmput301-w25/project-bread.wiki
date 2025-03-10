@@ -19,7 +19,7 @@ Turning Date Object Into String
 
 Foundation for Function That Actively Listens for Mood Events
 - Link: //https://firebase.google.com/docs/firestore/query-data/listen
-- Date: 
+- Date: 28/02/2025
 - Files: MoodEventRepository.java
 - Code: Integrated pieces of code from the link into listenForEventsWithParticipantRef() method
 
