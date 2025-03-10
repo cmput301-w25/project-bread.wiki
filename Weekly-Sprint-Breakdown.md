@@ -39,7 +39,7 @@ Kartik:
 - Finish US 01.05.01, try to finish parts of US 05.01.01 (sending notification) with minimal ui, add UI testing for US 01.05.01 with minimal UI
 
 Landys:
-- Task
+- US 05.04.01 (initially worked on history page then swapped with Farhan and implemented following sorting), US 05.05.01 (following page filtering by most recent), US 05.06.01 (filtering following by reason), and also implemented settings page
 
 Maulik: 
 -  Aim to finish parts of US 02.01.01, convert Add Mood functionality to a fragment, fix bug with timestamps that was causing the app to crash, UI improvements, and add tests for "Add Mood Events" functionality.
