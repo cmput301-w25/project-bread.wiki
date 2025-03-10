@@ -15,11 +15,30 @@ classDiagram
         -SocialSituation socialSituation
         -String trigger
 
-        +MoodEvent()
-        +MoodEvent(String title, String reason, EmotionalState emotionalState, DocumentReference participantRef)
-        +toString() String
-        +generateGeoInfo() Map~String, Object~
-        +compareTo() int
+        + MoodEvent()
+        + MoodEvent(String title, String reason, EmotionalState emotionalState, DocumentReference participantRef)
+        + Date getTimestamp()
+        + void setTimestamp(Date timestamp)
+        + String getTitle()
+        + void setTitle(String title)
+        + String getReason()
+        + void setReason(String reason)
+        + EmotionalState getEmotionalState()
+        + void setEmotionalState(EmotionalState emotionalState)
+        + String getId()
+        + void setId(String id)
+        + DocumentReference getParticipantRef()
+        + void setParticipantRef(DocumentReference participantRef)
+        + SocialSituation getSocialSituation()
+        + void setSocialSituation(SocialSituation socialSituation)
+        + String getAttachedImage()
+        + void setAttachedImage(String attachedImage)
+        + Map<String, Object> getGeoInfo()
+        + void setGeoInfo(Map<String, Object> geoInfo)
+        + String getTrigger()
+        + void setTrigger(String trigger)
+        + Map<String, Object> generateGeoInfo(Location location)
+        + int compareTo(MoodEvent event)
     }
 
     class EmotionalState {
