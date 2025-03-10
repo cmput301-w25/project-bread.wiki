@@ -7,7 +7,7 @@ Animesh:
 - Aim to finish US 02.04.01, 01.06.01. Fix bugs asap if there
 
 Armaan:
-- Task
+- Aim to finish US 1.1.1, 2.1.1, 3.1.1, 4.1.1
 
 Farhan:
 - Aim to Finish both US 1.03.01 and 3.01.01, and fix the UI 
