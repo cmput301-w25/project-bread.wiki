@@ -1,7 +1,7 @@
 ## Project Part 3
 ### Feb 24 - Mar 3
 Animesh:
-- Task
+- Aim to finish US 02.04.01 01.06.01.
 
 Armaan:
 - Task
