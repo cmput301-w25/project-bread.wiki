@@ -79,9 +79,22 @@ classDiagram
         -List~String~ followers
         -List~String~ following
 
-        +Participant()
-        +Participant(String username, String email, String firstName, String lastName)
-        +toString() String
+        + Participant()
+        + Participant(String username, String email, String firstName, String lastName)
+        + String getUsername()
+        + void setUsername(String username)
+        + String getEmail()
+        + void setEmail(String email)
+        + String getFirstName()
+        + void setFirstName(String firstName)
+        + String getLastName()
+        + void setLastName(String lastName)
+        + List<String> getFollowers()
+        + void setFollowers(List<String> followers)
+        + List<String> getFollowing()
+        + void setFollowing(List<String> following)
+        + String getProfilePicture()
+        + void setProfilePicture(String profilePicture)
     }
 
     %% Group 2: Repositories
