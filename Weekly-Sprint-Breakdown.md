@@ -16,7 +16,7 @@ Kartik:
 - Aim to finish both US 01.04.01 and part of US 01.02.01 w/ Maulik : add ui testing for US 01.04.01 and display minimal UI
 
 Landys:
-- Task
+- US 01.04.01 (this task and implemented the navigation bar), 02.04.01. 04.01.01 (settings up mood history page)
 
 Maulik: 
 - Aim to Finish US 01.01.01 (UI and logic), and parts of 01.02.01 and 06.01.01.
