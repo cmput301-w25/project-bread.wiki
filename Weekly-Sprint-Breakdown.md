@@ -13,7 +13,7 @@ Farhan:
 - Task
 
 Kartik:
-- Aim to finish both US 01.04.01 and US 01.05.01 with minimal ui for testing
+- Aim to finish both US 01.04.01 and US 01.02.01 : with minimal ui for testing
 
 Landys:
 - Task
