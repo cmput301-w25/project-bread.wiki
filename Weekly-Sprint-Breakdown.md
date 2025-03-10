@@ -24,7 +24,7 @@ Maulik:
 
 ## Mar 3 - Mar 10
 Animesh:
-- Aim to finish US 01.05.01. Fine-tune UI. Start working on US 03.01.01, 05.01.01, and 05.02.01 after completing the assigned tasks.
+- Aim to finish US 01.05.01 w/ Kartik. Fine-tune UI. Start working on US 03.01.01, 05.01.01, and 05.02.01 after completing the assigned tasks.
 
 Armaan:
 - Task
