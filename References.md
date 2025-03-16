@@ -28,3 +28,9 @@ Updating User Values in SettingsFragment
 - Date: 08/03/2025
 - Files: SettingsFragment.java
 - Code: Used similar implementation in link to implement updating values in editName() method
+
+Image Upload
+- Link: https://www.youtube.com/watch?v=nOtlFl1aUCw 
+- Date: 15/03/2025
+- Files: AddMoodEventFragment.java
+- Code: registerResult() method and pickImage() method
