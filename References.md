@@ -34,3 +34,5 @@ Image Upload
 - Date: 15/03/2025
 - Files: AddMoodEventFragment.java
 - Code: registerResult() method and pickImage() method
+
+Rounded map https://stackoverflow.com/questions/36208320/framelayout-with-rounded-corners
