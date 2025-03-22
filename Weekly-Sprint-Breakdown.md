@@ -53,7 +53,7 @@ Animesh:
 - Task
 
 Armaan:
-- Task
+- Worked on providing backend functionality for US 06.04.01 (Location based events) and also on query optimizations for US 05.03.01
 
 Farhan:
 - Task
@@ -67,7 +67,7 @@ Landys:
 Maulik: 
 - Task
 
-### Mar 17 - Mar 24
+## Mar 17 - Mar 24
 Stories for the week:
 - 
 
@@ -75,7 +75,7 @@ Animesh:
 - Task
 
 Armaan:
-- Task
+- Completed US 05.07.01, 05.07.02, and US 02.02.01, plus worked on refining and uplifting app ui for history and homepage
  
 Farhan:
 - Task
