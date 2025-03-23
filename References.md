@@ -42,10 +42,13 @@ Image Upload Testing
 - Code:     
     @Rule
     public ActivityScenarioRule<MainActivity> activityRule = new ActivityScenarioRule<>(MainActivity.class);
+
     @Before
     public void setUp() {Intents.init();}
+
     @After
     public void tearDown() {Intents.release();}
+
     @Test
     public void testUploadImage() {
         Uri imageUri = Uri.fromFile(new File(ApplicationProvider.getApplicationContext().getCacheDir(), "test_image.jpg"));
@@ -56,6 +59,5 @@ Image Upload Testing
         onView(withId(R.id.uploadButton)).perform(click());
         onView(withId(R.id.imageView)).check(matches(isDisplayed()));
     }
-
-  * I then personalized it to our code
+  * I then personalized it to our files
 
