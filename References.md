@@ -35,8 +35,8 @@ Image Upload
 - Files: AddMoodEventFragment.java
 - Code: registerResult() method and pickImage() method
 
-Image Upload Testing
-- Prompt: "can you generate a UI test for uploading an image in android studio"
+Image Upload UI Testing
+- Prompt: ChatGPT - "can you generate a UI test for uploading an image in android studio"
 - Date: 23/03/2025
 - File: MoodEventAddTest.java
 - Code:     
