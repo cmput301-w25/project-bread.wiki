@@ -41,39 +41,21 @@ Image Upload Testing
 - File: MoodEventAddTest.java
 - Code:     
     @Rule
-    public ActivityScenarioRule<MainActivity> activityRule =
-            new ActivityScenarioRule<>(MainActivity.class);
-
+    public ActivityScenarioRule<MainActivity> activityRule = new ActivityScenarioRule<>(MainActivity.class);
     @Before
-    public void setUp() {
-        Intents.init();
-    }
-
+    public void setUp() {Intents.init();}
     @After
-    public void tearDown() {
-        Intents.release();
-    }
-
+    public void tearDown() {Intents.release();}
     @Test
     public void testUploadImage() {
-        // Create a mock image URI
-        Uri imageUri = Uri.fromFile(new File(
-            ApplicationProvider.getApplicationContext().getCacheDir(), "test_image.jpg"));
-
-        // Create an intent with the mock image
+        Uri imageUri = Uri.fromFile(new File(ApplicationProvider.getApplicationContext().getCacheDir(), "test_image.jpg"));
         Intent resultData = new Intent();
         resultData.setData(imageUri);
-        Instrumentation.ActivityResult result =
-                new Instrumentation.ActivityResult(Activity.RESULT_OK, resultData);
-
-        // Stub the image picker intent
+        Instrumentation.ActivityResult result = new Instrumentation.ActivityResult(Activity.RESULT_OK, resultData);
         Intents.intending(IntentMatchers.hasAction(Intent.ACTION_PICK)).respondWith(result);
-
-        // Click the upload button
         onView(withId(R.id.uploadButton)).perform(click());
-
-        // Assert the image is displayed in imageView (assumes it's updated after upload)
         onView(withId(R.id.imageView)).check(matches(isDisplayed()));
     }
+
   * I then personalized it to our code
 
