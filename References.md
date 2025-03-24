@@ -35,3 +35,9 @@ Image Upload
 - Files: AddMoodEventFragment.java
 - Code: registerResult() method and pickImage() method
 
+Underlining Text
+- Link: https://stackoverflow.com/questions/10019001/how-do-you-underline-a-text-in-android-xml 
+- Date: 24/03/2025
+- Files: LoginPage.java
+- Code: TextView txt = (TextView) findViewById(R.id.Textview1);
+txt.setPaintFlags(txt.getPaintFlags() | Paint.UNDERLINE_TEXT_FLAG);
