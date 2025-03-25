@@ -6,19 +6,19 @@ Navigation Bar Reference
 - Code block: majority of activity_home_page, replaceFragment method in HomePage
 
 Finding Current User
-- Link: //https://firebase.google.com/docs/auth/android/manage-users 
+- Link: https://firebase.google.com/docs/auth/android/manage-users 
 - Date: 28/02/2025
 - Used in HistoryFragment.java and MoodEventArrayAdapter.java files 
 - Code used: FirebaseUser currentUser = FirebaseAuth.getInstance().getCurrentUser();
 
 Turning Date Object Into String
-- Link: //https://stackoverflow.com/questions/5683728/convert-java-util-date-to-string 
+- Link: https://stackoverflow.com/questions/5683728/convert-java-util-date-to-string 
 - Date: 01/03/2025
 - Files used: HistoryMoodEventArrayAdapter
 - Code: Format formatter = new SimpleDateFormat("yyyy-MM-dd HH:mm:ss");String s = formatter.format(eventDate);holder.date.setText(s);
 
 Foundation for Function That Actively Listens for Mood Events
-- Link: //https://firebase.google.com/docs/firestore/query-data/listen
+- Link: https://firebase.google.com/docs/firestore/query-data/listen
 - Date: 28/02/2025
 - Files: MoodEventRepository.java
 - Code: Integrated pieces of code from the link into listenForEventsWithParticipantRef() method
