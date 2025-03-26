@@ -41,3 +41,13 @@ Underlining Text
 - Files: LoginPage.java
 - Code: TextView txt = (TextView) findViewById(R.id.Textview1);
 txt.setPaintFlags(txt.getPaintFlags() | Paint.UNDERLINE_TEXT_FLAG);
+
+Map Test
+    //https://developer.android.com/training/testing/other-components/ui-automator
+
+
+//adding mood event icons to the map https://www.youtube.com/watch?v=4fExmOFKgQY
+
+// adding map UI controls https://www.youtube.com/watch?v=y84o2kyi_eo
+
+//https://stackoverflow.com/questions/8799290/convert-string-text-to-bitmap
