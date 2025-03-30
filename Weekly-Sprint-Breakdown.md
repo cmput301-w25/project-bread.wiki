@@ -62,7 +62,7 @@ Kartik:
 - Task:
 
 Landys:
-- Task
+- US 02.02.01 (photo upload UI and some backend functionality, #117), US 03.01.01 (login and sign up page UI finalize, #62), started on US 06.02.01 (map page implementation, setting up permissions and UI, #93)
 
 Maulik: 
 - Task
@@ -84,7 +84,7 @@ Kartik:
 - Task
 
 Landys:
-- Task
+- US 06.02.01 (map page functionality, UI, backend, filtering, #93, #94, #99, #95), US 06.03.01 (more map UI and functionality, #98, #97, #96, #100), US 06.04.01 (displaying events on map, #102)
  
 Maulik: 
 - Task 
@@ -106,7 +106,7 @@ Kartik:
 - Task
  
 Landys:
-- Task
+- Finalize map PR (UI tests, any remaining bugs), US 03.03.01 (view other user profile from search and followers/ing lists, #212, #213)
 
 Maulik: 
 - Task 
