@@ -1,3 +1,39 @@
+## Meeting 2025-03-31
+### Summary
+- Met for our weekly check in 
+### Action Items
+- Add portions of your code to the UML diagram
+
+## Meeting 2025-03-28
+### Summary
+- Met for our weekly check in 
+### Action Items
+- Add portions of your code to the UML diagram
+
+## Meeting 2025-03-25
+### Summary
+- Met for our weekly check in 
+### Action Items
+- Add portions of your code to the UML diagram
+
+## Meeting 2025-03-21
+### Summary
+- Met for our weekly check in 
+### Action Items
+- Add portions of your code to the UML diagram
+
+## Meeting 2025-03-18
+### Summary
+- Met for our weekly check in 
+### Action Items
+- Add portions of your code to the UML diagram
+
+## Meeting 2025-03-11
+### Summary
+- Met for our weekly check in 
+### Action Items
+- Add portions of your code to the UML diagram
+
 ## Meeting 2025-03-07
 ### Summary
 - Met for our weekly check in 
