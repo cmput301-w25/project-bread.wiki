@@ -1,42 +1,60 @@
 ## Meeting 2025-03-31
 ### Summary
-- Met for our weekly check in 
+- Final meeting before deadline
+- Discussed what is needed for deadline
+- Ran app on main one last time to look for bugs
+- Began preparing for demo once we were sure everything was completed for submission
 ### Action Items
-- Add portions of your code to the UML diagram
+- Finalize last minute changes needed for submission
+- Practice, prepare, and review for demo
+- Celebrate completion 🎉
 
 ## Meeting 2025-03-28
 ### Summary
-- Met for our weekly check in 
+- Met for our weekly check in / sprint planning
+- Created action list of final items to be completed before deadline and assigned roles
+- Clarified some notification confusion (crashes with multiple notification accepts), asked about testing
+- Clarified some UI confusion (looks weird on one emulator vs another), state default emulator in description
 ### Action Items
-- Add portions of your code to the UML diagram
+  - Add a way to update/Add profile picture (Farhan)
+  - Clicking on moodEvent from profile page should open eventDetail page (Farhan)
+  - Fix broken Ui tests, add more unit tests (Armaan)
+  - Update UI mockups to match our latest UI (Animesh)
+  - Update UML to match our current codebase (Kartik & Maulik)
+  - Complete javadocs for all the files (Kartik & Maulik)
+  - User profile appears on click (Landys)
+  - Update weekly sprint page for final week (everyone)
+  - Put notes from meetings onto github wiki (Landys)
 
 ## Meeting 2025-03-25
 ### Summary
-- Met for our weekly check in 
+- Lab weekly check in
+- Clarified some map fragment confusion (testing and permissions) with TA
 ### Action Items
-- Add portions of your code to the UML diagram
+- Review the pile of PRs waiting
+- Continue working and thinking of last minute additions / fixes needed for deadline
 
 ## Meeting 2025-03-21
 ### Summary
-- Met for our weekly check in 
+- Met for our weekly check in / sprint planning
 ### Action Items
 - Add portions of your code to the UML diagram
 
 ## Meeting 2025-03-18
 ### Summary
-- Met for our weekly check in 
+- Lab weekly check in
 ### Action Items
 - Add portions of your code to the UML diagram
 
 ## Meeting 2025-03-11
 ### Summary
-- Met for our weekly check in 
+- Lab weekly check in / sprint planning
 ### Action Items
 - Add portions of your code to the UML diagram
 
 ## Meeting 2025-03-07
 ### Summary
-- Met for our weekly check in 
+- Met for our weekly check in / sprint planning
 - Planned for completing whatever is left for P3 requirements
 - Clarified some confusion between AddMood functionality (no back button caused confusion, will turn into fragment in P4 so we have a navigation bar)
 - Clarified some misunderstanding on history and following filtering (tasks rearranged)
