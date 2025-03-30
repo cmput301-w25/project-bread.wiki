@@ -38,19 +38,19 @@
 ### Summary
 - Met for our weekly check in / sprint planning
 ### Action Items
-- Add portions of your code to the UML diagram
+- 
 
 ## Meeting 2025-03-18
 ### Summary
 - Lab weekly check in
 ### Action Items
-- Add portions of your code to the UML diagram
+- 
 
 ## Meeting 2025-03-11
 ### Summary
 - Lab weekly check in / sprint planning
 ### Action Items
-- Add portions of your code to the UML diagram
+- 
 
 ## Meeting 2025-03-07
 ### Summary
