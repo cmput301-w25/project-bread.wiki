@@ -51,3 +51,5 @@ Map Test
 // adding map UI controls https://www.youtube.com/watch?v=y84o2kyi_eo
 
 //https://stackoverflow.com/questions/8799290/convert-string-text-to-bitmap
+
+passing through bundle     //https://www.youtube.com/watch?v=dh-zw64LKLg passing through bundle
