@@ -7,7 +7,7 @@
 ### Action Items
 - Finalize last minute changes needed for submission
 - Practice, prepare, and review for demo
-- Celebrate completion 🎉
+- Celebrate completion (almost) 🎉
 
 ## Meeting 2025-03-28
 ### Summary
@@ -36,21 +36,27 @@
 
 ## Meeting 2025-03-21
 ### Summary
-- Met for our weekly check in / sprint planning
+- Met for our weekly check in / sprint planning (short meeting, need more time to work)
+- Discussed some small UI changes (add mood, history page, profile page)
 ### Action Items
-- 
+- Begin fixing UI tests to ensure we use proper set up and take down
 
 ## Meeting 2025-03-18
 ### Summary
 - Lab weekly check in
+- Check in on new stories / issues that were assigned from updated project description
+- Ask about notification feature confusion (implementation and testing)
 ### Action Items
-- 
+- Continue working on new stories
+- Continue implementing testing
 
 ## Meeting 2025-03-11
 ### Summary
 - Lab weekly check in / sprint planning
+- Discuss new issues and what will be needed to implement them 
+- Run through app together and ensure there are no immediate errors
 ### Action Items
-- 
+- Begin making new stories to accommodate to updated description
 
 ## Meeting 2025-03-07
 ### Summary
@@ -71,7 +77,6 @@
 - TA asked about current merging strategies and ensuring we are branching
 ### Action Items
 - Ensure ~40% of original user stories are completed (fairly, good mix of small medium and large)
-
 
 ## Meeting 2025-02-28
 ### Agenda
