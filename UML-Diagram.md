@@ -506,6 +506,28 @@ class Notification {
     -onFollowClickProfile(String username) void
     -updateFollowButtonState(String followedUser) void
     }
+
+    class UserSearchFragment {
+    -EditText searchEditText
+    -RecyclerView userRecyclerView
+    -ProgressBar progressBar
+    -TextView emptyView
+    -UserAdapter userAdapter
+    -ParticipantRepository participantRepository
+    -String currentUsername
+    -List~Participant~ userList
+    -AtomicBoolean isSearching
+    -String usernameText
+    -UserProfileFragment userProfileFragment
+    +onCreate(Bundle savedInstanceState) void
+    +onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) View
+    +onPause() void
+    -searchUsers(String query) void
+    -updateEmptyView() void
+    -onFollowClick(Participant participant) void
+    -onUserClick(Participant participant) void
+    -updateFollowButtonState(String username) void
+    }
     
     class MapFragment {
         -FirebaseAuth mAuth
@@ -721,6 +743,7 @@ class Notification {
     HomePage --> FollowersListFragment
     HomePage --> FollowRequestsFragment
     HomePage --> UserProfileFragment
+    HomePage --> UserSearchFragment
     LoginPage --> LocationHandler
     SignupPage --> ParticipantRepository
     SignupPage --> Participant
@@ -762,6 +785,11 @@ class Notification {
     UserProfileFragment --> EmotionUtils : uses
     UserProfileFragment --> ImageHandler : uses
     UserProfileFragment --> TimestampUtils : uses
+    UserSearchFragment --> ParticipantRepository
+    UserSearchFragment --> Participant : displays
+    UserSearchFragment --> UserAdapter
+    UserSearchFragment --> UserProfileFragment : navigates to
+    UserSearchFragment --> ProfileFragment : navigates to
     AnalyticsFragment --> MoodEvent : analyzes
     EventDetail --> MoodEventRepository
     EventDetail --> ParticipantRepository
