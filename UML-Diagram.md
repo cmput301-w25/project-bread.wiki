@@ -288,11 +288,14 @@ class FollowerAdapter {
     +void onBindViewHolder(FollowerViewHolder, int)
     +FollowerViewHolder onCreateViewHolder(ViewGroup, int)
 
-    <<interface>> OnUserInteractionListener {
-        +onUserClick(Participant)
-        +onRemoveClick(Participant, int)
-    }
+    class FollowerViewHolder
+}
 
+class OnUserInteractionListener {
+    <<interface>>
+    +onUserClick(Participant)
+    +onRemoveClick(Participant, int)
+}
     class FollowerViewHolder
 }
 
