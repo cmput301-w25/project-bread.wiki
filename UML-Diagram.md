@@ -242,28 +242,98 @@ class Notification {
 
     %% Group 4: Adapters
     class MoodEventArrayAdapter {
-        <<Abstract>>
-        #Context context
-        #ArrayList~MoodEvent~ events
-        #FirebaseAuth mAuth
-        #OnMoodEventClickListener clickListener
-        +MoodEventArrayAdapter(Context context, ArrayList~MoodEvent~ events)
-        +setOnMoodEventClickListener(OnMoodEventClickListener listener) void
-    }
+    <<Abstract>>
+    #Context context
+    #ArrayList~MoodEvent~ events
+    #FirebaseAuth mAuth
+    #OnMoodEventClickListener clickListener
+    +MoodEventArrayAdapter(Context context, ArrayList~MoodEvent~ events)
+    +setOnMoodEventClickListener(OnMoodEventClickListener listener) void
+}
 
-    class HomeMoodEventArrayAdapter {
-        +HomeMoodEventArrayAdapter(Context context, ArrayList~MoodEvent~ events)
-        +getView(int position, View convertView, ViewGroup parent) View
-    }
+class HomeMoodEventArrayAdapter {
+    +HomeMoodEventArrayAdapter(Context context, ArrayList~MoodEvent~ events)
+    +getView(int position, View convertView, ViewGroup parent) View
+}
 
-    class HistoryMoodEventArrayAdapter {
-        -Set~MoodEvent~ selectedEvents
-        -String participantUsername
-        +HistoryMoodEventArrayAdapter(Context context, ArrayList~MoodEvent~ events)
-        +getView(int position, View convertView, ViewGroup parent) View
-        +getSelectedEvents() Set~MoodEvent~
-    }
+class HistoryMoodEventArrayAdapter {
+    -Set~MoodEvent~ selectedEvents
+    -String participantUsername
+    +HistoryMoodEventArrayAdapter(Context context, ArrayList~MoodEvent~ events)
+    +getView(int position, View convertView, ViewGroup parent) View
+    +getSelectedEvents() Set~MoodEvent~
+}
 
+class EventDetailAdapter {
+    -MoodEvent event
+    -List~Comment~ comments
+    -static ParticipantRepository participantRepository
+
+    +EventDetailAdapter(MoodEvent, List<Comment>, ParticipantRepository)
+    +int getItemCount()
+    +int getItemViewType(int position)
+    +void onBindViewHolder(RecyclerView.ViewHolder holder, int position)
+    +RecyclerView.ViewHolder onCreateViewHolder(ViewGroup, int)
+}
+
+class FollowerAdapter {
+    -List~Participant~ userList
+    -OnUserInteractionListener listener
+    -String listType
+
+    +FollowerAdapter(List<Participant>, OnUserInteractionListener, String)
+    +int getItemCount()
+    +void onBindViewHolder(FollowerViewHolder, int)
+    +FollowerViewHolder onCreateViewHolder(ViewGroup, int)
+}
+
+class FollowRequestAdapter {
+    -List~FollowRequest~ requestsList
+    -RequestActionListener listener
+    -ParticipantRepository participantRepository
+
+    +FollowRequestAdapter(List<FollowRequest>, RequestActionListener, ParticipantRepository)
+    +int getItemCount()
+    +void onBindViewHolder(RequestViewHolder, int)
+    +RequestViewHolder onCreateViewHolder(ViewGroup, int)
+}
+
+class UserAdapter {
+    -List~Participant~ userList
+    -UserInteractionListener listener
+    -ParticipantRepository participantRepository
+    -String currentUsername
+    -boolean showFollowButton
+
+    +UserAdapter(List<Participant>, UserInteractionListener)
+    +UserAdapter(List<Participant>, UserInteractionListener, boolean)
+    +int getItemCount()
+    +void onBindViewHolder(UserViewHolder, int)
+    +UserViewHolder onCreateViewHolder(ViewGroup, int)
+}
+
+class OnMoodEventClickListener {
+    <<interface>>
+    +onMoodClickEvent(MoodEvent moodEvent) void
+}
+
+class OnUserInteractionListener {
+    <<interface>>
+    +onUserClick(Participant)
+    +onRemoveClick(Participant, int)
+}
+
+class RequestActionListener {
+    <<interface>>
+    +onAccept(String, int)
+    +onDecline(String, int)
+}
+
+class UserInteractionListener {
+    <<interface>>
+    +onFollowClick(Participant)
+    +onUserClick(Participant)
+}
 
 
     %% Group 5: Utils
