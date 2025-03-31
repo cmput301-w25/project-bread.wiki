@@ -44,7 +44,6 @@
 ![Mood Event Detail extended](https://github.com/user-attachments/assets/a55abb52-175d-4de9-8116-c724b8048dbb)
 ![Filter Home Mood Events](https://github.com/user-attachments/assets/eb15efd5-3622-4d05-a772-df162c037559)
 ![Comment Box](https://github.com/user-attachments/assets/86f7d109-eb37-46dc-90ef-7bc80eec824d)
-![Search User Screen](https://github.com/user-attachments/assets/1c59eaa5-c41f-47c6-97df-8643cb678631)
 
 * Accessed from: User joining app (first screen they see)
 * Details:
@@ -112,6 +111,7 @@
 ![Analytics WOW factor](https://github.com/user-attachments/assets/19ac698c-5721-4d10-aa51-0aa18172b7ad)
 ![Comment Box](https://github.com/user-attachments/assets/fd968bc7-3ce7-4e31-b64a-f801eb2bcf2c)
 ![Filter History Menu](https://github.com/user-attachments/assets/070345d8-cdc9-42a5-b3cd-5049702fd5a8)
+![Edit Mood Screen](https://github.com/user-attachments/assets/55578e3e-5e02-4617-9897-42301ab3e28e)
 
 * Accessed from: User selecting storage icon from taskbar
 * Details:
@@ -133,7 +133,7 @@
 
 
 ## Profile Screen
-![image](https://github.com/user-attachments/assets/68b1e6f9-fafe-4949-8347-1c9e6bad1fab)
+![Profile Screen](https://github.com/user-attachments/assets/eac37c31-e738-4d03-8562-c38cf54baf40)
 * Accessed from: User selecting profile icon from taskbar
 * Details:
   * User can view how their profile would look to others when they are searched and selected by another user
@@ -152,13 +152,13 @@
 
 
 ## Settings Screen
-![Screenshot 2025-02-13 at 11 10 02 PM](https://github.com/user-attachments/assets/b326313b-61b7-4e0e-a062-0674d06832f2)
+![Search User Screen](https://github.com/user-attachments/assets/1c59eaa5-c41f-47c6-97df-8643cb678631)
 * Accessed from: User selecting settings icon from profile
 * Details:
     * Allows user to edit profile picture, edit name, edit status, and delete account
 
 ## Offline Screen
-![Screenshot 2025-02-13 at 11 14 05 PM](https://github.com/user-attachments/assets/c0797648-7d76-4356-94a2-44d8a0ed1ad1)
+![Offline Screen](https://github.com/user-attachments/assets/7cfdb22f-2b1f-4170-ab36-b116a413632c)
 * Accessed from: User joining with no internet connection
 * Details:
   * Appears when user joins the app without internet connection or loses connection while using the app
