@@ -4,98 +4,100 @@ classDiagram
     direction TB
     
     %% Group 1: Model Classes
-    class MoodEvent {
-        -String id
-        -String title
-        -Date timestamp
-        -String reason
-        -Map~String, Object~ geoInfo
-        -DocumentReference participantRef
-        -EmotionalState emotionalState
-        -SocialSituation socialSituation
-        -String trigger
+    %% Group 1: Model Classes
+class MoodEvent {
+    -String id
+    -String title
+    -Date timestamp
+    -String reason
+    -Map~String, Object~ geoInfo
+    -DocumentReference participantRef
+    -EmotionalState emotionalState
+    -SocialSituation socialSituation
+    -String trigger
 
-        + MoodEvent()
-        + MoodEvent(String title, String reason, EmotionalState emotionalState, DocumentReference participantRef)
-        + Date getTimestamp()
-        + void setTimestamp(Date timestamp)
-        + String getTitle()
-        + void setTitle(String title)
-        + String getReason()
-        + void setReason(String reason)
-        + EmotionalState getEmotionalState()
-        + void setEmotionalState(EmotionalState emotionalState)
-        + String getId()
-        + void setId(String id)
-        + DocumentReference getParticipantRef()
-        + void setParticipantRef(DocumentReference participantRef)
-        + SocialSituation getSocialSituation()
-        + void setSocialSituation(SocialSituation socialSituation)
-        + String getAttachedImage()
-        + void setAttachedImage(String attachedImage)
-        + Map<String, Object> getGeoInfo()
-        + void setGeoInfo(Map<String, Object> geoInfo)
-        + String getTrigger()
-        + void setTrigger(String trigger)
-        + Map<String, Object> generateGeoInfo(Location location)
-        + int compareTo(MoodEvent event)
-    }
+    + MoodEvent()
+    + MoodEvent(String title, String reason, EmotionalState emotionalState, DocumentReference participantRef)
+    + Date getTimestamp()
+    + void setTimestamp(Date timestamp)
+    + String getTitle()
+    + void setTitle(String title)
+    + String getReason()
+    + void setReason(String reason)
+    + EmotionalState getEmotionalState()
+    + void setEmotionalState(EmotionalState emotionalState)
+    + String getId()
+    + void setId(String id)
+    + DocumentReference getParticipantRef()
+    + void setParticipantRef(DocumentReference participantRef)
+    + SocialSituation getSocialSituation()
+    + void setSocialSituation(SocialSituation socialSituation)
+    + String getAttachedImage()
+    + void setAttachedImage(String attachedImage)
+    + Map<String, Object> getGeoInfo()
+    + void setGeoInfo(Map<String, Object> geoInfo)
+    + String getTrigger()
+    + void setTrigger(String trigger)
+    + Map<String, Object> generateGeoInfo(Location location)
+    + int compareTo(MoodEvent event)
+}
 
-    class EmotionalState {
-        <<enumeration>>
-        NONE
-        HAPPY
-        SAD
-        ANGRY
-        ANXIOUS
-        NEUTRAL
-        CONFUSED
-        FEARFUL
-        SHAMEFUL
-        SURPRISED
-    }
+class EmotionalState {
+    <<enumeration>>
+    NONE
+    HAPPY
+    SAD
+    ANGRY
+    ANXIOUS
+    NEUTRAL
+    CONFUSED
+    FEARFUL
+    SHAMEFUL
+    SURPRISED
+}
 
-    class SocialSituation {
-        <<enumeration>>
-        NONE
-        ALONE
-        WITH_ONE_OTHER_PERSON
-        WITH_TWO_TO_SEVERAL_PEOPLE
-        WITH_FAMILY
-        WITH_FRIENDS
-        WITH_COWORKERS
-        WITH_STRANGERS
+class SocialSituation {
+    <<enumeration>>
+    NONE
+    ALONE
+    WITH_ONE_OTHER_PERSON
+    WITH_TWO_TO_SEVERAL_PEOPLE
+    WITH_FAMILY
+    WITH_FRIENDS
+    WITH_COWORKERS
+    WITH_STRANGERS
 
-        +toString() String
-        +capitalizeFully() String
-    }
+    +toString() String
+    +capitalizeFully() String
+}
 
-    class Participant {
-        -String username
-        -String email
-        -String firstName
-        -String lastName
-        -String profilePicture
-        -List~String~ followers
-        -List~String~ following
+class Participant {
+    -String username
+    -String email
+    -String firstName
+    -String lastName
+    -String profilePicture
+    -List~String~ followers
+    -List~String~ following
 
-        + Participant()
-        + Participant(String username, String email, String firstName, String lastName)
-        + String getUsername()
-        + void setUsername(String username)
-        + String getEmail()
-        + void setEmail(String email)
-        + String getFirstName()
-        + void setFirstName(String firstName)
-        + String getLastName()
-        + void setLastName(String lastName)
-        + List<String> getFollowers()
-        + void setFollowers(List<String> followers)
-        + List<String> getFollowing()
-        + void setFollowing(List<String> following)
-        + String getProfilePicture()
-        + void setProfilePicture(String profilePicture)
-    }
+    + Participant()
+    + Participant(String username, String email, String firstName, String lastName)
+    + String getUsername()
+    + void setUsername(String username)
+    + String getEmail()
+    + void setEmail(String email)
+    + String getFirstName()
+    + void setFirstName(String firstName)
+    + String getLastName()
+    + void setLastName(String lastName)
+    + List<String> getFollowers()
+    + void setFollowers(List<String> followers)
+    + List<String> getFollowing()
+    + void setFollowing(List<String> following)
+    + String getProfilePicture()
+    + void setProfilePicture(String profilePicture)
+}
+
 class FollowRequest {
     -String fromUsername
     -String status
