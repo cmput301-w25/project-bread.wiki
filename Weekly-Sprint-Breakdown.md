@@ -72,7 +72,7 @@ Stories for the week:
 - 
 
 Animesh:
-- Task
+- Started working on History Page, Login from signup functionality, some UI fine-tuning and US 06.04.01.
 
 Armaan:
 - Completed US 05.07.01, 05.07.02, and US 02.02.01, plus worked on refining and uplifting app ui for history and homepage
