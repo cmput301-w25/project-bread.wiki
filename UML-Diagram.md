@@ -207,6 +207,14 @@ class Notification {
         +checkIfAlreadyFollowed(String username, String followerUsername, OnSuccessListener listener, OnFailureListener failureListener) void
         +checkIfAlreadyFollowing(String username, String followingUsername, OnSuccessListener listener, OnFailureListener failureListener) void
     }
+    class NotificationService {
+    -static final String TAG
+    -static final String COLLECTION_NOTIFICATIONS
+    -static FirebaseService firebaseService
+
+    -static synchronized FirebaseService getFirebaseService()
+    +static void sendFollowRequestNotification(String senderUsername, String recipientUsername)
+}
 
     %% Group 3: Services
     class FirebaseService {
@@ -429,6 +437,8 @@ class Notification {
     MoodEventRepository --> FirebaseService
     ParticipantRepository --> Participant
     ParticipantRepository --> FirebaseService
+    NotificationService --> Notification : creates
+    NotificationService --> FirebaseService : uses
 
     %% Adapter relationships
     MoodEventArrayAdapter --> "0..n" MoodEvent
