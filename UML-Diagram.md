@@ -567,11 +567,11 @@ class Notification {
     ProfileFragment --> MoodEvent
     ProfileFragment --> SettingsFragment
     SettingsFragment --> ParticipantRepository
-    AnalyticsFragment --> MoodEvent
+    AnalyticsFragment --> MoodEvent : analyzes
     EventDetail --> MoodEventRepository
     EventDetail --> ParticipantRepository
     EventDetail --> MoodEvent
     EventDetail --> EventDetailAdapter
-    EventDetail --> Comment
+    EventDetail --> Comment : displays
     
     ```
