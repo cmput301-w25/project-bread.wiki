@@ -42,7 +42,7 @@
 ## Home Screen
 ![Home Screen](https://github.com/user-attachments/assets/9fd2cb0b-8860-43c7-8a43-e939995cae26)
 ![Mood Event Detail extended](https://github.com/user-attachments/assets/a55abb52-175d-4de9-8116-c724b8048dbb)
-![Filter Home Mood Events](https://github.com/user-attachments/assets/eb15efd5-3622-4d05-a772-df162c037559)
+![Home Filter](https://github.com/user-attachments/assets/c68e95e4-aee9-4efe-898d-4fafdfd959ae)
 ![Comment Box](https://github.com/user-attachments/assets/86f7d109-eb37-46dc-90ef-7bc80eec824d)
 
 * Accessed from: User joining app (first screen they see)
