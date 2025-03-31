@@ -65,7 +65,7 @@ Landys:
 - US 02.02.01 (photo upload UI and some backend functionality, #117), US 03.01.01 (login and sign up page UI finalize, #62), started on US 06.02.01 (map page implementation, setting up permissions and UI, #93)
 
 Maulik: 
-- Aim to add new constraints and changes to project description: Aim to finish #176, #177, #179, #180. Aim to work on backend and UI for these features and ensure consistency throughout the app for this
+- Aim to add new constraints and changes to project description: Aim to finish #176, #177, #179, #180. Aim to work on backend and UI for these features and ensure consistency throughout the app for this, especially the Add Mood Event page and the MoodEvent class
 
 ## Mar 17 - Mar 24
 Stories for the week:
