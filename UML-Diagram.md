@@ -458,7 +458,21 @@ class Notification {
     }
 
     class SettingsFragment {
-        +editName() void
+    -ImageButton profileChangeButton
+    -ImageView sentioLogo
+    -ParticipantRepository participantRepository
+    -ImageView closeButton
+    -String currentUsername
+    -ActivityResultLauncher~Intent~ imagePickerLauncher
+    -String imageBase64
+    +onCreate(Bundle savedInstanceState) void
+    +onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) View
+    +onResume() void
+    -loadProfilePicture() void
+    -pickImage() void
+    -registerImagePicker() void
+    -updateProfilePicture(String base64Image) void
+    +editName() void
     }
     
     class MapFragment {
@@ -704,6 +718,9 @@ class Notification {
     ProfileFragment --> TimestampUtils : uses
     ProfileFragment --> LoginPage : navigates to
     SettingsFragment --> ParticipantRepository
+    SettingsFragment --> ImageHandler : uses
+    SettingsFragment --> Participant : updates
+    SettingsFragment --> LoginPage : navigates to
     AnalyticsFragment --> MoodEvent : analyzes
     EventDetail --> MoodEventRepository
     EventDetail --> ParticipantRepository
