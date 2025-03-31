@@ -474,6 +474,38 @@ class Notification {
     -updateProfilePicture(String base64Image) void
     +editName() void
     }
+    class UserProfileFragment {
+    -TextView usernameText
+    -TextView followersCountText
+    -TextView followingCountText
+    -ImageView profileImageView
+    -LinearLayout followersLayout
+    -LinearLayout followingLayout
+    -View recentMoodEventView
+    -TextView emptyMoodText
+    -TextView recentMoodHeader
+    -Button followRequest
+    -ParticipantRepository participantRepository
+    -MoodEventRepository moodEventRepository
+    -String currentUsername
+    -String followedUsername
+    -ListenerRegistration participantListener
+    -ArrayList~MoodEvent~ userMoodEvents
+    +UserProfileFragment()
+    +static UserProfileFragment newInstance()
+    +onCreate(Bundle savedInstanceState) void
+    +onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) View
+    +onResume() void
+    +onDestroy() void
+    -loadRecentMoodEvent() void
+    -updateRecentMoodEvent() void
+    -setupParticipantListener() void
+    -fetchParticipantData() void
+    -updateUI(Participant participant) void
+    -navigateToFollowersList(ParticipantRepository.ListType listType) void
+    -onFollowClickProfile(String username) void
+    -updateFollowButtonState(String followedUser) void
+    }
     
     class MapFragment {
         -FirebaseAuth mAuth
@@ -688,6 +720,7 @@ class Notification {
     HomePage --> EventDetail
     HomePage --> FollowersListFragment
     HomePage --> FollowRequestsFragment
+    HomePage --> UserProfileFragment
     LoginPage --> LocationHandler
     SignupPage --> ParticipantRepository
     SignupPage --> Participant
@@ -721,6 +754,14 @@ class Notification {
     SettingsFragment --> ImageHandler : uses
     SettingsFragment --> Participant : updates
     SettingsFragment --> LoginPage : navigates to
+    UserProfileFragment --> ParticipantRepository
+    UserProfileFragment --> MoodEventRepository
+    UserProfileFragment --> MoodEvent : displays
+    UserProfileFragment --> Participant : displays
+    UserProfileFragment --> FollowersListFragment : navigates to
+    UserProfileFragment --> EmotionUtils : uses
+    UserProfileFragment --> ImageHandler : uses
+    UserProfileFragment --> TimestampUtils : uses
     AnalyticsFragment --> MoodEvent : analyzes
     EventDetail --> MoodEventRepository
     EventDetail --> ParticipantRepository
