@@ -154,7 +154,7 @@ event.
 follow me.
 
 ## Search User Screen
-![Search Users](https://github.com/user-attachments/assets/7c1c9a7c-fec4-4c5e-a84b-6aea8228f620)
+![Search Users Screen](https://github.com/user-attachments/assets/ec02c04e-7479-4edc-9f42-6fe263bc3638)
 * Accessed from: User selecting search icon on home page
 * Details:
   * Allows user to search up other users through their unique username
