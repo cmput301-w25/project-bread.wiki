@@ -13,7 +13,6 @@
 [Offline Screen](#offline-screen)  
 
 ## Overview
-![OverviewUI](https://github.com/user-attachments/assets/ee3d81ba-6c2b-4f4e-99b6-56e501f49859)
 <img width="985" alt="Screenshot 2025-03-31 at 4 00 36 PM" src="https://github.com/user-attachments/assets/3da5ad05-548c-49c0-a252-fe1da75753d6" />
 * Note: Red circles on taskbar will not be included in UI and are added to the diagram to provide clarity as to where user has selected to access this page
 
