@@ -437,7 +437,32 @@ class Notification {
         -ActivityResultLauncher~String~ requestPermissionLauncher
         -saveMoodEvent() void
         -getCurrentUsername() String
+    } 
+
+    class AnalyticsFragment {
+        -List~MoodEvent~ moodEvents
+        -TextView streakTextView
+        -TextView longestStreakTextView
+        -PieChart pieChart
+        -BarChart barChart
+        -LineChart lineChart
+        -Map~String, Map~String, Integer~~ monthMoodMap
+        -List~String~ sortedMonthKeys
+        +AnalyticsFragment()
+        +static AnalyticsFragment newInstance(List~MoodEvent~ events)
+        +onCreate(Bundle savedInstanceState) void
+        +onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) View
+        -calculateStreak() void
+        -calculateLongestStreak() void
+        -drawPieChart() void
+        -drawBarChart() void
+        -drawLineChart() void
+        -generatePieData() PieData
+        -generateBarData() BarData
+        -generateLineData() LineData
+        -convertMonthKeysToMonthNames(String yearMonthKey) String
     }
+
 
     %% Relationships - Organized by layers to reduce crossing lines
     %% Model relationships
@@ -506,6 +531,7 @@ class Notification {
     HomePage --> AddMoodEventFragment
     HomePage --> HistoryFragment
     HomePage --> ProfileFragment
+    HomePage --> AnalyticsFragment
     LoginPage --> LocationHandler
     SignupPage --> ParticipantRepository
     SignupPage --> Participant
@@ -523,5 +549,6 @@ class Notification {
     ProfileFragment --> MoodEvent
     ProfileFragment --> SettingsFragment
     SettingsFragment --> ParticipantRepository
+    AnalyticsFragment --> MoodEvent : analyzes
     
     ```
