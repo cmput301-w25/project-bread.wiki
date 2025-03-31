@@ -37,7 +37,8 @@
   * User enters name (first and last), username (unique, will require it to be unique and not proceed until user enters a unique one, will show error message), and role in the app (either a student or staff since description mentions both)
 * User Stories:
   * US 03.01.01 : As a user, I want a profile with a unique username.
-
+  * US 03.02.01 : As a user, I want to be able to search for other users.
+  * US 03.03.01 : As a user, I want to view other users profile.
 
 ## Home Screen
 ![Home Screen](https://github.com/user-attachments/assets/9fd2cb0b-8860-43c7-8a43-e939995cae26)
@@ -51,7 +52,9 @@
   * Has filter button in top corner to allow user to filter by:
     * Most recent week, emotional state, and/or reason why (user filters by a specific word)
 * User Stories:
-  * US 05.03.01 : As a participant, I want to view as a list the most recent mood events of the participants I am granted to follow, sorted by   date and time, in reverse chronological order (most recent coming first). 
+  * US 05.03.01 : As a participant, I want to view as a list the 3 most recent
+mood events of the participants I am granted to follow, sorted by date and time, in reverse
+chronological order (most recent coming first).
   * US 05.04.01 : As a participant, I want to filter my mood following list to show only mood events that occurred in the most recent week. 
   * US 05.05.01 : As a participant, I want to filter my mood following the list to show only mood events with a particular emotional state.
   * US 05.06.01 : As a participant, I want to filter my mood following list to show only mood events whose reason why text contains a given word.
@@ -123,7 +126,7 @@
       * Edit mood (with edit icon or swiping)
       * Delete a mood (shows message "Are you sure you want to delete")
 * User Stories:
-* US 04.01.01 : As a participant, I want to view as a list my mood history, sorted by date and time, in reverse chronological order (most recent coming first). 
+  * US 04.01.01 : As a participant, I want to view as a list my mood history, sorted by date and time, in reverse chronological order (most recent coming first). 
   * US 04.02.01 : As a participant, I want to filter my mood history list to show only mood events that occurred in the most recent week. 
   * US 04.03.01 : As a participant, I want to filter my mood history list to show only mood events with a particular emotional state. 
   * US 04.04.01 : As a participant, I want to filter my mood history list to show only mood events whose reason why text contains a given word.
@@ -133,6 +136,9 @@
   * US 01.07.01 : As a participant, I want to be able to post private or public mood
 events. (Public events can seen by all participants, private mood events are for personal
 journaling)
+* US 05.07.01: As a participant, I want to be able to comment on a specific mood
+event.
+* US 05.07.02: As a participant, I want to view all comments on a given mood event
 
 
 ## Profile Screen
@@ -143,6 +149,9 @@ journaling)
   * This user perspective view allows them to select settings and access personal account settings
   * User can view their followers, following, follow requests, and moods for today
   * Also represents general profile format for all users
+* User Stories:
+  * US 05.02.02: As a participant, I want to view all users who have requested to
+follow me.
 
 ## Search User Screen
 ![Search User Screen](https://github.com/user-attachments/assets/1c59eaa5-c41f-47c6-97df-8643cb678631)
