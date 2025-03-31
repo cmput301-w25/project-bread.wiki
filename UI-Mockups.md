@@ -59,7 +59,7 @@
 
 ## Map Screen
 ![Map Screen](https://github.com/user-attachments/assets/4baefac4-7eb0-426c-86cb-9cb710c47f36)
-![Filter Map Menu](https://github.com/user-attachments/assets/d0b6d4a3-3215-479b-9c26-1f9f7d14d128)
+![Filter Map Mood Events](https://github.com/user-attachments/assets/a98ddfee-9bc9-4167-85e1-eaf004b631ef)
 
 * Accessed from: User selecting map icon on taskbar
 * Details:
