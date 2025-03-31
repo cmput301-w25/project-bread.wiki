@@ -223,6 +223,22 @@ class Notification {
         +FirebaseService()
         +getDb() FirebaseFirestore
     }
+    class FCMTokenManager {
+        -static final String TAG
+        -static final String COLLECTION_TOKENS
+        -static FirebaseService firebaseService
+
+        +static void saveTokenToFirestore(String username, String token)
+        -static synchronized FirebaseService getFirebaseService()
+    }
+
+    class SentioFirebaseMessagingService {
+        +void onMessageReceived(RemoteMessage message)
+        +void onNewToken(String token)
+        -void handleDataMessage(Map~String, String~ data)
+        -void saveFCMTokenToFirestore(String token)
+        -String getCurrentUsername()
+    }
 
     %% Group 4: Adapters
     class MoodEventArrayAdapter {
@@ -472,6 +488,14 @@ class Notification {
     NotificationUtils --> HomePage 
     NotificationUtils --> NotificationService 
     TimestampUtils --> Comment
+
+    %% Firebase relationships
+    FCMTokenManager --> FirebaseService : uses
+    SentioFirebaseMessagingService --> NotificationUtils : sends noti
+    SentioFirebaseMessagingService --> FCMTokenManager : saves tokens
+    SentioFirebaseMessagingService --> HomePage : navigates via intent
+
+
 
 
     %% Activity relationships
