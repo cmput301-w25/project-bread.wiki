@@ -745,7 +745,6 @@ class UserInteractionListener {
 
     %% Relationships - Organized by layers to reduce crossing lines
     %% Model relationships
-    
     MoodEvent "1" --> "1" EmotionalState : has
     MoodEvent "1" --> "1" SocialSituation : has
     MoodEvent "1" o--> "0..*" Comment : has
@@ -758,56 +757,62 @@ class UserInteractionListener {
     FollowRequest "1" --> "1" Participant : fromUsername
     FollowRequest "1" --> "1" Participant : toUsername
 
-    Participant "1" o-- "*" Notification : receives
+    Participant "1" o--> "0..*" Notification : receives
     Notification "1" --> "1" Participant : senderUsername
+    Notification "1" --> "1" Participant : recipientUsername
     HomeFragment "1" --> "0..*" Notification : observes
+    
 
     %% Repository relationships
     MoodEventRepository "1" --> "0..*" MoodEvent : manages
-    MoodEventRepository "1" --> "1" FirebaseService : uses
+    MoodEventRepository "1" ..> "1" FirebaseService : uses
     ParticipantRepository "1" --> "0..*" Participant : manages
-    ParticipantRepository "1" --> "1" FirebaseService : uses
+    ParticipantRepository "1" ..> "1" FirebaseService : uses
     NotificationService "1" --> "0..*" Notification : creates
-    NotificationService "1" --> "1" FirebaseService : uses
+    NotificationService "1" ..> "1" FirebaseService : uses
 
     %% Adapter relationships
+    
     MoodEventArrayAdapter "1" --> "0..*" MoodEvent : displays
-    HomeMoodEventArrayAdapter --|> MoodEventArrayAdapter
-    HomeMoodEventArrayAdapter "1" --> "1" ParticipantRepository : uses
-    HomeMoodEventArrayAdapter "1" --> "1" EmotionUtils : uses
-    HomeMoodEventArrayAdapter "1" --> "1" ImageHandler : uses
-    HistoryMoodEventArrayAdapter --|> MoodEventArrayAdapter
-    HistoryMoodEventArrayAdapter "1" --> "1" EmotionUtils : uses
+    HomeMoodEventArrayAdapter <|-- MoodEventArrayAdapter : extends
+    HomeMoodEventArrayAdapter "1" ..> "1" ParticipantRepository : uses
+    HomeMoodEventArrayAdapter "1" ..> "1" EmotionUtils : uses
+    HomeMoodEventArrayAdapter "1" ..> "1" ImageHandler : uses
+    HistoryMoodEventArrayAdapter <|-- MoodEventArrayAdapter : extends
+    HistoryMoodEventArrayAdapter "1" ..> "1" EmotionUtils : uses
     EventDetailAdapter "1" --> "1" MoodEvent : displays
     EventDetailAdapter "1" --> "0..*" Comment : displays
-    EventDetailAdapter "1" --> "1" ParticipantRepository : fetches
-    EventDetailAdapter "1" --> "1" EmotionUtils : uses
-    EventDetailAdapter "1" --> "1" ImageHandler : renders
-    EventDetailAdapter "1" --> "1" TimestampUtils : formats
+    EventDetailAdapter "1" ..> "1" ParticipantRepository : fetches
+    EventDetailAdapter "1" ..> "1" EmotionUtils : uses
+    EventDetailAdapter "1" ..> "1" ImageHandler : renders
+    EventDetailAdapter "1" ..> "1" TimestampUtils : formats
 
     FollowerAdapter "1" --> "0..*" Participant : displays
-    FollowerAdapter "1" --> "1" ImageHandler : renders
+    FollowerAdapter "1" ..> "1" ImageHandler : renders
 
     FollowRequestAdapter "1" --> "0..*" FollowRequest : displays
-    FollowRequestAdapter "1" --> "1" ParticipantRepository : fetches
-    FollowRequestAdapter "1" --> "1" ImageHandler : renders
+    FollowRequestAdapter "1" ..> "1" ParticipantRepository : fetches
+    FollowRequestAdapter "1" ..> "1" ImageHandler : renders
 
     UserAdapter "1" --> "0..*" Participant : displays
-    UserAdapter "1" --> "1" ParticipantRepository : checks
-    UserAdapter "1" --> "1" FirebaseAuth : uses
-    UserAdapter "1" --> "1" ImageHandler : renders
+    UserAdapter "1" ..> "1" ParticipantRepository : checks
+    UserAdapter "1" ..> "1" FirebaseAuth : uses
+    UserAdapter "1" ..> "1" ImageHandler : renders
+    
 
     %% Utilities relationships
+    
     EmotionUtils "1" --> "1" EmotionalState : maps to
     NotificationUtils "1" --> "0..*" Notification : displays
-    NotificationUtils "1" --> "1" HomePage : uses
-    NotificationUtils "1" --> "1" NotificationService : uses
-    TimestampUtils "1" --> "0..*" Comment : formats
+    NotificationUtils "1" ..> "1" HomePage : uses
+    NotificationUtils "1" ..> "1" NotificationService : uses
+    TimestampUtils "1" --> "0..*" Comment : formats    
 
     %% Firebase relationships
-    FCMTokenManager "1" --> "1" FirebaseService : uses
-    SentioFirebaseMessagingService "1" --> "1" NotificationUtils : sends noti
-    SentioFirebaseMessagingService "1" --> "1" FCMTokenManager : saves tokens
+
+    FCMTokenManager "1" ..> "1" FirebaseService : uses
+    SentioFirebaseMessagingService "1" ..> "1" NotificationUtils : sends noti
+    SentioFirebaseMessagingService "1" ..> "1" FCMTokenManager : saves tokens
     SentioFirebaseMessagingService "1" --> "1" HomePage : navigates via intent
 
 
@@ -831,64 +836,66 @@ class UserInteractionListener {
     SignupPage --> Participant
 
     %% Fragment relationships
-    AddMoodEventFragment "1" --> "1" MoodEventRepository : uses
-    AddMoodEventFragment "1" --> "1" ParticipantRepository : uses
+    
+    AddMoodEventFragment "1" ..> "1" MoodEventRepository : uses
+    AddMoodEventFragment "1" ..> "1" ParticipantRepository : uses
     HistoryFragment "1" --> "1" HistoryMoodEventArrayAdapter : uses
-    HistoryFragment "1" --> "1" MoodEventRepository : uses
-    HistoryFragment "1" --> "1" ParticipantRepository : uses
+    HistoryFragment "1" ..> "1" MoodEventRepository : uses
+    HistoryFragment "1" ..> "1" ParticipantRepository : uses
     HistoryFragment "1" --> "0..*" MoodEvent : displays
     HomeFragment "1" --> "1" HomeMoodEventArrayAdapter : uses
-    HomeFragment "1" --> "1" MoodEventRepository : uses
+    HomeFragment "1" ..> "1" MoodEventRepository : uses
     HomeFragment "1" --> "0..*" MoodEvent : displays
     ProfileFragment "1" --> "0..*" MoodEvent : displays
     ProfileFragment --> SettingsFragment : navigates to
-    ProfileFragment "1" --> "1" ParticipantRepository : uses
-    ProfileFragment "1" --> "1" MoodEventRepository : uses
+    ProfileFragment "1" ..> "1" ParticipantRepository : uses
+    ProfileFragment "1" ..> "1" MoodEventRepository : uses
     ProfileFragment "1" --> "0..*" FollowRequest : manages
     ProfileFragment "1" --> "1" FollowRequestAdapter : uses
     ProfileFragment "1" --> "1" Participant : displays
     ProfileFragment --> FollowersListFragment : navigates to
     ProfileFragment --> FollowRequestsFragment : navigates to
     ProfileFragment --> EventDetail : navigates to
-    ProfileFragment "1" --> "1" EmotionUtils : uses
-    ProfileFragment "1" --> "1" ImageHandler : uses
-    ProfileFragment "1" --> "1" TimestampUtils : uses
+    ProfileFragment "1" ..> "1" EmotionUtils : uses
+    ProfileFragment "1" ..> "1" ImageHandler : uses
+    ProfileFragment "1" ..> "1" TimestampUtils : uses
     ProfileFragment --> LoginPage : navigates to
-    SettingsFragment "1" --> "1" ParticipantRepository : uses
-    SettingsFragment "1" --> "1" ImageHandler : uses
+    SettingsFragment "1" ..> "1" ParticipantRepository : uses
+    SettingsFragment "1" ..> "1" ImageHandler : uses
     SettingsFragment "1" --> "1" Participant : updates
     SettingsFragment --> LoginPage : navigates to
-    UserProfileFragment "1" --> "1" ParticipantRepository : uses
-    UserProfileFragment "1" --> "1" MoodEventRepository : uses
+    UserProfileFragment "1" ..> "1" ParticipantRepository : uses
+    UserProfileFragment "1" ..> "1" MoodEventRepository : uses
     UserProfileFragment "1" --> "0..*" MoodEvent : displays
     UserProfileFragment "1" --> "1" Participant : displays
     UserProfileFragment --> FollowersListFragment : navigates to
-    UserProfileFragment "1" --> "1" EmotionUtils : uses
-    UserProfileFragment "1" --> "1" ImageHandler : uses
-    UserProfileFragment "1" --> "1" TimestampUtils : uses
-    UserSearchFragment "1" --> "1" ParticipantRepository : uses
+    UserProfileFragment "1" ..> "1" EmotionUtils : uses
+    UserProfileFragment "1" ..> "1" ImageHandler : uses
+    UserProfileFragment "1" ..> "1" TimestampUtils : uses
+    UserSearchFragment "1" ..> "1" ParticipantRepository : uses
     UserSearchFragment "1" --> "0..*" Participant : displays
     UserSearchFragment "1" --> "1" UserAdapter : uses
     UserSearchFragment --> UserProfileFragment : navigates to
     UserSearchFragment --> ProfileFragment : navigates to
     AnalyticsFragment "1" --> "0..*" MoodEvent : analyzes
-    EventDetail "1" --> "1" MoodEventRepository : uses
-    EventDetail "1" --> "1" ParticipantRepository : uses
+    EventDetail "1" ..> "1" MoodEventRepository : uses
+    EventDetail "1" ..> "1" ParticipantRepository : uses
     EventDetail "1" --> "1" MoodEvent : displays
     EventDetail "1" --> "1" EventDetailAdapter : uses
     EventDetail "1" --> "0..*" Comment : displays
-    FollowersListFragment "1" --> "1" ParticipantRepository : uses
+    FollowersListFragment "1" ..> "1" ParticipantRepository : uses
     FollowersListFragment "1" --> "0..*" Participant : displays
     FollowersListFragment "1" --> "1" FollowerAdapter : uses
     FollowersListFragment --> UserProfileFragment : navigates to
-    FollowRequestsFragment "1" --> "1" ParticipantRepository : uses
+    FollowRequestsFragment "1" ..> "1" ParticipantRepository : uses
     FollowRequestsFragment "1" --> "0..*" FollowRequest : manages
     FollowRequestsFragment "1" --> "1" FollowRequestAdapter : uses
-    MapFragment "1" --> "1" MoodEventRepository : uses
-    MapFragment "1" --> "1" ParticipantRepository : uses
+    MapFragment "1" ..> "1" MoodEventRepository : uses
+    MapFragment "1" ..> "1" ParticipantRepository : uses
     MapFragment "1" --> "0..*" MoodEvent : displays
-    MapFragment "1" --> "1" LocationHandler : uses
-    MapFragment "1" --> "1" EmotionUtils : uses
+    MapFragment "1" ..> "1" LocationHandler : uses
+    MapFragment "1" ..> "1" EmotionUtils : uses
+    
     
     
     ```
