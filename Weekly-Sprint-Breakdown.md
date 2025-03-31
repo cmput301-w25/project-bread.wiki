@@ -56,7 +56,7 @@ Armaan:
 - Worked on providing backend functionality for US 06.04.01 (Location based events) and also on query optimizations for US 05.03.01
 
 Farhan:
-- Task
+- Completed 5.01.01 (#64) with Animesh and worked up the base profile page and basic UI.
   
 Kartik:
 - Task: worked on the notification pr
