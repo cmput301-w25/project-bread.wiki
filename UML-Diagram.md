@@ -403,6 +403,26 @@ class Notification {
     %% Model relationships
     MoodEvent --> EmotionalState
     MoodEvent --> SocialSituation
+    %% A MoodEvent can have 0..* Comments
+    MoodEvent "1" o-- "*" Comment : has
+
+
+    Comment "*" --> "1" Participant : authored by
+
+
+    Participant "1" o-- "*" FollowRequest : sends
+    Participant "1" o-- "*" FollowRequest : receives
+
+
+    FollowRequest --> Participant : fromUsername
+    FollowRequest --> Participant : (to via participant collection)
+
+
+    Participant "1" o-- "*" Notification : receives
+
+    Notification --> Participant : senderUsername
+    Notification --> Participant : recipientUsername
+    HomeFragment --> Notification : observes
 
     %% Repository relationships
     MoodEventRepository --> MoodEvent
