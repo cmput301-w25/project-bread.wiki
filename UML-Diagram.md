@@ -763,54 +763,52 @@ class UserInteractionListener {
     HomeFragment "1" --> "0..*" Notification : observes
 
     %% Repository relationships
-    MoodEventRepository --> MoodEvent
-    MoodEventRepository --> FirebaseService
-    ParticipantRepository --> Participant
-    ParticipantRepository --> FirebaseService
-    NotificationService --> Notification : creates
-    NotificationService --> FirebaseService : uses
+    MoodEventRepository "1" --> "0..*" MoodEvent : manages
+    MoodEventRepository "1" --> "1" FirebaseService : uses
+    ParticipantRepository "1" --> "0..*" Participant : manages
+    ParticipantRepository "1" --> "1" FirebaseService : uses
+    NotificationService "1" --> "0..*" Notification : creates
+    NotificationService "1" --> "1" FirebaseService : uses
 
     %% Adapter relationships
-    MoodEventArrayAdapter --> "0..n" MoodEvent
-    MoodEventArrayAdapter --> OnMoodEventClickListener
+    MoodEventArrayAdapter "1" --> "0..*" MoodEvent : displays
     HomeMoodEventArrayAdapter --|> MoodEventArrayAdapter
-    HomeMoodEventArrayAdapter --> ParticipantRepository
-    HomeMoodEventArrayAdapter --> EmotionUtils
-    HomeMoodEventArrayAdapter --> ImageHandler
+    HomeMoodEventArrayAdapter "1" --> "1" ParticipantRepository : uses
+    HomeMoodEventArrayAdapter "1" --> "1" EmotionUtils : uses
+    HomeMoodEventArrayAdapter "1" --> "1" ImageHandler : uses
     HistoryMoodEventArrayAdapter --|> MoodEventArrayAdapter
-    HistoryMoodEventArrayAdapter --> EmotionUtils
-    EventDetailAdapter --> "1" MoodEvent : displays
-    EventDetailAdapter --> "0..n" Comment : displays
-    EventDetailAdapter --> ParticipantRepository : fetches
-    EventDetailAdapter --> EmotionUtils : uses
-    EventDetailAdapter --> ImageHandler : renders
-    EventDetailAdapter --> TimestampUtils : formats
+    HistoryMoodEventArrayAdapter "1" --> "1" EmotionUtils : uses
+    EventDetailAdapter "1" --> "1" MoodEvent : displays
+    EventDetailAdapter "1" --> "0..*" Comment : displays
+    EventDetailAdapter "1" --> "1" ParticipantRepository : fetches
+    EventDetailAdapter "1" --> "1" EmotionUtils : uses
+    EventDetailAdapter "1" --> "1" ImageHandler : renders
+    EventDetailAdapter "1" --> "1" TimestampUtils : formats
 
-    FollowerAdapter --> "0..n" Participant : displays
-    FollowerAdapter --> ImageHandler : renders
+    FollowerAdapter "1" --> "0..*" Participant : displays
+    FollowerAdapter "1" --> "1" ImageHandler : renders
 
-    FollowRequestAdapter --> "0..n" FollowRequest : displays
-    FollowRequestAdapter --> ParticipantRepository : fetches
-    FollowRequestAdapter --> ImageHandler : renders
+    FollowRequestAdapter "1" --> "0..*" FollowRequest : displays
+    FollowRequestAdapter "1" --> "1" ParticipantRepository : fetches
+    FollowRequestAdapter "1" --> "1" ImageHandler : renders
 
-    UserAdapter --> "0..n" Participant : displays
-    UserAdapter --> ParticipantRepository : checks
-    UserAdapter --> FirebaseAuth : uses
-    UserAdapter --> ImageHandler : renders
+    UserAdapter "1" --> "0..*" Participant : displays
+    UserAdapter "1" --> "1" ParticipantRepository : checks
+    UserAdapter "1" --> "1" FirebaseAuth : uses
+    UserAdapter "1" --> "1" ImageHandler : renders
 
     %% Utilities relationships
-    EmotionUtils --> EmotionalState
-    NotificationUtils --> Notification 
-    NotificationUtils --> HomePage 
-    NotificationUtils --> NotificationService 
-    TimestampUtils --> Comment
+    EmotionUtils "1" --> "1" EmotionalState : maps to
+    NotificationUtils "1" --> "0..*" Notification : displays
+    NotificationUtils "1" --> "1" HomePage : uses
+    NotificationUtils "1" --> "1" NotificationService : uses
+    TimestampUtils "1" --> "0..*" Comment : formats
 
     %% Firebase relationships
-    FCMTokenManager --> FirebaseService : uses
-    SentioFirebaseMessagingService --> NotificationUtils : sends noti
-    SentioFirebaseMessagingService --> FCMTokenManager : saves tokens
-    SentioFirebaseMessagingService --> HomePage : navigates via intent
-
+    FCMTokenManager "1" --> "1" FirebaseService : uses
+    SentioFirebaseMessagingService "1" --> "1" NotificationUtils : sends noti
+    SentioFirebaseMessagingService "1" --> "1" FCMTokenManager : saves tokens
+    SentioFirebaseMessagingService "1" --> "1" HomePage : navigates via intent
 
 
 
