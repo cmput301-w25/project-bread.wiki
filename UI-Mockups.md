@@ -13,7 +13,7 @@
 [Offline Screen](#offline-screen)  
 
 ## Overview
-<img width="985" alt="Screenshot 2025-03-31 at 4 00 36 PM" src="https://github.com/user-attachments/assets/3da5ad05-548c-49c0-a252-fe1da75753d6" />
+<img width="879" alt="Screenshot 2025-03-31 at 4 52 57 PM" src="https://github.com/user-attachments/assets/1f74fedb-26a8-4866-bfd1-067f56e4297f" />
 * Note: Red circles on taskbar will not be included in UI and are added to the diagram to provide clarity as to where user has selected to access this page
 
 ## Loading Screen
@@ -154,7 +154,7 @@ event.
 follow me.
 
 ## Search User Screen
-![Search User Screen](https://github.com/user-attachments/assets/1c59eaa5-c41f-47c6-97df-8643cb678631)
+![Search Users](https://github.com/user-attachments/assets/7c1c9a7c-fec4-4c5e-a84b-6aea8228f620)
 * Accessed from: User selecting search icon on home page
 * Details:
   * Allows user to search up other users through their unique username
