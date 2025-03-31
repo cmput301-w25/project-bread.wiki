@@ -78,7 +78,7 @@ Armaan:
 - Completed US 05.07.01, 05.07.02, and US 02.02.01, plus worked on refining and uplifting app ui for history and homepage
  
 Farhan:
-- Task
+- Task: Completed 5.01.01 (#64, #67, #69), 4.03.1 (#54), + worked on some UI stuff and bugs.
  
 Kartik:
 - Task
@@ -100,7 +100,7 @@ Armaan:
 - Task
  
 Farhan:
-- Task
+- Finalized the Profile Page stuff (profile picture edit feature) , fixed some bugs regarding following back someone. ( #223, #225, #205)
 
 Kartik:
 - Task
