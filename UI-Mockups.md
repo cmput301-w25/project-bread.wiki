@@ -23,14 +23,14 @@
   * Displays app logo and name on screen as user loads into the app upon opening
 
 ## Authentication Screen
-* ![image](https://github.com/user-attachments/assets/141e217d-ee3f-45b5-95ac-f48be5bcb6b9)
+![Login Screen](https://github.com/user-attachments/assets/92b1f3fb-b97b-4cf0-b934-ca87aa74ac7c)
 * Accessed from: User signing into the app (for the first time?)
 * Details:
   * Authentication provided by firebase
   * Provides added security so people can sign in with their University of Alberta accounts
 
 ## Sign Up Screen
-* ![image](https://github.com/user-attachments/assets/ff622b8a-cb90-44ed-bfd3-c4c934aad485)
+![SignUp Screen](https://github.com/user-attachments/assets/28fcfd0a-3ed6-4e27-9c9a-3715a5284ea0)
 * Accessed from: User joining the app for the first time
 * Details:
   * Screen for user to add necessary app details when they are a new user
@@ -40,7 +40,7 @@
 
 
 ## Home Screen
-![image](https://github.com/user-attachments/assets/9ed94c8a-8e4d-48f3-bcb3-65354b077dc5)
+![Home Screen](https://github.com/user-attachments/assets/9fd2cb0b-8860-43c7-8a43-e939995cae26)
 * Accessed from: User joining app (first screen they see)
 * Details:
   * Shows a list of mood events in reverse chronological order
