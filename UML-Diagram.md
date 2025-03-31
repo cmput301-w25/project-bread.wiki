@@ -818,22 +818,22 @@ class UserInteractionListener {
 
 
     %% Activity relationships
-    MainActivity --> HomePage
-    MainActivity --> LoginPage
-    HomePage --> HomeFragment
-    HomePage --> MapFragment
-    HomePage --> AddMoodEventFragment
-    HomePage --> HistoryFragment
-    HomePage --> ProfileFragment
-    HomePage --> AnalyticsFragment
-    HomePage --> EventDetail
-    HomePage --> FollowersListFragment
-    HomePage --> FollowRequestsFragment
-    HomePage --> UserProfileFragment
-    HomePage --> UserSearchFragment
-    LoginPage --> LocationHandler
-    SignupPage --> ParticipantRepository
-    SignupPage --> Participant
+    MainActivity "1" --> "1" HomePage : navigates to
+    MainActivity "1" --> "1" LoginPage : navigates to
+    HomePage "1" --> "1" HomeFragment : navigates to
+    HomePage "1" --> "1" MapFragment : navigates to
+    HomePage "1" --> "1" AddMoodEventFragment : navigates to
+    HomePage "1" --> "1" HistoryFragment : navigates to
+    HomePage "1" --> "1" ProfileFragment : navigates to
+    HomePage "1" --> "1" AnalyticsFragment : navigates to
+    HomePage "1" --> "1" EventDetail : navigates to
+    HomePage "1" --> "1" FollowersListFragment : navigates to
+    HomePage "1" --> "1" FollowRequestsFragment : navigates to
+    HomePage "1" --> "1" UserProfileFragment : navigates to
+    HomePage "1" --> "1" UserSearchFragment : navigates to
+    LoginPage "1" ..> "1" LocationHandler : uses
+    SignupPage "1" ..> "1" ParticipantRepository : uses
+    SignupPage "1" --> "1" Participant : creates
 
     %% Fragment relationships
     
