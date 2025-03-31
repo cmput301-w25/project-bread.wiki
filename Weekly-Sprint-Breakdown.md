@@ -97,7 +97,7 @@ Animesh:
 - Task
 
 Armaan:
-- Task
+- Finalized the UI tests as well, fixed some ui/dialog elements in the app.
  
 Farhan:
 - Finalized the Profile Page stuff (profile picture edit feature) , fixed some bugs regarding following back someone. ( #223, #225, #205)
