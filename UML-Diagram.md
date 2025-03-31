@@ -549,6 +549,6 @@ class Notification {
     ProfileFragment --> MoodEvent
     ProfileFragment --> SettingsFragment
     SettingsFragment --> ParticipantRepository
-    AnalyticsFragment --> MoodEvent : analyzes
+    AnalyticsFragment --> MoodEvent
     
     ```
