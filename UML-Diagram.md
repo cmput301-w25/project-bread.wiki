@@ -507,6 +507,24 @@ class Notification {
     -unfollowUser(Participant participant, int position) void
     }
 
+    class FollowRequestsFragment {
+    -RecyclerView requestsRecyclerView
+    -ProgressBar progressBar
+    -TextView emptyView
+    -FollowRequestAdapter requestAdapter
+    -ParticipantRepository participantRepository
+    -String currentUsername
+    -List~FollowRequest~ requestsList
+    +onCreate(Bundle savedInstanceState) void
+    +onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) View
+    -loadFollowRequests() void
+    -updateEmptyView() void
+    -onAccept(String requestorUsername, int position) void
+    -onDecline(String requestorUsername, int position) void
+    -checkFollowRelationship(String requestorUsername) void
+    -sendFollowBackRequest(String username) void
+     }
+
 
     %% Relationships - Organized by layers to reduce crossing lines
     %% Model relationships
@@ -578,6 +596,7 @@ class Notification {
     HomePage --> AnalyticsFragment
     HomePage --> EventDetail
     HomePage --> FollowersListFragment
+    HomePage --> FollowRequestsFragment
     LoginPage --> LocationHandler
     SignupPage --> ParticipantRepository
     SignupPage --> Participant
@@ -605,5 +624,8 @@ class Notification {
     FollowersListFragment --> Participant : displays
     FollowersListFragment --> FollowerAdapter
     FollowersListFragment --> UserProfileFragment : navigates to
+    FollowRequestsFragment --> ParticipantRepository
+    FollowRequestsFragment --> FollowRequest : manages
+    FollowRequestsFragment --> FollowRequestAdapter
     
     ```
