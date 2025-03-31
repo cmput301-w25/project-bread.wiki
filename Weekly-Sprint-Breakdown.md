@@ -87,7 +87,7 @@ Landys:
 - US 06.02.01 (map page functionality, UI, backend, filtering, #93, #94, #99, #95), US 06.03.01 (more map UI and functionality, #98, #97, #96, #100), US 06.04.01 (displaying events on map, #102)
  
 Maulik: 
-- Aim to finish #192, #197, #197. (Changing add mood functionality to a dialog fragment, UI overhaul so that the add feature doesn't take up the whole page and looks like a popup, other material UI uplifts for the convenience of the user)
+- Aim to finish #192, #197, #199. (Changing add mood functionality to a dialog fragment, UI overhaul so that the add feature doesn't take up the whole page and looks like a popup, other material UI uplifts for the convenience of the user)
 
 ## Mar 24 - Mar 28
 ### Stories for the week:
