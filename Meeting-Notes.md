@@ -40,6 +40,7 @@
 - Discussed some small UI changes (add mood, history page, profile page)
 ### Action Items
 - Begin fixing UI tests to ensure we use proper set up and take down
+- Add stories / issues discussed to the sprint planning doc
 
 ## Meeting 2025-03-18
 ### Summary
@@ -57,6 +58,7 @@
 - Run through app together and ensure there are no immediate errors
 ### Action Items
 - Begin making new stories to accommodate to updated description
+- Add stories / issues discussed to the sprint planning doc
 
 ## Meeting 2025-03-07
 ### Summary
