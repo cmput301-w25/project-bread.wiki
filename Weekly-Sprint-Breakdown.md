@@ -47,7 +47,6 @@ Maulik:
 # Project Part 4
 ## Mar 10 - Mar 17
 ### Stories for the week:
-- 
 
 Animesh:
 - Worked on completing the UI for emotional state US 04.03.01 and UI component for search keyword US 04.04.01
@@ -69,7 +68,6 @@ Maulik:
 
 ## Mar 17 - Mar 24
 Stories for the week:
-- 
 
 Animesh:
 - Started working on History Page, Login from signup functionality, some UI fine-tuning and US 06.04.01.
@@ -91,7 +89,6 @@ Maulik:
 
 ## Mar 24 - Mar 28
 ### Stories for the week:
-- 
 
 Animesh:
 - Completed UI for History Page, extended view in history Page, dialog UI and functionality, final UI checks and refinements. Updated the entire UI for the app on Figma & Github.
