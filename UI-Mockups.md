@@ -41,7 +41,7 @@
 
 ## Home Screen
 ![Home Screen](https://github.com/user-attachments/assets/9fd2cb0b-8860-43c7-8a43-e939995cae26)
-![Mood Event Detail extended](https://github.com/user-attachments/assets/8791166a-7df1-4873-9888-d977169ac310)
+![Mood Event Detail extended](https://github.com/user-attachments/assets/a55abb52-175d-4de9-8116-c724b8048dbb)
 ![Filter Home Mood Events](https://github.com/user-attachments/assets/eb15efd5-3622-4d05-a772-df162c037559)
 ![Comment Box](https://github.com/user-attachments/assets/86f7d109-eb37-46dc-90ef-7bc80eec824d)
 ![Search User Screen](https://github.com/user-attachments/assets/1c59eaa5-c41f-47c6-97df-8643cb678631)
@@ -75,7 +75,7 @@
 
 
 ## Add Mood Screen
-![image](https://github.com/user-attachments/assets/967e0dea-8f33-4825-9e3d-eb214f07afe8)
+![Add Mood Screen](https://github.com/user-attachments/assets/9f9a3f0e-7843-4da8-8bf7-4aef1b9115cb)
 * Accessed from: User selecting plus icon from taskbar
 * Details:
   * Emotional state details:
@@ -107,7 +107,11 @@
 
 
 ## Personal Mood History Screen
-![Screenshot 2025-02-13 at 11 13 30 PM](https://github.com/user-attachments/assets/0968bf77-d948-4ec4-9227-57e264019feb)
+![Personal History Screen](https://github.com/user-attachments/assets/65ea163a-80ab-4d2f-93dd-e3a3a9ad674d)
+![History Extended View](https://github.com/user-attachments/assets/6674dcdb-eb94-49c4-99e9-033357c5a057)
+![Analytics WOW factor](https://github.com/user-attachments/assets/19ac698c-5721-4d10-aa51-0aa18172b7ad)
+![Comment Box](https://github.com/user-attachments/assets/fd968bc7-3ce7-4e31-b64a-f801eb2bcf2c)
+
 * Accessed from: User selecting storage icon from taskbar
 * Details:
     * Shows all mood histories of the user sorted in reverse chronological order (most recent coming first)
