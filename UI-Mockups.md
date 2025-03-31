@@ -111,6 +111,7 @@
 ![History Extended View](https://github.com/user-attachments/assets/6674dcdb-eb94-49c4-99e9-033357c5a057)
 ![Analytics WOW factor](https://github.com/user-attachments/assets/19ac698c-5721-4d10-aa51-0aa18172b7ad)
 ![Comment Box](https://github.com/user-attachments/assets/fd968bc7-3ce7-4e31-b64a-f801eb2bcf2c)
+![Filter History Menu](https://github.com/user-attachments/assets/070345d8-cdc9-42a5-b3cd-5049702fd5a8)
 
 * Accessed from: User selecting storage icon from taskbar
 * Details:
