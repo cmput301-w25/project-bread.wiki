@@ -283,6 +283,22 @@ class Notification {
         <<interface>>
         +onMoodClickEvent(MoodEvent moodEvent) void
     }
+    class NotificationUtils {
+        -static final String TAG
+        -static final String CHANNEL_ID
+        -static final String CHANNEL_NAME
+        -static final String CHANNEL_DESCRIPTION
+        -static final String EXTRA_NOTIFICATION_TYPE
+        -static final String EXTRA_SENDER_USERNAME
+        -static final String TYPE_FOLLOW_REQUEST
+
+        +static void createNotificationChannels(Context context)
+        +static void showNotification(Context context, String title, String message, PendingIntent pendingIntent, int notificationId)
+   }
+
+    class TimestampUtils {
+        +static String transformTimestamp(Date timestamp)
+   }
 
     %% Group 6: Activities
     class MainActivity {
@@ -452,6 +468,11 @@ class Notification {
 
     %% Utilities relationships
     EmotionUtils --> EmotionalState
+    NotificationUtils --> Notification 
+    NotificationUtils --> HomePage 
+    NotificationUtils --> NotificationService 
+    TimestampUtils --> Comment
+
 
     %% Activity relationships
     MainActivity --> HomePage
