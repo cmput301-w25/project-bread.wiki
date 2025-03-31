@@ -94,7 +94,7 @@ Maulik:
 - 
 
 Animesh:
-- Task
+- Completed UI for History Page, extended view in history Page, dialog UI and functionality, final UI checks and refinements. Updated the entire UI for the app on Figma & Github.
 
 Armaan:
 - Finalized the UI tests as well, fixed some ui/dialog elements in the app.
