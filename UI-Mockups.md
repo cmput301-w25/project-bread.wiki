@@ -130,6 +130,9 @@
   * US 01.04.01 : As a participant, I want to view a given mood event and all its available details. 
   * US 01.05.01 : As a participant, I want to edit the details of a given mood event of mine. 
   * US 01.06.01 : As a participant, I want to delete a given mood event of mine.
+  * US 01.07.01 : As a participant, I want to be able to post private or public mood
+events. (Public events can seen by all participants, private mood events are for personal
+journaling)
 
 
 ## Profile Screen
