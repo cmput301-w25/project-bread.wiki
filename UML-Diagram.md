@@ -287,16 +287,15 @@ class FollowerAdapter {
     +int getItemCount()
     +void onBindViewHolder(FollowerViewHolder, int)
     +FollowerViewHolder onCreateViewHolder(ViewGroup, int)
+}
 
-    class FollowerViewHolder
+class FollowerViewHolder {
 }
 
 class OnUserInteractionListener {
     <<interface>>
     +onUserClick(Participant)
     +onRemoveClick(Participant, int)
-}
-    class FollowerViewHolder
 }
 
 class FollowRequestAdapter {
