@@ -478,7 +478,34 @@ class Notification {
     -launchAddCommentDialog() void
     -currentUserRef() DocumentReference
     -fetchComments() void
-}
+    }
+
+    class FollowersListFragment {
+    -String username
+    -ParticipantRepository.ListType listType
+    -TextView titleTextView
+    -RecyclerView usersRecyclerView
+    -EditText searchEditText
+    -ProgressBar progressBar
+    -TextView emptyView
+    -List~Participant~ originalList
+    -List~Participant~ filteredList
+    -FollowerAdapter followerAdapter
+    -ParticipantRepository participantRepository
+    -UserProfileFragment userProfileFragment
+    +FollowersListFragment()
+    +static FollowersListFragment newInstance(String username, String type)
+    +onCreate(Bundle savedInstanceState) void
+    +onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) View
+    -loadData() void
+    -loadParticipants(List~String~ usernames) void
+    -filterList(String query) void
+    -updateEmptyView() void
+    -onUserClick(Participant participant) void
+    -onRemoveClick(Participant participant, int position) void
+    -removeFollower(Participant participant, int position) void
+    -unfollowUser(Participant participant, int position) void
+    }
 
 
     %% Relationships - Organized by layers to reduce crossing lines
@@ -550,6 +577,7 @@ class Notification {
     HomePage --> ProfileFragment
     HomePage --> AnalyticsFragment
     HomePage --> EventDetail
+    HomePage --> FollowersListFragment
     LoginPage --> LocationHandler
     SignupPage --> ParticipantRepository
     SignupPage --> Participant
@@ -573,5 +601,9 @@ class Notification {
     EventDetail --> MoodEvent
     EventDetail --> EventDetailAdapter
     EventDetail --> Comment : displays
+    FollowersListFragment --> ParticipantRepository
+    FollowersListFragment --> Participant : displays
+    FollowersListFragment --> FollowerAdapter
+    FollowersListFragment --> UserProfileFragment : navigates to
     
     ```
