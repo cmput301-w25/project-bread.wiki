@@ -413,7 +413,48 @@ class Notification {
     }
 
     class ProfileFragment {
-        +showMoodDetailsDialog(MoodEvent moodEvent) void
+    -TextView usernameText
+    -TextView followersCountText
+    -TextView followingCountText
+    -ImageView profileImageView
+    -LinearLayout followersLayout
+    -LinearLayout followingLayout
+    -LinearLayout allRequestsLayout
+    -RecyclerView requestsRecyclerView
+    -View recentMoodEventView
+    -TextView emptyRequestsText
+    -TextView emptyMoodText
+    -ImageView settingsButton
+    -ParticipantRepository participantRepository
+    -MoodEventRepository moodEventRepository
+    -String currentUsername
+    -ListenerRegistration participantListener
+    -FollowRequestAdapter requestAdapter
+    -List~FollowRequest~ requestsList
+    -ArrayList~MoodEvent~ userMoodEvents
+    +ProfileFragment()
+    +static ProfileFragment newInstance()
+    +onCreate(Bundle savedInstanceState) void
+    +onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) View
+    +onResume() void
+    +onDestroy() void
+    -setupFollowRequests() void
+    -loadFollowRequests() void
+    -updateRequestsVisibility() void
+    -handleAcceptRequest(String requestorUsername, int position) void
+    -handleDeclineRequest(String requestorUsername, int position) void
+    -checkFollowRelationship(String requestorUsername) void
+    -showFollowBackDialog(String username) void
+    -sendFollowBackRequest(String username) void
+    -loadRecentMoodEvent() void
+    -updateRecentMoodEvent() void
+    -navigateToEventDetail(MoodEvent moodEvent) void
+    -setupParticipantListener() void
+    -fetchParticipantData() void
+    -updateUI(Participant participant) void
+    -navigateToFollowersList(ParticipantRepository.ListType listType) void
+    -navigateToFollowRequests() void
+    -navigateToLogin() void
     }
 
     class SettingsFragment {
@@ -648,7 +689,20 @@ class Notification {
     HomeFragment --> MoodEventRepository
     HomeFragment --> MoodEvent
     ProfileFragment --> MoodEvent
-    ProfileFragment --> SettingsFragment
+    ProfileFragment --> SettingsFragment: navigates to
+    ProfileFragment --> ParticipantRepository
+    ProfileFragment --> MoodEventRepository
+    ProfileFragment --> FollowRequest : manages
+    ProfileFragment --> FollowRequestAdapter
+    ProfileFragment --> Participant : displays
+    ProfileFragment --> SettingsFragment : navigates to
+    ProfileFragment --> FollowersListFragment : navigates to
+    ProfileFragment --> FollowRequestsFragment : navigates to
+    ProfileFragment --> EventDetail : navigates to
+    ProfileFragment --> EmotionUtils : uses
+    ProfileFragment --> ImageHandler : uses
+    ProfileFragment --> TimestampUtils : uses
+    ProfileFragment --> LoginPage : navigates to
     SettingsFragment --> ParticipantRepository
     AnalyticsFragment --> MoodEvent : analyzes
     EventDetail --> MoodEventRepository
