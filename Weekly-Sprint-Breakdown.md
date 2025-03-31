@@ -65,7 +65,7 @@ Landys:
 - US 02.02.01 (photo upload UI and some backend functionality, #117), US 03.01.01 (login and sign up page UI finalize, #62), started on US 06.02.01 (map page implementation, setting up permissions and UI, #93)
 
 Maulik: 
-- Task
+- Aim to add the new constraints: Aim to finish #176, #177, #179, #180 (Backend and UI for all)
 
 ## Mar 17 - Mar 24
 Stories for the week:
