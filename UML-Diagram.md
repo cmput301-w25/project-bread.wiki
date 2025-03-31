@@ -421,6 +421,42 @@ class Notification {
     }
     
     class MapFragment {
+        -FirebaseAuth mAuth
+        -MoodEventRepository moodEventRepo
+        -ParticipantRepository participantRepository
+        -String username
+        -GoogleMap mMap
+        -Location userLocation
+        -LatLng currentLocation
+        -FloatingActionButton filterButton
+        -boolean isFilteringByHistory
+        -boolean isFilteringByFollow
+        -boolean isFilteringByWeek
+        -MoodEvent.EmotionalState selectedEmotionalState
+        -String searchKeyword
+        -ArrayList~MoodEvent~ moodEventsHistory
+        -LocationHandler locationHandler
+        -ActivityResultLauncher~String~ locationPermissionLauncher
+        +MapFragment()
+        +static MapFragment newInstance()
+        +onCreate(Bundle savedInstanceState) void
+        +onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) View
+        +onMapReady(GoogleMap googleMap) void
+        +onDestroyView() void
+        +onAttach(Context context) void
+        +onDetach() void
+        -fetchSelfMoodEvents(OnSuccessListener~ArrayList~MoodEvent~~ onSuccessListener) void
+        -fetchInRadiusMoodEventsFromFollowing(OnSuccessListener~Map~String, MoodEvent~~ onSuccessListener) void
+        -doFetchInRadiusMoodEvents(Location currentLocation, OnSuccessListener~Map~String, MoodEvent~~ onSuccessListener) void
+        -showFilterDialog() void
+        -applyFilters(ArrayList~MoodEvent~ moodEvents) ArrayList~MoodEvent~
+        -filterByRecentWeek(ArrayList~MoodEvent~ events) ArrayList~MoodEvent~
+        -filterByEmotionalState(ArrayList~MoodEvent~ events, MoodEvent.EmotionalState state) ArrayList~MoodEvent~
+        -filterByKeyword(ArrayList~MoodEvent~ events, String keyword) ArrayList~MoodEvent~
+        -putMarkersOnMap(Map~String, MoodEvent~ eventsMap) void
+        -putPersonalOnMap(ArrayList~MoodEvent~ eventsArray) void
+        -putUserLocationOnMap() void
+        -textAsBitmap(String text) Bitmap
     }
 
     class AddMoodEventFragment {
@@ -627,5 +663,10 @@ class Notification {
     FollowRequestsFragment --> ParticipantRepository
     FollowRequestsFragment --> FollowRequest : manages
     FollowRequestsFragment --> FollowRequestAdapter
+    MapFragment --> MoodEventRepository
+    MapFragment --> ParticipantRepository
+    MapFragment --> MoodEvent : displays
+    MapFragment --> LocationHandler : uses
+    MapFragment --> EmotionUtils : uses
     
     ```
