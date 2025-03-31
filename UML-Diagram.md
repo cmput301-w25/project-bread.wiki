@@ -263,79 +263,7 @@ class Notification {
         +getView(int position, View convertView, ViewGroup parent) View
         +getSelectedEvents() Set~MoodEvent~
     }
-class EventDetailAdapter {
-    -MoodEvent event
-    -List~Comment~ comments
-    -static ParticipantRepository participantRepository
 
-    +EventDetailAdapter(MoodEvent, List<Comment>, ParticipantRepository)
-    +int getItemCount()
-    +int getItemViewType(int position)
-    +void onBindViewHolder(RecyclerView.ViewHolder holder, int position)
-    +RecyclerView.ViewHolder onCreateViewHolder(ViewGroup, int)
-
-    class HeaderViewHolder
-    class CommentViewHolder
-}
-
-class FollowerAdapter {
-    -List~Participant~ userList
-    -OnUserInteractionListener listener
-    -String listType
-
-    +FollowerAdapter(List<Participant>, OnUserInteractionListener, String)
-    +int getItemCount()
-    +void onBindViewHolder(FollowerViewHolder, int)
-    +FollowerViewHolder onCreateViewHolder(ViewGroup, int)
-}
-
-class FollowerViewHolder {
-}
-
-class OnUserInteractionListener {
-    <<interface>>
-    +onUserClick(Participant)
-    +onRemoveClick(Participant, int)
-}
-
-class FollowRequestAdapter {
-    -List~FollowRequest~ requestsList
-    -RequestActionListener listener
-    -ParticipantRepository participantRepository
-
-    +FollowRequestAdapter(List<FollowRequest>, RequestActionListener, ParticipantRepository)
-    +int getItemCount()
-    +void onBindViewHolder(RequestViewHolder, int)
-    +RequestViewHolder onCreateViewHolder(ViewGroup, int)
-
-    <<interface>> RequestActionListener {
-        +onAccept(String, int)
-        +onDecline(String, int)
-    }
-
-    class RequestViewHolder
-}
-
-class UserAdapter {
-    -List~Participant~ userList
-    -UserInteractionListener listener
-    -ParticipantRepository participantRepository
-    -String currentUsername
-    -boolean showFollowButton
-
-    +UserAdapter(List<Participant>, UserInteractionListener)
-    +UserAdapter(List<Participant>, UserInteractionListener, boolean)
-    +int getItemCount()
-    +void onBindViewHolder(UserViewHolder, int)
-    +UserViewHolder onCreateViewHolder(ViewGroup, int)
-
-    <<interface>> UserInteractionListener {
-        +onFollowClick(Participant)
-        +onUserClick(Participant)
-    }
-
-    class UserViewHolder
-}
 
 
     %% Group 5: Utils
