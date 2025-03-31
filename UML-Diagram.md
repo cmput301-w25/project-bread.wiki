@@ -463,6 +463,23 @@ class Notification {
         -convertMonthKeysToMonthNames(String yearMonthKey) String
     }
 
+    class EventDetail {
+    -MoodEventRepository moodEventRepository
+    -ParticipantRepository participantRepository
+    -MoodEvent moodEvent
+    -ImageView closeImage
+    -RecyclerView eventRecyclerView
+    -EventDetailAdapter eventDetailAdapter
+    -FloatingActionButton addCommentButton
+    +EventDetail()
+    +static EventDetail newInstance(MoodEvent event)
+    +onCreate(Bundle savedInstanceState) void
+    +onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) View
+    -launchAddCommentDialog() void
+    -currentUserRef() DocumentReference
+    -fetchComments() void
+}
+
 
     %% Relationships - Organized by layers to reduce crossing lines
     %% Model relationships
@@ -532,6 +549,7 @@ class Notification {
     HomePage --> HistoryFragment
     HomePage --> ProfileFragment
     HomePage --> AnalyticsFragment
+    HomePage --> EventDetail
     LoginPage --> LocationHandler
     SignupPage --> ParticipantRepository
     SignupPage --> Participant
@@ -550,5 +568,10 @@ class Notification {
     ProfileFragment --> SettingsFragment
     SettingsFragment --> ParticipantRepository
     AnalyticsFragment --> MoodEvent
+    EventDetail --> MoodEventRepository
+    EventDetail --> ParticipantRepository
+    EventDetail --> MoodEvent
+    EventDetail --> EventDetailAdapter
+    EventDetail --> Comment
     
     ```
