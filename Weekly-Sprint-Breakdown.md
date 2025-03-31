@@ -59,7 +59,7 @@ Farhan:
 - Task
   
 Kartik:
-- Task:
+- Task: worked on the notification pr
 
 Landys:
 - US 02.02.01 (photo upload UI and some backend functionality, #117), US 03.01.01 (login and sign up page UI finalize, #62), started on US 06.02.01 (map page implementation, setting up permissions and UI, #93)
@@ -81,7 +81,7 @@ Farhan:
 - Task: Completed 5.01.01 (#64, #67, #69), 4.03.1 (#54), + worked on some UI stuff and bugs.
  
 Kartik:
-- Task
+- Task: WorkED on Offline functionality (US 07.01.01), and bug fix for follow request
 
 Landys:
 - US 06.02.01 (map page functionality, UI, backend, filtering, #93, #94, #99, #95), US 06.03.01 (more map UI and functionality, #98, #97, #96, #100), US 06.04.01 (displaying events on map, #102)
@@ -103,7 +103,7 @@ Farhan:
 - Finalized the Profile Page stuff (profile picture edit feature) , fixed some bugs regarding following back someone. ( #223, #225, #205)
 
 Kartik:
-- Task
+- Task: Completed offline functionality, notification for follow request, fixed conflicts within the app, Javadocs for view folder, and UML for files after project part 3 with Maulik.
  
 Landys:
 - Finalize map PR (UI tests, any remaining bugs), US 03.03.01 (view other user profile from search and followers/ing lists, #212, #213)
