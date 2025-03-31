@@ -745,28 +745,22 @@ class UserInteractionListener {
 
     %% Relationships - Organized by layers to reduce crossing lines
     %% Model relationships
-    MoodEvent --> EmotionalState
-    MoodEvent --> SocialSituation
-    %% A MoodEvent can have 0..* Comments
-    MoodEvent "1" o-- "*" Comment : has
+    
+    MoodEvent "1" --> "1" EmotionalState : has
+    MoodEvent "1" --> "1" SocialSituation : has
+    MoodEvent "1" o--> "0..*" Comment : has
+    MoodEvent "1" --> "1" Participant : authored by
 
+    Comment "0..*" --> "1" Participant : authored by
 
-    Comment "*" --> "1" Participant : authored by
-
-
-    Participant "1" o-- "*" FollowRequest : sends
-    Participant "1" o-- "*" FollowRequest : receives
-
-
-    FollowRequest --> Participant : fromUsername
-    FollowRequest --> Participant : (to via participant collection)
-
+    Participant "1" o--> "0..*" FollowRequest : sends
+    Participant "1" o--> "0..*" FollowRequest : receives
+    FollowRequest "1" --> "1" Participant : fromUsername
+    FollowRequest "1" --> "1" Participant : toUsername
 
     Participant "1" o-- "*" Notification : receives
-
-    Notification --> Participant : senderUsername
-    Notification --> Participant : recipientUsername
-    HomeFragment --> Notification : observes
+    Notification "1" --> "1" Participant : senderUsername
+    HomeFragment "1" --> "0..*" Notification : observes
 
     %% Repository relationships
     MoodEventRepository --> MoodEvent
