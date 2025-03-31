@@ -145,7 +145,7 @@ journaling)
   * Also represents general profile format for all users
 
 ## Search User Screen
-![Screenshot 2025-02-13 at 11 13 49 PM](https://github.com/user-attachments/assets/f269483c-9e1c-44fe-b614-3e621a70b6e8)
+![Search User Screen](https://github.com/user-attachments/assets/1c59eaa5-c41f-47c6-97df-8643cb678631)
 * Accessed from: User selecting search icon on home page
 * Details:
   * Allows user to search up other users through their unique username
@@ -155,7 +155,7 @@ journaling)
 
 
 ## Settings Screen
-![Search User Screen](https://github.com/user-attachments/assets/1c59eaa5-c41f-47c6-97df-8643cb678631)
+![Settings Screen](https://github.com/user-attachments/assets/2f027b72-0398-431a-92f8-4783103fa9ee)
 * Accessed from: User selecting settings icon from profile
 * Details:
     * Allows user to edit profile picture, edit name, edit status, and delete account
