@@ -96,6 +96,82 @@ classDiagram
         + String getProfilePicture()
         + void setProfilePicture(String profilePicture)
     }
+class FollowRequest {
+    -String fromUsername
+    -String status
+    -Timestamp timestamp
+
+    +FollowRequest()
+    +FollowRequest(String fromUsername)
+    +String getFromUsername()
+    +void setFromUsername(String fromUsername)
+    +String getStatus()
+    +void setStatus(String status)
+    +RequestStatus getStatusEnum()
+    +void setStatusEnum(RequestStatus status)
+    +Timestamp getTimestamp()
+    +void setTimestamp(Timestamp timestamp)
+    +Map~String, Object~ toMap()
+}
+
+class FollowRequest.RequestStatus {
+    <<enumeration>>
+    PENDING
+    ACCEPTED
+    DECLINED
+
+    +String getValue()
+    +static RequestStatus fromString(String value)
+}
+
+class Comment {
+    -String id
+    -DocumentReference participantRef
+    -Date timestamp
+    -String text
+
+    +Comment()
+    +Comment(DocumentReference participantRef, String text)
+    +String getId()
+    +void setId(String id)
+    +Date getTimestamp()
+    +void setTimestamp(Date timestamp)
+    +String getText()
+    +void setText(String text)
+    +DocumentReference getParticipantRef()
+    +void setParticipantRef(DocumentReference participantRef)
+    +int compareTo(Comment o)
+    +String toString()
+}
+
+class Notification {
+    -String type
+    -String senderUsername
+    -String recipientUsername
+    -String title
+    -String message
+    -long timestamp
+    -boolean read
+
+    +Notification()
+    +Notification(String type, String senderUsername, String recipientUsername, String title, String message, long timestamp, boolean read)
+    +static Notification createFollowRequestNotification(String senderUsername, String recipientUsername)
+    +Map~String, Object~ toMap()
+    +String getType()
+    +void setType(String type)
+    +String getSenderUsername()
+    +void setSenderUsername(String senderUsername)
+    +String getRecipientUsername()
+    +void setRecipientUsername(String recipientUsername)
+    +String getTitle()
+    +void setTitle(String title)
+    +String getMessage()
+    +void setMessage(String message)
+    +long getTimestamp()
+    +void setTimestamp(long timestamp)
+    +boolean isRead()
+    +void setRead(boolean read)
+}
 
     %% Group 2: Repositories
     class MoodEventRepository {
