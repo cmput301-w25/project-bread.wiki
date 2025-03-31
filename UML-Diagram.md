@@ -839,64 +839,64 @@ class UserInteractionListener {
     SignupPage --> Participant
 
     %% Fragment relationships
-    AddMoodEventFragment --> MoodEventRepository
-    AddMoodEventFragment --> ParticipantRepository
-    HistoryFragment --> HistoryMoodEventArrayAdapter
-    HistoryFragment --> MoodEventRepository
-    HistoryFragment --> ParticipantRepository
-    HistoryFragment --> MoodEvent
-    HomeFragment --> HomeMoodEventArrayAdapter
-    HomeFragment --> MoodEventRepository
-    HomeFragment --> MoodEvent
-    ProfileFragment --> MoodEvent
-    ProfileFragment --> SettingsFragment: navigates to
-    ProfileFragment --> ParticipantRepository
-    ProfileFragment --> MoodEventRepository
-    ProfileFragment --> FollowRequest : manages
-    ProfileFragment --> FollowRequestAdapter
-    ProfileFragment --> Participant : displays
+    AddMoodEventFragment "1" --> "1" MoodEventRepository : uses
+    AddMoodEventFragment "1" --> "1" ParticipantRepository : uses
+    HistoryFragment "1" --> "1" HistoryMoodEventArrayAdapter : uses
+    HistoryFragment "1" --> "1" MoodEventRepository : uses
+    HistoryFragment "1" --> "1" ParticipantRepository : uses
+    HistoryFragment "1" --> "0..*" MoodEvent : displays
+    HomeFragment "1" --> "1" HomeMoodEventArrayAdapter : uses
+    HomeFragment "1" --> "1" MoodEventRepository : uses
+    HomeFragment "1" --> "0..*" MoodEvent : displays
+    ProfileFragment "1" --> "0..*" MoodEvent : displays
     ProfileFragment --> SettingsFragment : navigates to
+    ProfileFragment "1" --> "1" ParticipantRepository : uses
+    ProfileFragment "1" --> "1" MoodEventRepository : uses
+    ProfileFragment "1" --> "0..*" FollowRequest : manages
+    ProfileFragment "1" --> "1" FollowRequestAdapter : uses
+    ProfileFragment "1" --> "1" Participant : displays
     ProfileFragment --> FollowersListFragment : navigates to
     ProfileFragment --> FollowRequestsFragment : navigates to
     ProfileFragment --> EventDetail : navigates to
-    ProfileFragment --> EmotionUtils : uses
-    ProfileFragment --> ImageHandler : uses
-    ProfileFragment --> TimestampUtils : uses
+    ProfileFragment "1" --> "1" EmotionUtils : uses
+    ProfileFragment "1" --> "1" ImageHandler : uses
+    ProfileFragment "1" --> "1" TimestampUtils : uses
     ProfileFragment --> LoginPage : navigates to
-    SettingsFragment --> ParticipantRepository
-    SettingsFragment --> ImageHandler : uses
-    SettingsFragment --> Participant : updates
+    SettingsFragment "1" --> "1" ParticipantRepository : uses
+    SettingsFragment "1" --> "1" ImageHandler : uses
+    SettingsFragment "1" --> "1" Participant : updates
     SettingsFragment --> LoginPage : navigates to
-    UserProfileFragment --> ParticipantRepository
-    UserProfileFragment --> MoodEventRepository
-    UserProfileFragment --> MoodEvent : displays
-    UserProfileFragment --> Participant : displays
+    UserProfileFragment "1" --> "1" ParticipantRepository : uses
+    UserProfileFragment "1" --> "1" MoodEventRepository : uses
+    UserProfileFragment "1" --> "0..*" MoodEvent : displays
+    UserProfileFragment "1" --> "1" Participant : displays
     UserProfileFragment --> FollowersListFragment : navigates to
-    UserProfileFragment --> EmotionUtils : uses
-    UserProfileFragment --> ImageHandler : uses
-    UserProfileFragment --> TimestampUtils : uses
-    UserSearchFragment --> ParticipantRepository
-    UserSearchFragment --> Participant : displays
-    UserSearchFragment --> UserAdapter
+    UserProfileFragment "1" --> "1" EmotionUtils : uses
+    UserProfileFragment "1" --> "1" ImageHandler : uses
+    UserProfileFragment "1" --> "1" TimestampUtils : uses
+    UserSearchFragment "1" --> "1" ParticipantRepository : uses
+    UserSearchFragment "1" --> "0..*" Participant : displays
+    UserSearchFragment "1" --> "1" UserAdapter : uses
     UserSearchFragment --> UserProfileFragment : navigates to
     UserSearchFragment --> ProfileFragment : navigates to
-    AnalyticsFragment --> MoodEvent : analyzes
-    EventDetail --> MoodEventRepository
-    EventDetail --> ParticipantRepository
-    EventDetail --> MoodEvent
-    EventDetail --> EventDetailAdapter
-    EventDetail --> Comment : displays
-    FollowersListFragment --> ParticipantRepository
-    FollowersListFragment --> Participant : displays
-    FollowersListFragment --> FollowerAdapter
+    AnalyticsFragment "1" --> "0..*" MoodEvent : analyzes
+    EventDetail "1" --> "1" MoodEventRepository : uses
+    EventDetail "1" --> "1" ParticipantRepository : uses
+    EventDetail "1" --> "1" MoodEvent : displays
+    EventDetail "1" --> "1" EventDetailAdapter : uses
+    EventDetail "1" --> "0..*" Comment : displays
+    FollowersListFragment "1" --> "1" ParticipantRepository : uses
+    FollowersListFragment "1" --> "0..*" Participant : displays
+    FollowersListFragment "1" --> "1" FollowerAdapter : uses
     FollowersListFragment --> UserProfileFragment : navigates to
-    FollowRequestsFragment --> ParticipantRepository
-    FollowRequestsFragment --> FollowRequest : manages
-    FollowRequestsFragment --> FollowRequestAdapter
-    MapFragment --> MoodEventRepository
-    MapFragment --> ParticipantRepository
-    MapFragment --> MoodEvent : displays
-    MapFragment --> LocationHandler : uses
-    MapFragment --> EmotionUtils : uses
+    FollowRequestsFragment "1" --> "1" ParticipantRepository : uses
+    FollowRequestsFragment "1" --> "0..*" FollowRequest : manages
+    FollowRequestsFragment "1" --> "1" FollowRequestAdapter : uses
+    MapFragment "1" --> "1" MoodEventRepository : uses
+    MapFragment "1" --> "1" ParticipantRepository : uses
+    MapFragment "1" --> "0..*" MoodEvent : displays
+    MapFragment "1" --> "1" LocationHandler : uses
+    MapFragment "1" --> "1" EmotionUtils : uses
+    
     
     ```
