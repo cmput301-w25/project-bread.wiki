@@ -44,6 +44,8 @@
 ![Mood Event Detail extended](https://github.com/user-attachments/assets/8791166a-7df1-4873-9888-d977169ac310)
 ![Filter Home Mood Events](https://github.com/user-attachments/assets/eb15efd5-3622-4d05-a772-df162c037559)
 ![Comment Box](https://github.com/user-attachments/assets/86f7d109-eb37-46dc-90ef-7bc80eec824d)
+![Search User Screen](https://github.com/user-attachments/assets/1c59eaa5-c41f-47c6-97df-8643cb678631)
+
 * Accessed from: User joining app (first screen they see)
 * Details:
   * Shows a list of mood events in reverse chronological order
@@ -57,7 +59,9 @@
 
 
 ## Map Screen
-![image](https://github.com/user-attachments/assets/89da713f-f8fa-4984-91c5-2e87acfcffe5)
+![Map Screen](https://github.com/user-attachments/assets/4baefac4-7eb0-426c-86cb-9cb710c47f36)
+![Filter Map Menu](https://github.com/user-attachments/assets/d0b6d4a3-3215-479b-9c26-1f9f7d14d128)
+
 * Accessed from: User selecting map icon on taskbar
 * Details:
   * Automatically shows all events within the last ???
