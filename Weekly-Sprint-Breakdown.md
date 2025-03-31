@@ -50,7 +50,7 @@ Maulik:
 - 
 
 Animesh:
-- Task
+- Worked on completing the UI for emotional state US 04.03.01 and UI component for search keyword US 04.04.01
 
 Armaan:
 - Worked on providing backend functionality for US 06.04.01 (Location based events) and also on query optimizations for US 05.03.01
