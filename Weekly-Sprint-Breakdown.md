@@ -109,4 +109,4 @@ Landys:
 - Finalize map PR (UI tests, any remaining bugs), US 03.03.01 (view other user profile from search and followers/ing lists, #212, #213)
 
 Maulik: 
-- Aim to work on #216, #217, #220, #221. (UI changes for mood history page, material UI for adding and removing images before saving, work on fetching functionality of data for home page and map page and configure firebase indexing for visibility and other fields. 
+- Aim to work on #216, #217, #220, #221 and UML diagram. (UI changes for mood history page, material UI for adding and removing images before saving, work on fetching functionality of data for home page and map page and configure firebase indexing for visibility and other fields. 
