@@ -41,6 +41,9 @@
 
 ## Home Screen
 ![Home Screen](https://github.com/user-attachments/assets/9fd2cb0b-8860-43c7-8a43-e939995cae26)
+![Mood Event Detail extended](https://github.com/user-attachments/assets/8791166a-7df1-4873-9888-d977169ac310)
+![Comment Box](https://github.com/user-attachments/assets/86f7d109-eb37-46dc-90ef-7bc80eec824d)
+![Filter Home Mood Events](https://github.com/user-attachments/assets/eb15efd5-3622-4d05-a772-df162c037559)
 * Accessed from: User joining app (first screen they see)
 * Details:
   * Shows a list of mood events in reverse chronological order
